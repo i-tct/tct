@@ -626,6 +626,7 @@
     <string name="t_8e32c8a320">رفض الخادم طلب Git: ‏%s</string>
     <string name="t_9a81e71c8a">رفض %s مفتاح SSH الخاص بـ ManyFile. في إعدادات Git ‏(⚙)، أضف مفتاح SSH إلى حسابك هناك.</string>
     <string name="t_097d1d06ec">مفتاح الخادم غير موثوق</string>
+    <string name="t_133c2fff7b">أرجع GitHub استجابة مخزنة مؤقتًا فارغة.</string>
     <string name="t_f40de0831a">تعذّر الاتصال بـ GitHub: ‏%s</string>
     <string name="t_f4b6b4f439">لم يُرجع GitHub عنوان رفع</string>
     <string name="t_1eadfbc261">سجّل الدخول إلى GitHub أولًا (Git ← GitHub ← تسجيل الدخول)</string>
@@ -3937,6 +3938,8 @@
     <string name="t_bb64742f27">استعادة آخر أغنية بعد إعادة التشغيل</string>
     <string name="t_3d4da20a52">تخطي الصمت</string>
     <string name="t_7489d3e127">تخطي الأجزاء الهادئة</string>
+    <string name="t_38f12fcf91">حذف الموسيقى تلقائيًا بعد انتهاء التشغيل</string>
+    <string name="t_f4573f451c">نقل الأغاني التي انتهى تشغيلها إلى سلة المحذوفات تلقائيًا. تخطي الأغنية لا يؤدي أبدًا إلى حذفها. هذا الخيار معطّل افتراضيًا.</string>
     <string name="t_af9c92bd97">ارتفاع صوت متساوٍ</string>
     <string name="t_a031c24283">تُشغَّل الأغاني الصاخبة بارتفاع صوت الأخريات (وسوم ReplayGain، أو قياس مرة واحدة)</string>
     <string name="t_54de176fb8">استئناف التشغيل</string>
@@ -4138,6 +4141,9 @@
     <string name="t_4c074c8bcb">الحفظ التلقائي مفعّل</string>
     <string name="t_f862af8bb8">الحفظ التلقائي متوقف</string>
     <string name="t_0c8de2ed48">وإلا %s مسافات</string>
+    <string name="t_f22f7e32c7">هل تريد حذف الأغاني التي انتهى تشغيلها تلقائيًا؟</string>
+    <string name="t_296c0a7a4e">بعد انتهاء تشغيل أغنية، سيُنقل ملفها تلقائيًا إلى سلة المحذوفات دون تحذير إضافي. لن يُحذف الملف عند تخطي الأغنية أو إيقاف تشغيلها مبكرًا أو حدوث خطأ في التشغيل. يمكنك تعطيل هذا الخيار في أي وقت.</string>
+    <string name="t_8205a1a045">تفعيل الحذف التلقائي</string>
     <string name="t_ca358a8ebd">تُحمَّل الملفات الخارجية تلقائيًا</string>
     <string name="t_adf3eff057">المضمّنة فقط</string>
     <string name="t_f9f2cf2c3d">حجم الترجمة (%)</string>
@@ -4650,6 +4656,7 @@
     <string name="t_7eae57cf13">تحديث متاح: Media Engine ‏%s.</string>
     <string name="t_c11b0ed44a">Media Engine ‏%s متاح.</string>
     <string name="t_8f13712d1c">لم يُنزَّل عبر بيانات الجوال.</string>
+    <string name="t_7f420221db">لا يوجد شيء هنا.</string>
     <string name="t_8ababd4584">وسم جديد…</string>
     <string name="t_a26d2068b6">دفع كل الوسوم</string>
     <string name="t_3c9af8bba1">لا توجد وسوم. يسمّي الوسم التزامًا، مثل إصدار (v1.0).</string>
