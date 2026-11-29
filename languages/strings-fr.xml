@@ -571,6 +571,7 @@
     <string name="t_8e32c8a320">Le serveur a refusé la requête Git : %s</string>
     <string name="t_7cddbd87bd">%s a refusé la clé SSH de ManyFile. Dans Git, appuyez sur Clé SSH et ajoutez-la à votre compte sur ce site.</string>
     <string name="t_097d1d06ec">La clé du serveur n’était pas approuvée</string>
+    <string name="t_133c2fff7b">GitHub a renvoyé une réponse vide mise en cache.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/git/GithubApi.kt -->
     <string name="t_afc39fe39c">Réponse vide de GitHub</string>
     <string name="t_f40de0831a">Impossible de se connecter à GitHub : %s</string>
@@ -3813,6 +3814,8 @@
     <string name="t_bb64742f27">Restaurer la dernière chanson après un redémarrage</string>
     <string name="t_3d4da20a52">Ignorer les silences</string>
     <string name="t_7489d3e127">Ignorer les passages silencieux</string>
+    <string name="t_38f12fcf91">Supprimer automatiquement la musique après lecture</string>
+    <string name="t_f4573f451c">Déplacer automatiquement vers la Corbeille les morceaux écoutés jusqu’au bout. Passer au morceau suivant ne les supprime pas. Désactivé par défaut.</string>
     <string name="t_af9c92bd97">Volume homogène</string>
     <string name="t_a031c24283">Les titres trop forts sont joués au même volume que les autres (tags ReplayGain, ou mesure unique)</string>
     <string name="t_54de176fb8">Reprendre la lecture</string>
@@ -4001,6 +4004,9 @@
     <string name="t_4c074c8bcb">enregistrement automatique activé</string>
     <string name="t_f862af8bb8">enregistrement automatique désactivé</string>
     <string name="t_0c8de2ed48">Sinon %s espaces</string>
+    <string name="t_f22f7e32c7">Supprimer automatiquement les morceaux écoutés ?</string>
+    <string name="t_296c0a7a4e">Quand un morceau se termine, son fichier est automatiquement déplacé vers la Corbeille sans nouvel avertissement. Passer au morceau suivant, arrêter la lecture avant la fin ou rencontrer une erreur de lecture ne supprime pas le fichier. Vous pouvez désactiver cette option à tout moment.</string>
+    <string name="t_8205a1a045">Activer la suppression automatique</string>
     <string name="t_c2edac3235">Progression du visionnage</string>
     <string name="t_ca358a8ebd">Les fichiers externes se chargent automatiquement</string>
     <string name="t_adf3eff057">Intégrés uniquement</string>
@@ -4503,6 +4509,7 @@
     <string name="t_7eae57cf13">Mise à jour disponible : Moteur multimédia %s.</string>
     <string name="t_c11b0ed44a">Le moteur multimédia %s est disponible.</string>
     <string name="t_8f13712d1c">Non téléchargé via les données mobiles.</string>
+    <string name="t_7f420221db">Rien ici.</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/GitMore.kt -->
     <string name="t_8ababd4584">Nouvelle étiquette…</string>
     <string name="t_a26d2068b6">Envoyer toutes les étiquettes</string>
