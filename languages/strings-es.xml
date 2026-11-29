@@ -626,6 +626,7 @@
     <string name="t_8e32c8a320">El servidor rechazó la solicitud de Git: %s</string>
     <string name="t_9a81e71c8a">%s rechazó la clave SSH de ManyFile. En los ajustes de Git (⚙), añade la clave SSH a tu cuenta allí.</string>
     <string name="t_097d1d06ec">No se confió en la clave del servidor</string>
+    <string name="t_133c2fff7b">GitHub devolvió una respuesta vacía almacenada en caché.</string>
     <string name="t_f40de0831a">No se pudo conectar con GitHub: %s</string>
     <string name="t_f4b6b4f439">GitHub no devolvió ninguna URL de subida</string>
     <string name="t_1eadfbc261">Inicia sesión primero en GitHub (Git → GitHub → Iniciar sesión)</string>
@@ -3951,6 +3952,8 @@
     <string name="t_bb64742f27">Restaura la última canción tras un reinicio</string>
     <string name="t_3d4da20a52">Saltar silencios</string>
     <string name="t_7489d3e127">Salta las partes sin sonido</string>
+    <string name="t_38f12fcf91">Eliminar automáticamente la música al terminar de reproducirla</string>
+    <string name="t_f4573f451c">Mover automáticamente a la Papelera las canciones que terminen de reproducirse. Saltar una canción nunca la elimina. Desactivado de forma predeterminada.</string>
     <string name="t_af9c92bd97">Volumen uniforme</string>
     <string name="t_a031c24283">Las canciones fuertes suenan igual de fuerte que las demás (etiquetas ReplayGain, o medido una vez)</string>
     <string name="t_54de176fb8">Reanudar la reproducción</string>
@@ -4165,6 +4168,9 @@
     <string name="t_4c074c8bcb">guardado automático activado</string>
     <string name="t_f862af8bb8">guardado automático desactivado</string>
     <string name="t_0c8de2ed48">Si no, %s espacios</string>
+    <string name="t_f22f7e32c7">¿Eliminar automáticamente la música reproducida?</string>
+    <string name="t_296c0a7a4e">Cuando una canción termine de reproducirse, su archivo se moverá automáticamente a la Papelera sin otro aviso. Si saltas la canción, detienes la reproducción antes de que termine o se produce un error, no se eliminará. Puedes desactivar esta opción en cualquier momento.</string>
+    <string name="t_8205a1a045">Activar eliminación automática</string>
     <string name="t_ca358a8ebd">Los archivos externos se cargan automáticamente</string>
     <string name="t_adf3eff057">Solo los incluidos</string>
     <string name="t_f9f2cf2c3d">Tamaño de los subtítulos (%)</string>
@@ -4676,6 +4682,7 @@
     <string name="t_7eae57cf13">Actualización disponible: Media Engine %s.</string>
     <string name="t_c11b0ed44a">Media Engine %s está disponible.</string>
     <string name="t_8f13712d1c">No se descargó con datos móviles.</string>
+    <string name="t_7f420221db">No hay nada aquí.</string>
     <string name="t_8ababd4584">Nueva etiqueta…</string>
     <string name="t_a26d2068b6">Enviar todas las etiquetas</string>
     <string name="t_3c9af8bba1">No hay etiquetas. Una etiqueta da nombre a un commit, como una versión (v1.0).</string>
