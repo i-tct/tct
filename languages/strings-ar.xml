@@ -5789,4 +5789,19 @@
     <string name="t_0ae62965b1">العارضات</string>
     <string name="t_146790352f">ماسح المستندات</string>
     <string name="t_38938c0d7d">تُفتح الملفات للقراءة: النقر لا يُظهر لوحة المفاتيح. القلم في الأعلى يتيح تعديل الملف.</string>
+    <string name="t_04bd5927fa">اقترب أكثر</string>
+    <string name="t_1738103529">جارٍ تحضير الملف الخارجي: %s</string>
+    <string name="t_200b44e3de">يلزم مزيد من الضوء</string>
+    <string name="t_3324dfd83a">لم يحرز النقل أي تقدم لمدة 5 دقائق</string>
+    <string name="t_46345dde34">لم ينتهِ التطبيق الآخر من كتابة الملف</string>
+    <string name="t_4a6bf7d751">اختصار التشغيل الحالي</string>
+    <string name="t_6259f18239">تحقق من الصورة أو التقطها مجددًا</string>
+    <string name="t_6d4a0243db">تم حفظ الملف بنجاح</string>
+    <string name="t_85b8b79258">جارٍ رفع الملف الخارجي: %s</string>
+    <string name="t_8618538d3a">في انتظار ضبط التركيز</string>
+    <string name="t_c0580addf8">إظهار التشغيل الحالي في الصفحة الرئيسية وقائمة التنقل عند إيقاف الشريط</string>
+    <string name="t_c6a240387d">حدد الملف مجددًا إذا كان التطبيق الآخر يحتاج إليه</string>
+    <string name="t_d9172c20c2">الملف جاهز لتطبيق آخر</string>
+    <string name="t_e1f5bf5e06">ضع الزوايا الأربع داخل الإطار</string>
+    <string name="t_f1f3c0c32c">فتح النسخة المحلية المحفوظة</string>
 </resources>

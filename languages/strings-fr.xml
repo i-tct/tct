@@ -6133,4 +6133,19 @@
     <string name="t_0ae62965b1">Visionneuses</string>
     <string name="t_146790352f">Scanner de documents</string>
     <string name="t_38938c0d7d">Les fichiers s’ouvrent en lecture : toucher l’écran n’affiche pas le clavier. Le crayon en haut permet de modifier le fichier.</string>
+    <string name="t_04bd5927fa">Approchez-vous</string>
+    <string name="t_1738103529">Préparation du fichier externe : %s</string>
+    <string name="t_200b44e3de">Plus de lumière nécessaire</string>
+    <string name="t_3324dfd83a">Aucune progression du transfert depuis 5 minutes</string>
+    <string name="t_46345dde34">L’autre application n’a pas fini d’écrire le fichier</string>
+    <string name="t_4a6bf7d751">Raccourci Lecture en cours</string>
+    <string name="t_6259f18239">Vérifiez la photo ou reprenez-la</string>
+    <string name="t_6d4a0243db">Fichier enregistré avec succès</string>
+    <string name="t_85b8b79258">Envoi du fichier externe : %s</string>
+    <string name="t_8618538d3a">En attente de la mise au point</string>
+    <string name="t_c0580addf8">Afficher Lecture en cours sur l’accueil et dans le menu de navigation quand la barre est désactivée</string>
+    <string name="t_c6a240387d">Sélectionnez à nouveau le fichier si l’autre application en a besoin</string>
+    <string name="t_d9172c20c2">Fichier prêt pour une autre application</string>
+    <string name="t_e1f5bf5e06">Placez les quatre coins dans le cadre</string>
+    <string name="t_f1f3c0c32c">Ouvrir la copie locale enregistrée</string>
 </resources>

@@ -3948,6 +3948,8 @@
     <string name="t_7e904cd27a">Seguir reproduciendo al salir del reproductor</string>
     <string name="t_60addfda2c">Barra de reproducción</string>
     <string name="t_f2c3a5e090">Controles de reproducción en la parte inferior de Inicio y del explorador de archivos</string>
+    <string name="t_4a6bf7d751">Acceso directo a la reproducción actual</string>
+    <string name="t_c0580addf8">Mostrar la reproducción actual en Inicio y en el menú de navegación cuando la barra está desactivada</string>
     <string name="t_a045b97f0f">Recordar la cola</string>
     <string name="t_bb64742f27">Restaura la última canción tras un reinicio</string>
     <string name="t_3d4da20a52">Saltar silencios</string>
@@ -3963,7 +3965,6 @@
     <string name="t_504c3c526d">Reanuda cuando otra aplicación deja de reproducir sonido</string>
     <string name="t_5458351c91">Gestos</string>
     <!-- The text before 0.5.17, for phones not updated yet. -->
-    <string name="t_ea10de95c0">Desliza para avanzar o ajustar el brillo y el volumen, toca dos veces para saltar, pellizca para ampliar</string>
     <string name="t_b7a32b7768">Desliza para avanzar o ajustar el brillo y el volumen, toca dos veces para saltar, pellizca para ampliar y toca dos veces para restablecer el zoom</string>
     <string name="t_6fee1573b4">Salto con doble toque (segundos)</string>
     <string name="t_43da85c5b8">Imagen en imagen</string>
@@ -4381,7 +4382,6 @@
     <string name="t_1d2af3d8af">Protegido con tu contraseña</string>
     <string name="t_9580fcbce0">Texto sin formato</string>
     <string name="t_5ca0637080">Enlaces otpauth:// sin cifrar</string>
-    <string name="t_2288a3dc93">Las huellas cambiaron. Introduce tu contraseña y vuelve a activar el desbloqueo con huella.</string>
     <string name="t_ccd93db50e">Desbloquear el autenticador</string>
     <string name="t_4df9efb0af">Error en el desbloqueo con huella. Introduce tu contraseña.</string>
     <string name="t_198b73ffd1">Confirma tu contraseña</string>
@@ -4609,6 +4609,10 @@
     <string name="t_8e3d1ef52b">Linterna encendida</string>
     <string name="t_d8f2a93934">Capturando…</string>
     <string name="t_1f9316f38a">Apunta la cámara a un documento</string>
+    <string name="t_e1f5bf5e06">Encuadra las cuatro esquinas</string>
+    <string name="t_04bd5927fa">Acércate</string>
+    <string name="t_200b44e3de">Se necesita más luz</string>
+    <string name="t_8618538d3a">Esperando el enfoque</string>
     <string name="t_d2c519e30c">No te muevas</string>
     <string name="t_b42596948c">Página encontrada</string>
     <string name="t_7ebd5d4c91">Hacer foto</string>
@@ -5321,6 +5325,7 @@
     <string name="t_a9838d3a3c">No hay páginas</string>
     <string name="t_0ca4dfecdf">Página %d</string>
     <string name="t_68d8d78ef2">foto entera</string>
+    <string name="t_6259f18239">Revisa la foto o vuelve a tomarla</string>
     <string name="t_1b38a668f5">Ajustar esquinas</string>
     <string name="t_07dd6f321e">Mover antes</string>
     <string name="t_bb4c848fa4">Mover después</string>
@@ -5763,4 +5768,16 @@
     <string name="t_7537c20c95">con búsqueda</string>
     <string name="t_0ee2b868f8">Texto guardado en %s</string>
     <string name="t_cc5469b448">No se pudo abrir el PDF</string>
+    <!-- External file transfers -->
+    <string name="t_1738103529">Preparando archivo externo: %s</string>
+    <string name="t_85b8b79258">Subiendo archivo externo: %s</string>
+    <string name="t_d9172c20c2">Archivo listo para otra aplicación</string>
+    <string name="t_6d4a0243db">Archivo guardado correctamente</string>
+    <string name="t_3324dfd83a">Sin progreso de transferencia durante 5 minutos</string>
+    <string name="t_46345dde34">La otra aplicación no terminó de escribir el archivo</string>
+    <string name="t_f1f3c0c32c">Abrir copia local guardada</string>
+    <string name="t_c6a240387d">Vuelve a seleccionar el archivo si la otra aplicación lo necesita</string>
+    <!-- Legacy translations retained for older app versions. -->
+    <string name="t_2288a3dc93">Las huellas cambiaron. Introduce tu contraseña y vuelve a activar el desbloqueo con huella.</string>
+    <string name="t_ea10de95c0">Desliza para avanzar o ajustar el brillo y el volumen, toca dos veces para saltar, pellizca para ampliar</string>
 </resources>

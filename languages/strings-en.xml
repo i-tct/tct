@@ -4217,6 +4217,8 @@
     <string name="t_7e904cd27a">Keep playing after leaving the player</string>
     <string name="t_60addfda2c">Now playing bar</string>
     <string name="t_f2c3a5e090">Playback controls at the bottom of Home and the file browser</string>
+    <string name="t_4a6bf7d751">Now playing shortcut</string>
+    <string name="t_c0580addf8">Show Now Playing on Home and in the navigation menu when the bar is off</string>
     <string name="t_a045b97f0f">Remember queue</string>
     <string name="t_bb64742f27">Restore the last song after a restart</string>
     <string name="t_3d4da20a52">Skip silence</string>
@@ -4888,6 +4890,10 @@
     <string name="t_8e3d1ef52b">Flashlight on</string>
     <string name="t_d8f2a93934">Capturing…</string>
     <string name="t_1f9316f38a">Point the camera at a document</string>
+    <string name="t_e1f5bf5e06">Fit all four corners in the frame</string>
+    <string name="t_04bd5927fa">Move closer</string>
+    <string name="t_200b44e3de">More light needed</string>
+    <string name="t_8618538d3a">Waiting for focus</string>
     <string name="t_d2c519e30c">Hold still</string>
     <string name="t_b42596948c">Page found</string>
     <string name="t_7ebd5d4c91">Take photo</string>
@@ -5608,6 +5614,7 @@
     <string name="t_86864a9db6">Point the camera at a QR code</string>
     <string name="t_983dafb9b0">From a picture</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/ScannerScreen.kt -->
+    <string name="t_6259f18239">Check the photo or retake it</string>
     <string name="t_4d66f0d141">Finding the page… %d of %d</string>
     <string name="t_7814f1a66f">Photos of pages</string>
     <string name="t_d61a63f567">Creating PDF… page %d of %d</string>
@@ -6088,4 +6095,13 @@
     <string name="t_0ee2b868f8">Text saved to %s</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/pdf/PdfPasswordPrompt.kt -->
     <string name="t_cc5469b448">Couldn\'t open PDF</string>
+    <!-- External file transfers -->
+    <string name="t_1738103529">Preparing external file: %s</string>
+    <string name="t_85b8b79258">Uploading external file: %s</string>
+    <string name="t_d9172c20c2">File ready for another app</string>
+    <string name="t_6d4a0243db">File saved successfully</string>
+    <string name="t_3324dfd83a">No transfer progress for 5 minutes</string>
+    <string name="t_46345dde34">The other app did not finish writing the file</string>
+    <string name="t_f1f3c0c32c">Open saved local copy</string>
+    <string name="t_c6a240387d">Select the file again if the other app needs it</string>
 </resources>

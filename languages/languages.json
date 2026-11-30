@@ -6,27 +6,27 @@
       "name": "French",
       "native": "Français",
       "rtl": false,
-      "version": 86,
+      "version": 87,
       "file": "strings-fr.xml",
-      "sha256": "b7ec00a34ac1680692ddfc75f79a3a308b2075cd5849d498417b0d4814875808"
+      "sha256": "e4385b4c3185329268c48932d03560bc5ea551a8900990654c623e78270edb0b"
     },
     {
       "code": "ar",
       "name": "Arabic",
       "native": "العربية",
       "rtl": true,
-      "version": 10,
+      "version": 11,
       "file": "strings-ar.xml",
-      "sha256": "02bb0a2f9574b1e1f373f3308ea08f1cbd821963cbb7ddb4bdf62598ac4f9187"
+      "sha256": "f4c82f34135475189b2e74c65fa56428808486cb5e9a6a1c3593fd24bc080155"
     },
     {
       "code": "es",
       "name": "Spanish",
       "native": "Español",
       "rtl": false,
-      "version": 8,
+      "version": 9,
       "file": "strings-es.xml",
-      "sha256": "bf817a657f41e706d4c98cc204ab76b9fdb1925bec4aa1b9bf2688b5787fffb1"
+      "sha256": "048380775dd80acbf2b8939347fb6847e63c609780c66f60138b0dce611a81fd"
     }
   ]
 }
