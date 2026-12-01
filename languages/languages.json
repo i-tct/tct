@@ -27,6 +27,24 @@
       "version": 9,
       "file": "strings-es.xml",
       "sha256": "048380775dd80acbf2b8939347fb6847e63c609780c66f60138b0dce611a81fd"
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "native": "Русский",
+      "rtl": false,
+      "version": 1,
+      "file": "strings-ru.xml",
+      "sha256": "a4e7402927ce6d5a1f3cd833e0fb0e24d8b236db49e5920e2bf20fa1a0aa6857"
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "native": "Português",
+      "rtl": false,
+      "version": 1,
+      "file": "strings-pt.xml",
+      "sha256": "b3ee000e456c62c07703a07f49a0e2c91bd8275bceb2248191433243622379f8"
     }
   ]
 }
