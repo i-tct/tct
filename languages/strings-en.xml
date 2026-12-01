@@ -132,6 +132,7 @@
     <string name="t_49bec33b37">Tag: %s</string>
     <string name="t_73dd2f312b">Large files</string>
     <string name="t_adac69379a">Code</string>
+    <string name="t_d1a17af19f">Not available</string>
     <string name="t_e9b450d14b">Done</string>
     <string name="t_4e9b031813">ManyFile closed unexpectedly</string>
     <string name="t_0fbb3cac17">Reset tabs</string>
@@ -226,12 +227,19 @@
     <string name="t_8eb5235314">ManyFile updated</string>
     <string name="t_9f22f82e3b">ManyFile updated to %s</string>
     <string name="t_a12f15758e">Tap to open</string>
+    <!-- app/src/main/kotlin/tct/manyfile/share/ExternalFileTransfers.kt -->
+    <string name="t_1738103529">Preparing external file: %s</string>
+    <string name="t_85b8b79258">Uploading external file: %s</string>
+    <string name="t_46345dde34">The other app did not finish writing the file</string>
+    <string name="t_2b6bca5920">Source truncated (%s of %s bytes)</string>
+    <string name="t_3324dfd83a">No transfer progress for 5 minutes</string>
+    <string name="t_827c9721c4">Stopping…</string>
+    <string name="t_0b1d6c0b1a">Preparing…</string>
     <!-- app/src/main/kotlin/tct/manyfile/share/ManyFileDocuments.kt -->
-    <string name="t_d1a17af19f">Not available</string>
-    <string name="t_07c2964c41">Google Drive</string>
-    <string name="t_80753c9865">OneDrive</string>
     <string name="t_bb1826ee4d">Invalid name</string>
     <string name="t_bdbdfe37e3">The server didn\'t answer</string>
+    <string name="t_07c2964c41">Google Drive</string>
+    <string name="t_80753c9865">OneDrive</string>
     <!-- app/src/main/kotlin/tct/manyfile/share/WifiShareService.kt -->
     <string name="t_ae25ad8e48">Receiving on Wi-Fi</string>
     <string name="t_b30469ec12">Sharing on Wi-Fi</string>
@@ -784,6 +792,8 @@
     <string name="t_62bb1a25d8">Vault is locked</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/jobs/JobOutcomes.kt -->
     <string name="t_fceb627b87">Failed: %s</string>
+    <string name="t_d9172c20c2">File ready for another app</string>
+    <string name="t_6d4a0243db">File saved successfully</string>
     <string name="t_b8300b2581">Workflow “%s” finished</string>
     <string name="t_13f625269f">%s — done</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/jobs/StreamTransfer.kt -->
@@ -795,7 +805,6 @@
     <string name="t_bb2167a62b">Verified %s</string>
     <string name="t_0b3c4a170f">A file with that name already exists</string>
     <string name="t_6c50886c0a">%s is kept as %s</string>
-    <string name="t_2b6bca5920">Source truncated (%s of %s bytes)</string>
     <string name="t_fefebdc2cb">%s: %s — retrying in %s s (%s of %s)</string>
     <string name="t_4dd40e7bf7">%s changed, restarting</string>
     <string name="t_cc86940dec">Resuming %s at %s</string>
@@ -3004,6 +3013,7 @@
     <string name="t_42434de359">From %s (redirected)</string>
     <!-- feature/jobs/src/main/kotlin/tct/manyfile/feature/jobs/JobAnnouncer.kt -->
     <string name="t_6f0785e0bb">Job failed</string>
+    <string name="t_b28f19e5aa">Retry job</string>
     <string name="t_be6677613b">%s jobs finished</string>
     <string name="t_39cb68088f">Finished jobs</string>
     <string name="t_3de90bb7cf">Long-running jobs that finished</string>
@@ -3016,13 +3026,12 @@
     <string name="t_039e93d5fd">Resume job</string>
     <string name="t_0be6899e9b">Restart download</string>
     <string name="t_b5ed1ec093">Resume download</string>
-    <string name="t_b28f19e5aa">Retry job</string>
     <string name="t_d3c961920a">Cancel job</string>
     <string name="t_23a97691b4">Remove from list</string>
     <string name="t_90218af7b5">Finishing…</string>
-    <string name="t_827c9721c4">Stopping…</string>
+    <string name="t_f1f3c0c32c">Open saved local copy</string>
+    <string name="t_c6a240387d">Select the file again if the other app needs it</string>
     <string name="t_6a599877d7">Queued</string>
-    <string name="t_0b1d6c0b1a">Preparing…</string>
     <string name="t_c9232862f3">Action needed</string>
     <string name="t_b21ede4090">Paused at %s / %s</string>
     <string name="t_c7dfb6f1d9">Paused</string>
@@ -3342,8 +3351,10 @@
     <string name="t_8ff5fe5ca1">Audio track</string>
     <string name="t_17770471cb">Subtitles</string>
     <string name="t_ccec3eed2e">Volume boost: %d%%</string>
+    <string name="t_56aa9c30a8">End credits detected · Up next</string>
     <string name="t_2fe1274f8c">Next in %d s</string>
     <string name="t_14109fb22c">Play now</string>
+    <string name="t_6fbe1fba43">Keep watching</string>
     <string name="t_c3658d153a">Intro and credits</string>
     <string name="t_060c2681e0">For every episode of %s.</string>
     <string name="t_0001f9e828">Here (%s)</string>
@@ -3358,6 +3369,9 @@
     <string name="t_d3b79657a0">Play in background on exit</string>
     <string name="t_791f6a4215">Save frame</string>
     <string name="t_106ebfa3e1">Intro and credits…</string>
+    <string name="t_98d97acb63">Detect intros and credits automatically</string>
+    <string name="t_97f53c9358">Remember video brightness</string>
+    <string name="t_88de67ad0e">Use system brightness</string>
     <string name="t_f33d51aa0e">Cast to TV…</string>
     <string name="t_0fcf36a0aa">Volume boost…</string>
     <string name="t_cd0bf6606d">Night mode</string>
@@ -6095,13 +6109,4 @@
     <string name="t_0ee2b868f8">Text saved to %s</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/pdf/PdfPasswordPrompt.kt -->
     <string name="t_cc5469b448">Couldn\'t open PDF</string>
-    <!-- External file transfers -->
-    <string name="t_1738103529">Preparing external file: %s</string>
-    <string name="t_85b8b79258">Uploading external file: %s</string>
-    <string name="t_d9172c20c2">File ready for another app</string>
-    <string name="t_6d4a0243db">File saved successfully</string>
-    <string name="t_3324dfd83a">No transfer progress for 5 minutes</string>
-    <string name="t_46345dde34">The other app did not finish writing the file</string>
-    <string name="t_f1f3c0c32c">Open saved local copy</string>
-    <string name="t_c6a240387d">Select the file again if the other app needs it</string>
 </resources>
