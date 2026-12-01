@@ -3093,8 +3093,10 @@
     <string name="t_8ff5fe5ca1">Faixa de áudio</string>
     <string name="t_17770471cb">Legendas</string>
     <string name="t_ccec3eed2e">Aumento de volume: %d%%</string>
+    <string name="t_56aa9c30a8">Créditos finais detetados · A seguir</string>
     <string name="t_2fe1274f8c">Próximo em %d s</string>
     <string name="t_14109fb22c">Reproduzir agora</string>
+    <string name="t_6fbe1fba43">Continuar a ver</string>
     <string name="t_c3658d153a">Intro e créditos</string>
     <string name="t_060c2681e0">Para cada episódio de %s.</string>
     <string name="t_0001f9e828">Aqui (%s)</string>
@@ -3109,6 +3111,9 @@
     <string name="t_d3b79657a0">Reproduzir em segundo plano ao sair</string>
     <string name="t_791f6a4215">Guardar fotograma</string>
     <string name="t_106ebfa3e1">Intro e créditos…</string>
+    <string name="t_98d97acb63">Detetar intros e créditos automaticamente</string>
+    <string name="t_97f53c9358">Memorizar brilho do vídeo</string>
+    <string name="t_88de67ad0e">Usar brilho do sistema</string>
     <string name="t_f33d51aa0e">Transmitir para TV…</string>
     <string name="t_0fcf36a0aa">Aumento de volume…</string>
     <string name="t_cd0bf6606d">Modo noturno</string>

@@ -23,7 +23,6 @@
     <string name="t_8b19c6f0b8">Utiliser l’empreinte digitale</string>
     <string name="t_c4b6838e97">Code PIN oublié ?</string>
     <string name="t_4c29f7f033">Mot de passe oublié ?</string>
-    <string name="t_3c5b6e00db">Déverrouillez avec le verrouillage de l’écran, puis réinitialisez-le dans Paramètres → Verrouillage de l’application.</string>
     <string name="t_dc0bd9d65a">Pour supprimer le verrouillage, accédez à Paramètres Android → Applications → ManyFile → Stockage → Effacer les données. Les paramètres et connexions sont réinitialisés ; les fichiers sont conservés.</string>
     <string name="t_00a8804860">Utiliser le verrouillage de l’écran</string>
     <string name="t_9ce3bd4224">OK</string>
@@ -132,9 +131,7 @@
     <string name="t_65d1e24a35">Terminal sur %s</string>
     <string name="t_8620a37e74">Serveur supprimé</string>
     <string name="t_31ba98404e">Bienvenue dans ManyFile</string>
-    <string name="t_c51598ac7b">Un rapide aperçu de l’emplacement des choses. Passez-le quand vous voulez : Paramètres → À propos → Visite guidée le montre à nouveau.</string>
     <string name="t_c9ae02841b">Le menu</string>
-    <string name="t_46571f45ff">Tous les stockages et emplacements : serveurs, stockages cloud, coffres et dossiers verrouillés, et tous les outils.</string>
     <!-- app/src/main/kotlin/tct/manyfile/background/CleanReminderJobService.kt -->
     <string name="t_00a681619f">Nettoyeur</string>
     <string name="t_6fd39ac448">Rappels hebdomadaires lorsque les fichiers inutiles s’accumulent</string>
@@ -398,7 +395,6 @@
     <string name="t_47e6bb01ff">Table de partition endommagée</string>
     <string name="t_fcaee2bf7b">L’image de la partition EFI de Ventoy est incomplète</string>
     <string name="t_70374615c8">Ventoy ne fonctionne que sur les supports à secteurs de 512 octets ; celui-ci a des secteurs de %s octets. Choisissez « Une image » pour y écrire un ISO directement.</string>
-    <string name="t_3da1a4a7a8">Ventoy nécessite des secteurs de 512 octets (le lecteur utilise %s)</string>
     <string name="t_8f0f4124e7">Lecteur trop petit pour Ventoy (minimum %s Mo)</string>
     <string name="t_a1bf92eff4">Annulé</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/bootusb/VentoyRelease.kt -->
@@ -567,13 +563,10 @@
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/git/GitSsh.kt -->
     <string name="t_e5bf9100e3">Les clés ne peuvent pas être stockées sur cet appareil</string>
     <string name="t_cf6c04adad">Ce n’est pas une adresse SSH : %s</string>
-    <string name="t_0b0a5c3803">Pas encore de clé SSH. Dans Git, appuyez sur Clé SSH, puis ajoutez-la à votre compte sur %s.</string>
     <string name="t_8e32c8a320">Le serveur a refusé la requête Git : %s</string>
-    <string name="t_7cddbd87bd">%s a refusé la clé SSH de ManyFile. Dans Git, appuyez sur Clé SSH et ajoutez-la à votre compte sur ce site.</string>
     <string name="t_097d1d06ec">La clé du serveur n’était pas approuvée</string>
     <string name="t_133c2fff7b">GitHub a renvoyé une réponse vide mise en cache.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/git/GithubApi.kt -->
-    <string name="t_afc39fe39c">Réponse vide de GitHub</string>
     <string name="t_f40de0831a">Impossible de se connecter à GitHub : %s</string>
     <string name="t_f4b6b4f439">GitHub n’a renvoyé aucune URL d’envoi</string>
     <string name="t_1eadfbc261">Connectez-vous d’abord à GitHub (Git → GitHub → Se connecter)</string>
@@ -1281,8 +1274,6 @@
     <string name="t_a8ca17c8dd">Trouve des fichiers sur tout le téléphone. Des filtres comme size:&gt;50MB ou ext:pdf affinent la recherche.</string>
     <string name="t_f1096a5b4c">Vos fichiers</string>
     <string name="t_d3ba2a5ddd">Touchez une carte de stockage sur l’accueil, ou dans le menu, pour ouvrir vos fichiers. Appuyez longuement sur une vignette de l’accueil pour la déplacer, la recolorer ou la masquer.</string>
-    <string name="t_6e1663f75e">Votre stockage</string>
-    <string name="t_d6624cdc03">Touchez-le pour ouvrir vos fichiers. Appuyez longuement sur une vignette de l’accueil pour la déplacer, la recolorer ou la masquer.</string>
     <string name="t_4c5ec7b06d">Corbeille</string>
     <string name="t_28314c221e">Serveur /</string>
     <string name="t_d15dcb875a">Partages</string>
@@ -1364,13 +1355,10 @@
     <string name="t_8920b20409">Dossier vide</string>
     <string name="t_5c31245d4c">Copier %s vers…</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/BrowserActions.kt -->
-    <string name="t_1ec01dc881">Copier vers</string>
     <string name="t_92816e8a2d">Copier ici</string>
     <string name="t_f2b8d7486f">Déplacer %s vers…</string>
-    <string name="t_349f807a5e">Déplacer vers</string>
     <string name="t_d6f5b75c92">Déplacer ici</string>
     <string name="t_183d3c1aa2">Extraire %s vers…</string>
-    <string name="t_20f7708fa7">Extraire vers</string>
     <string name="t_5221b51b33">Extraire ici</string>
     <string name="t_93509bf604">Rien à annuler</string>
     <string name="t_97c7f367c4">Rien à rétablir</string>
@@ -1647,15 +1635,11 @@
     <string name="t_6e4420fd6a">Facultatif : demandé avant d’afficher ses fichiers, jusqu’à ce qu’il se verrouille de nouveau (ci-dessous). Les sauvegardes et synchronisations vers lui continuent.</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/EncryptDialogs.kt -->
     <string name="t_35b9be37fa">Chiffrer %s</string>
-    <string name="t_fba4d2eeb8">Crée une copie chiffrée de chaque fichier à côté de lui, dans le même dossier : photo.jpg devient photo.jpg.mfenc (AES-256). Touchez-la et saisissez le mot de passe pour récupérer le fichier. Images et Vidéos n’affichent pas les copies chiffrées.</string>
     <string name="t_aa1e2d5c74">Les originaux restent tels quels et s’ouvrent sans mot de passe. Pour garder des fichiers privés là où ils sont, verrouillez plutôt leur dossier.</string>
     <string name="t_1fe494b252">Au moins 8 caractères</string>
-    <string name="t_16dc4cc595">Supprimer les originaux après chiffrement</string>
-    <string name="t_f65da56085">Supprimés définitivement, non déplacés vers la Corbeille.</string>
     <string name="t_a87b894acc">Le mot de passe ne peut pas être récupéré s’il est perdu.</string>
     <string name="t_c49d31d7ec">Déchiffrer %s</string>
     <string name="t_f5987306b2">Restaure le fichier d’origine dans le même dossier.</string>
-    <string name="t_4096dde101">Supprimer ensuite les fichiers chiffrés</string>
     <string name="t_72c38db397">Déchiffrer</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/FastScroll.kt -->
     <string name="t_51157ef504">Défilement rapide</string>
@@ -1860,7 +1844,6 @@
     <string name="t_68034a4313">Les dossiers des autres applications sont masqués. Activez Shizuku ou root dans Paramètres → Accès root.</string>
     <string name="t_09f0662f45">Tout ouvrir</string>
     <string name="t_c7f73bb54d">Paramètres</string>
-    <string name="t_0cbf6b597e">Thèmes, ouverture des fichiers, sauvegardes, verrouillage de l’app et bien plus. La recherche trouve n’importe quel paramètre.</string>
     <string name="t_8ea09b3a9d">L’appareil est rooté. Activez l’accès root pour gérer tous les fichiers.</string>
     <string name="t_554e4255c8">Shizuku est installé. Activez-le pour obtenir davantage d’accès.</string>
     <string name="t_26563efc2a">Activer</string>
@@ -1886,9 +1869,6 @@
     <string name="t_729a5e11ac">Un dossier chiffré pour les fichiers privés (AES-256).</string>
     <string name="t_f77f885e48">Utilisez une phrase secrète longue</string>
     <string name="t_5e0c5f5742">Stockage privé</string>
-    <string name="t_ab93c81805">Masqué pour les autres applications. Supprimé si ManyFile est désinstallé ou si ses données sont effacées.</string>
-    <string name="t_e53bf8741c">Stockage du téléphone</string>
-    <string name="t_120c5a0f98">Dans le dossier caché %s. D’autres applications peuvent le voir, le copier ou le supprimer.</string>
     <string name="t_381b612344">Masquer le coffre-fort</string>
     <string name="t_adbbb7c3b6">Mot secret</string>
     <string name="t_c0b72a6558">Saisissez ce mot dans Recherche pour ouvrir le coffre-fort.</string>
@@ -2054,9 +2034,7 @@
     <string name="t_ba15243c4e">Trier par… (%s)</string>
     <string name="t_313463d3c8">Afficher les éléments cachés</string>
     <string name="t_4bab2d8fe1">Plus</string>
-    <string name="t_63bf8373fb">Tri, affichage, fichiers masqués, nouveau fichier ou dossier, et les outils de ce dossier.</string>
     <string name="t_ca89063ab3">Sélectionner des fichiers</string>
-    <string name="t_99ff98f64f">Appuyez longuement sur un fichier pour le sélectionner, puis touchez-en d’autres pour les ajouter. La barre du bas les partage, les copie, les déplace, les compresse ou les supprime.</string>
     <string name="t_4c83071836">Aller au dossier…</string>
     <string name="t_e29dc2a85b">Dupliquer l’onglet</string>
     <string name="t_a388818400">Nouvelle fenêtre</string>
@@ -2590,7 +2568,6 @@
     <string name="t_b1c1175402">Recadrez et faites pivoter des images ; une vue hexadécimale pour tout fichier</string>
     <string name="t_dcb76a8ef7">Serveurs et cloud</string>
     <string name="t_486062c2fe">Les fichiers distants fonctionnent comme les fichiers locaux.</string>
-    <string name="t_746f6e9214">Serveurs SFTP, SMB, WebDAV, FTP et S3, Google Drive, OneDrive, Dropbox et MEGA comme des dossiers</string>
     <string name="t_bec6018715">Vos serveurs et stockages dans les sélecteurs de fichiers des autres apps, pour y joindre ou enregistrer des fichiers</string>
     <string name="t_0da76eee9b">Synchronisation de dossiers : gardez un dossier de serveur copié sur le téléphone, seulement ce qui a changé</string>
     <string name="t_74b4130b84">Téléchargez depuis un lien, avec pause, reprise et plusieurs connexions</string>
@@ -2626,7 +2603,6 @@
     <string name="t_d7854118cd">N’importe quand</string>
     <string name="t_0e61c13b4b">%d derniers jours</string>
     <string name="t_094c097f3b">Cette année</string>
-    <string name="t_c2c3bdf80b">Plus tôt cette semaine</string>
     <string name="t_b0ca5968b7">Sans extension</string>
     <string name="t_6dd72cb1ae">Taille inconnue</string>
     <string name="t_c2fb42b4ce">Plus de %s</string>
@@ -2728,7 +2704,6 @@
     <string name="t_7ef25a76e3">En cours…</string>
     <!-- feature/jobs/src/main/kotlin/tct/manyfile/feature/jobs/JobService.kt -->
     <string name="t_656752d537">Travail dans un coffre-fort</string>
-    <string name="t_11b1b5ec91">en pause</string>
     <string name="t_ab15b3fb1f">%d autres en file d’attente</string>
     <string name="t_b3bd0b5a70">Reprendre</string>
     <string name="t_64fd779c46">Opérations sur les fichiers</string>
@@ -2767,7 +2742,6 @@
     <string name="t_135da9c677">Aucune parole</string>
     <string name="t_06130c572f">Ce titre n’a pas de paroles dans ses tags. Ajoutez à côté un fichier .lrc ou .txt du même nom, ou dans un dossier Lyrics.</string>
     <string name="t_df65659012">Rechercher en ligne</string>
-    <string name="t_4a3962c2e0">Depuis LRCLIB, une base de paroles gratuite. Le nom du titre et l’artiste sont envoyés à lrclib.net.</string>
     <string name="t_9a3bcf388a">1 morceau dans la file d’attente</string>
     <string name="t_cb39e4278e">%s morceaux dans la file d’attente</string>
     <string name="t_3d2dc52da7">Retirer de la file d’attente</string>
@@ -3188,7 +3162,6 @@
     <!-- feature/remote/src/main/kotlin/tct/manyfile/feature/remote/ServersScreen.kt -->
     <string name="t_d8904eee04">Impossible de lire le fichier de clé</string>
     <string name="t_468359f00f">Aucun serveur. Ajoutez un serveur SFTP, SMB, WebDAV ou FTP, ou un stockage S3, pour parcourir ses fichiers.</string>
-    <string name="t_d16af0af68">Aucun serveur. Ajoutez un serveur SFTP, SMB ou WebDAV pour parcourir ses fichiers.</string>
     <string name="t_bf54fcecbe">Déconnecté de %s</string>
     <string name="t_e91a644c96">Clés SSH</string>
     <string name="t_937129af9b">Générer une clé</string>
@@ -3480,7 +3453,6 @@
     <string name="t_bab0ba8613">Ce que fait ManyFile, page par page</string>
     <string name="t_348767cf46">Visite guidée</string>
     <string name="t_50dab51060">L’accueil, le menu, vos fichiers et les Paramètres</string>
-    <string name="t_e841864e91">Voir la visite de bienvenue</string>
     <string name="t_3e75f31584">Cette version</string>
     <string name="t_5fda23d620">Auteur</string>
     <string name="t_c1f65ddb75">Moteur</string>
@@ -3593,7 +3565,6 @@
     <string name="t_bc3ec50969">Dernière sauvegarde %s</string>
     <string name="t_c60bd5d348">Pas encore sauvegardé</string>
     <string name="t_f012e3b37e">Sauvegarder dans le cloud</string>
-    <string name="t_db10229719">Aucun compte cloud. Ajoutez Google Drive ici, ou OneDrive, Dropbox ou MEGA depuis la section Cloud du menu.</string>
     <string name="t_cb428fea97">Ajouter Google Drive</string>
     <string name="t_2bd365b548">Vers %s</string>
     <string name="t_527bf1aa5d">Sauvegarder maintenant</string>
@@ -3734,7 +3705,6 @@
     <string name="t_d05ddceb59">Désactivé : les modifications de la barre d’outils s’appliquent à tous les dossiers</string>
     <string name="t_86d4cc315a">Réinitialiser les dispositions des dossiers</string>
     <string name="t_5c97c504a8">Utiliser la disposition par défaut partout</string>
-    <string name="t_7e08ebec5e">Développeur</string>
     <string name="t_cb5d2ec041">Parcourir au-dessus du stockage interne</string>
     <string name="t_97389b5878">Remonter vers /storage et / (principalement en lecture seule)</string>
     <string name="t_a1a5fe8e87">Ouvrir au démarrage</string>
@@ -3748,7 +3718,6 @@
     <string name="t_a35707c2f9">Glisser au-delà du dernier onglet en ouvre un nouveau</string>
     <string name="t_2affdd1222">Conserver le presse-papiers après redémarrage</string>
     <string name="t_dc3e46ec27">Écrans larges et glisser-déposer</string>
-    <string name="t_d3fe593529">Deux dossiers côte à côte sur les écrans larges</string>
     <string name="t_35e767aa09">Double volet sur les téléphones</string>
     <string name="t_5649cacd5f">Deux volets étroits en mode portrait</string>
     <string name="t_f5e1911f34">Glisser-déposer</string>
@@ -3768,7 +3737,6 @@
     <string name="t_90148442f2">Tâches simultanées</string>
     <string name="t_3fe9af15c6">Garder l’écran allumé pendant les tâches</string>
     <string name="t_f1a7eada6d">Tant que ManyFile est ouvert et copie ou déplace des fichiers</string>
-    <string name="t_812412a05e">Transferts</string>
     <string name="t_066a919645">Vérifier les copies</string>
     <string name="t_5675a80259">Comparer chaque copie avec la source (plus lent)</string>
     <string name="t_ea67080a63">Nouvelles tentatives de connexion</string>
@@ -3777,7 +3745,6 @@
     <string name="t_958e21ea8d">Miniatures du serveur</string>
     <string name="t_04324d9bfa">Images jusqu’à 4 Mo, Wi-Fi uniquement</string>
     <string name="t_2b38179374">Miniatures du cloud</string>
-    <string name="t_3068f17720">Google Drive, OneDrive, Dropbox et MEGA, également avec les données mobiles</string>
     <string name="t_63832e8ecd">Ouvrir les PDF pendant le téléchargement</string>
     <string name="t_fea9ac6bc5">Les pages venant de serveurs, de Google Drive et de OneDrive s’affichent avant que le PDF soit entièrement arrivé</string>
     <string name="t_fc70834a90">Parcourir au-dessus du dossier personnel</string>
@@ -3825,15 +3792,12 @@
     <string name="t_504c3c526d">Reprendre lorsqu’une autre application cesse de lire du son</string>
     <string name="t_5458351c91">Gestes</string>
     <!-- The text before 0.5.17, for phones not updated yet. -->
-    <string name="t_ea10de95c0">Glissez pour avancer/reculer ou régler la luminosité et le volume, double-touchez pour sauter, pincez pour zoomer</string>
     <string name="t_b7a32b7768">Glissez pour avancer/reculer ou régler la luminosité et le volume, double-touchez pour sauter, pincez pour zoomer et double-touchez pour réinitialiser le zoom</string>
     <string name="t_6fee1573b4">Saut par double appui (secondes)</string>
     <string name="t_43da85c5b8">Image dans l’image</string>
     <string name="t_63b4bddb72">Continuer dans une fenêtre flottante en quittant l’application. Les vidéos d’un coffre-fort s’arrêtent.</string>
     <string name="t_d76a24280b">Continuer comme audio</string>
     <string name="t_4f4c02031b">Continuer en audio en quittant l’application ou en éteignant l’écran. Les vidéos d’un coffre-fort s’arrêtent.</string>
-    <string name="t_6f19d35891">Diffuser les vidéos des serveurs</string>
-    <string name="t_bc3056c73d">Lire les vidéos SFTP, SMB et WebDAV sans les télécharger d’abord</string>
     <string name="t_919c6ea9ea">Rotation automatique</string>
     <string name="t_81a2b04020">Faire pivoter l’écran pour correspondre à la vidéo</string>
     <string name="t_38092799bc">Lire automatiquement la vidéo suivante</string>
@@ -3891,7 +3855,6 @@
     <string name="t_3af2279f9e">Diagnostics</string>
     <string name="t_6b21fb791a">À propos</string>
     <string name="t_bc4b633bc5">Apparence et comportement</string>
-    <string name="t_c223505bc2">Stockage et accès</string>
     <string name="t_9a6f37a7bf">Rechercher dans les paramètres</string>
     <string name="t_b9e8b19d7b">Les modifications sont enregistrées automatiquement</string>
     <string name="t_f35d2c95df">Serveurs et clés SSH</string>
@@ -3958,8 +3921,6 @@
     <string name="t_8d00b44bb8">Chaque dossier conserve sa propre disposition</string>
     <string name="t_95b4091599">Les modifications de la barre d’outils s’appliquent partout</string>
     <string name="t_b4f91188f6">Dispositions des dossiers réinitialisées</string>
-    <string name="t_e5249bfc44">Navigation au-dessus du stockage interne</string>
-    <string name="t_4cfca2bfdc">La navigation démarre au stockage interne</string>
     <string name="t_e5ebde3f4c">Stockages à indexer</string>
     <string name="t_46185e8b73">Dossiers exclus</string>
     <string name="t_29d523efe9">Leurs fichiers n’apparaissent pas dans les recherches sur tout le téléphone. Une recherche dans l’un d’eux trouve quand même ses fichiers, plus lentement.</string>
@@ -3983,17 +3944,10 @@
     <string name="t_4e214abf93">Depuis une grille, l’image s’agrandit à partir de sa vignette et y revient à la fermeture. Désactivé : les images s’ouvrent et se ferment instantanément</string>
     <string name="t_c5b30f66ae">Coller dans le menu Plus</string>
     <string name="t_afea9c34ee">Coller ce que vous avez copié en dernier dans autant de dossiers que vous voulez, depuis le menu Plus</string>
-    <string name="t_6afde9656f">%s à la fois</string>
     <string name="t_03e5ecb5d0">S’applique après redémarrage</string>
-    <string name="t_86a4261d84">vérifier</string>
-    <string name="t_abe6b0adc4">%d tentatives</string>
-    <string name="t_364ae882e0">%d à la fois</string>
     <string name="t_4f5279a8eb">Reprendre là où le transfert s’est arrêté</string>
     <string name="t_bf4cffd3cf">Un à la fois</string>
     <string name="t_0d043bcb8f">Jusqu’à %d</string>
-    <string name="t_c6ee791cae">connexions automatiques</string>
-    <string name="t_830dca4c09">%d connexions</string>
-    <string name="t_0965bb6376">aucun réseau facturé</string>
     <string name="t_40269f688b">Automatique (selon la taille)</string>
     <string name="t_6ae1dfd749">Les autres attendent dans la file</string>
     <string name="t_39134a4275">Décisions mémorisées réinitialisées</string>
@@ -4190,7 +4144,6 @@
     <string name="t_3bd5607567">Aussi vers</string>
     <string name="t_a8c95f0c7d">Arrêter la sauvegarde vers %s</string>
     <string name="t_8a7074edf7">Ajouter un autre emplacement…</string>
-    <string name="t_74363da2d0">Google Drive, OneDrive, Dropbox, MEGA, un serveur ou le téléphone</string>
     <string name="t_cbf6e46655">Échec de la dernière sauvegarde : %s</string>
     <string name="t_db045a38c6">Dernière sauvegarde : %s</string>
     <string name="t_bad4cba285">Automatique après chaque modification</string>
@@ -4228,7 +4181,6 @@
     <string name="t_9580fcbce0">Texte brut</string>
     <string name="t_5ca0637080">Liens otpauth:// non chiffrés</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/AuthenticatorScreen.kt -->
-    <string name="t_2288a3dc93">Les empreintes ont changé. Saisissez votre mot de passe, puis réactivez le déverrouillage par empreinte.</string>
     <string name="t_ccd93db50e">Déverrouiller l’authentificateur</string>
     <string name="t_4df9efb0af">Échec du déverrouillage par empreinte. Saisissez votre mot de passe.</string>
     <string name="t_198b73ffd1">Confirmez votre mot de passe</string>
@@ -4311,7 +4263,6 @@
     <string name="t_deed99c272">Effacer et installer</string>
     <string name="t_b850631e38">Effacer et écrire</string>
     <string name="t_5ebe6a42aa">Le supprime de %s. Cette action est irréversible.</string>
-    <string name="t_5b1d2dd380">Il sera supprimé de %s.</string>
     <string name="t_84a5e501ad">Choisir un fichier à ajouter</string>
     <string name="t_6c406be551">Choisir une image</string>
     <string name="t_58b383b619">Ventoy (plusieurs ISO)</string>
@@ -4542,7 +4493,6 @@
     <string name="t_e182c330e2">Fusionner dans %s</string>
     <string name="t_83162cc244">Clé SSH créée. Ajoutez-la à votre compte.</string>
     <string name="t_99af2989d2">Impossible de créer la clé SSH</string>
-    <string name="t_b1f48cf481">Pour les adresses git@… et ssh://. Créez une clé, puis ajoutez-la à votre compte.</string>
     <string name="t_0fbcc70144">Créer une clé SSH</string>
     <string name="t_58b77a0edf">Ajouter sur GitHub</string>
     <string name="t_679e294a4e">Remplacer la clé…</string>
@@ -4573,7 +4523,6 @@
     <string name="t_e01abc7bbc">Connecté en tant que %s</string>
     <string name="t_848d80ca32">Non connecté</string>
     <string name="t_ada2e9e96f">Se connecter</string>
-    <string name="t_3de557c6ec">Vos dépôts</string>
     <string name="t_f391a358b0">Cloner…</string>
     <string name="t_e2b8f69ce1">Ouvrir un dossier…</string>
     <string name="t_c91e6e6a53">Dépôts</string>
@@ -5622,7 +5571,6 @@
     <string name="t_c039829136">Aucune : chaque dossier utilise la disposition par défaut</string>
     <string name="t_cc0bee788a">1 règle active</string>
     <string name="t_8a5ae78217">%d règles actives</string>
-    <string name="t_0a0ec714d3">Dossiers d’images, de musique ou de documents dans une disposition à eux</string>
     <!-- Vaults found again (core/data VaultRegistry, feature/browser) -->
     <string name="t_07c50d1cc0">Coffre-fort « %s » trouvé sur ce téléphone : il est de nouveau dans le menu</string>
     <string name="t_bf4862b529">%d coffres-forts trouvés sur ce téléphone : ils sont de nouveau dans le menu</string>
@@ -5630,8 +5578,6 @@
     <string name="t_99ba8cfa28">Aucun autre coffre-fort sur ce téléphone</string>
     <string name="t_0aa9af447a">Le coffre-fort « %s » est de nouveau dans le menu</string>
     <string name="t_93372bcf4f">%d coffres-forts sont de nouveau dans le menu</string>
-    <string name="t_e97972e73a">Masqué pour les autres applications.</string>
-    <string name="t_72c4596d43">Désinstaller ManyFile ou effacer ses données supprime ce coffre-fort et tout son contenu. Gardez-en une copie avec ses paramètres → Sauvegarder…, ou choisissez Stockage du téléphone.</string>
     <string name="t_967e7412a5">Trouver des coffres-forts…</string>
     <!-- Encrypted files opened to look at (core/data EncryptedFiles, feature/browser EncryptDialogs) -->
     <string name="t_e69a57957c">ManyFile ne peut pas afficher ce type de fichier lui-même. Déchiffrez-le pour l’ouvrir dans une autre application.</string>
@@ -5642,7 +5588,6 @@
     <string name="t_296e591b7a">Mémoriser mon choix</string>
     <string name="t_69bd4ef9fb">Afficher</string>
     <string name="t_3719021217">Toucher un fichier chiffré</string>
-    <string name="t_93ec7b2497">L’afficher dans ManyFile ou le déchiffrer, ou demander à chaque fois</string>
     <string name="t_a2ab8ba7e7">Afficher dans ManyFile</string>
     <!-- Encrypted files in Home’s categories, kept or deleted by default; Root (/) in the menu (2026-10-26) -->
     <string name="t_4d45dd261a">Crée une copie chiffrée de chaque fichier à côté de lui, dans le même dossier : photo.jpg devient photo.jpg.mfenc (AES-256). Touchez-la et saisissez le mot de passe pour l’afficher ou récupérer le fichier.</string>
@@ -5679,20 +5624,15 @@
     <string name="t_b33da0764a">Style de toutes les icônes</string>
     <string name="t_92eea96afd">Services cloud</string>
     <string name="t_26543fc0c6">Style des icônes de l’accueil</string>
-    <string name="t_a11f1065f0">Material, rond, carré, expressif ou classique</string>
     <string name="t_e450148504">Miniatures animées</string>
     <string name="t_e05da8570f">Les GIF et les images WebP animées bougent dans les listes (nécessite Miniatures)</string>
     <!-- The guided tour, cloud analysis (2026-10-26) -->
-    <string name="t_677c2c0d54">Trier, affichage, fichiers cachés, nouveau fichier ou dossier, et les outils de ce dossier : analyser son stockage, rechercher les doublons.</string>
-    <string name="t_9679b5920a">Maintenez un fichier pour le sélectionner, puis touchez-en d’autres pour les ajouter. La barre du bas les partage, copie, déplace, compresse ou supprime ; ⋮ propose le reste : chiffrer, verrouiller un dossier, et Choisir une couverture… pour mettre une image sur un dossier.</string>
     <string name="t_f04a41b6ee">Une visite qui ouvre chaque endroit au fur et à mesure : l’Accueil, le menu, vos fichiers et les Paramètres. Passez-la à tout moment : Paramètres → À propos → Visite guidée la relance.</string>
     <string name="t_42e6f31703">Toutes les photos, vidéos, chansons, documents et téléchargements du téléphone, où qu’ils soient. Ceux qui sont chiffrés y sont aussi, avec un cadenas.</string>
-    <string name="t_b0eaec0384">Google Drive, OneDrive, Dropbox et MEGA. Dans un dossier cloud, ⋮ → Analyser le stockage trouve les doublons, les anciens fichiers et ce qui prend de la place.</string>
     <string name="t_e69772cca7">Nettoyeur, analyseur de stockage, doublons, coffres-forts, partage Wi-Fi et plus. Touchez son nom pour les afficher ou les replier ; la dernière tuile ajoute ou retire des outils.</string>
     <string name="t_764ca4fdc4">Chaque stockage et chaque endroit : serveurs, stockages cloud, coffres-forts et dossiers verrouillés, et tous les outils. ☰ l’ouvre, ou un glissement depuis la gauche sur l’Accueil.</string>
     <string name="t_cbfaf37ee5">Chaque paramètre se trouve par un mot : thème, verrouillage, sauvegarde…</string>
     <string name="t_225249488b">Thème, couleurs, verre ou opaque, et la taille et le style des icônes de l’Accueil.</string>
-    <string name="t_b568b1dea0">Un code PIN, un mot de passe ou une empreinte avant l’ouverture de ManyFile. Les coffres-forts et les dossiers verrouillés ont les leurs.</string>
     <string name="t_47c80ca97f">Vos paramètres, favoris et serveurs dans un fichier ou sur Google Drive, et de retour après un nouveau téléphone ou une réinstallation.</string>
     <string name="t_9afa263bd4">C’est la fin de la visite</string>
     <string name="t_0f29677bae">Maintenez n’importe quoi pour plus d’options : fichiers, dossiers, tuiles et onglets. Paramètres → À propos → Visite guidée la relance.</string>
@@ -5704,7 +5644,6 @@
     <string name="t_056d43774d">%s ans</string>
     <string name="t_7f400c5e31">Supprimer 1 élément ?</string>
     <string name="t_a344dd8db7">Supprimer %s éléments ?</string>
-    <string name="t_e7fbcb746f">Google Drive, OneDrive, Dropbox et MEGA gardent les fichiers supprimés dans leur propre corbeille pendant un temps. Ailleurs, ils sont supprimés définitivement.</string>
     <string name="t_53e25f22e3">Suppression en arrière-plan</string>
     <string name="t_2091afac4b">Pourrait être libéré</string>
     <string name="t_1c9b58ad3d">%s dans 1 groupe</string>
@@ -5752,7 +5691,6 @@
     <string name="t_2595394c0b">Retirer %d dépôts de la liste ?</string>
     <string name="t_cf0dea84c2">Leurs dossiers et fichiers restent sur le téléphone ; ouvrez un dossier pour le lister de nouveau.</string>
     <string name="t_7ce72cd2ec">Marque sur les dossiers verrouillés</string>
-    <string name="t_9d445e6eb5">Cadenas, bouclier, clé, empreinte… ou aucune</string>
     <string name="t_0827141931">Bouclier</string>
     <string name="t_c67dd20ee8">Clé</string>
     <string name="t_63c3b20e73">Œil barré</string>
@@ -5836,7 +5774,6 @@
     <string name="t_fe22a96d30">Mettre chaque copie de %s groupes dans la corbeille ?</string>
     <string name="t_d5a9b276a6">%s fichiers, l\'original compris.</string>
     <string name="t_d470d9b3f4">%s fichiers, l\'original de chaque groupe compris.</string>
-    <string name="t_c8f1285c66">Annuler toutes les modifications ?</string>
     <string name="t_5c0865eaee">1 groupe · %s gaspillés</string>
     <string name="t_647119747d">Chiffres du stockage sur l\'accueil</string>
     <string name="t_128d9f798a">Espace utilisé et libre avec les barres de stockage. Désactivé : les barres seules</string>
@@ -5941,7 +5878,6 @@
     <string name="t_f7094075d4">Deux dossiers côte à côte. Activez-le ici, dans Grands écrans et glisser-déposer ; le double volet sur téléphone donne deux volets étroits en portrait. Ensuite, ⋮ propose de comparer les volets et de parcourir les deux ensemble, et les fichiers se glissent de l\'un à l\'autre.</string>
     <string name="t_3dc656e659">Vos dossiers, à votre façon</string>
     <string name="t_e0bc85ecd6">Grille ou liste, ce que montre chaque ligne, les miniatures et les règles d\'affichage : la disposition et le tri avec lesquels s\'ouvrent les dossiers concernés.</string>
-    <string name="t_7016f055d6">Que faire quand un fichier existe déjà, la vérification des copies, le nombre de tâches simultanées et une limite de vitesse pour les serveurs.</string>
     <string name="t_6965503d98">Chaque type de fichier réglé avec « Toujours » dans Ouvrir avec…, pour l\'effacer.</string>
     <string name="t_6dbaef26e2">Taille du texte, retour à la ligne, touches de symboles au-dessus du clavier et enregistrement automatique.</string>
     <string name="t_d6c15bf24b">Combien de temps la corbeille garde les fichiers, sa taille maximale, les emplacements récents et l\'historique d\'annulation.</string>
@@ -5962,7 +5898,6 @@
     <string name="t_46283221aa">Passage à un autre décodeur vidéo</string>
     <string name="t_4e0dd75b63">Cela modifie définitivement le fichier de l’autre application.</string>
     <string name="t_a80cdabc7d">Boutons en bas</string>
-    <string name="t_4e64fbcc88">Les boutons de chaque écran à portée du pouce. Désactivé : en haut.</string>
     <string name="t_672cae99fc">Dans l’éditeur de code. Désactivé : en haut.</string>
     <string name="t_1094799bc2">Déplacer en haut</string>
     <string name="t_0262130628">Déplacer en bas</string>
@@ -5990,7 +5925,6 @@
     <string name="t_a482e3fdde">Impossible de demander l’accès à %s</string>
     <string name="t_6210274434">phrase secrète</string>
     <string name="t_ba29b31502">Masquer pendant le défilement</string>
-    <string name="t_dcf6b50ee6">Dans les dossiers, la barre du bas s’efface pendant le défilement des fichiers et revient quand ils s’arrêtent</string>
     <string name="t_0fbdbabf49">Impression non disponible</string>
     <string name="t_c5a64a70e6">Double volet sur tablette</string>
     <string name="t_6f208e44dd">Deux dossiers côte à côte</string>
@@ -6001,7 +5935,6 @@
     <string name="t_9491c8ce85">Sur l’accueil et dans Serveurs, des tuiles au lieu d’une liste</string>
     <string name="t_37aa85e2bf">Dans les dossiers, la barre du bas s’efface pendant le défilement des fichiers et revient quand ils s’arrêtent. Désactivé : elle reste toujours</string>
     <string name="t_bf12f3e3b6">Pas encore de clé SSH</string>
-    <string name="t_73df6b24a4">GitHub ne connaît pas encore cette clé. Ajoutez-la sur GitHub, puis vérifiez de nouveau.</string>
     <string name="t_caf21b7d06">Pas encore de clé SSH. Dans les paramètres Git (⚙), créez-en une, puis ajoutez-la à votre compte sur %s.</string>
     <string name="t_9a81e71c8a">%s a refusé la clé SSH de ManyFile. Dans les paramètres Git (⚙), ajoutez la clé SSH à votre compte sur ce site.</string>
     <string name="t_a7e76fb964">Connexion impossible</string>
@@ -6027,11 +5960,6 @@
     <string name="t_4c8cc92d44">Revenir à l\'original ?</string>
     <string name="t_c4298f19c8">Toutes les modifications disparaissent. Annuler les ramène.</string>
     <string name="t_5e49715d36">Revenir à l\'original</string>
-    <string name="t_305df7f786">Dessinez sur l\'image avec un doigt.</string>
-    <string name="t_b252bf1589">Retirer le dernier trait</string>
-    <string name="t_40d76f3459">Texte à mettre sur l\'image</string>
-    <string name="t_b47a55ee49">Faites glisser un texte là où il doit être.</string>
-    <string name="t_4d7def97ed">Retirer le dernier texte</string>
     <string name="t_c5c5533844">Mono</string>
     <string name="t_3b2f5b0cf5">Vif</string>
     <string name="t_13cf34e177">Froid</string>
@@ -6039,7 +5967,6 @@
     <string name="t_5298d08bb7">Délavé</string>
     <string name="t_c70827c69d">Négatif</string>
     <string name="t_3f9af34a62">GitHub a répondu %s. Réessayez dans quelques minutes.</string>
-    <string name="t_37e9f6fd1e">Faites glisser un texte là où il doit être ; pincez-le pour l\'agrandir ou le réduire.</string>
     <string name="t_7ff212a332">Redémarrage du décodeur vidéo</string>
     <string name="t_0a98a65045">Le décodeur du téléphone n\'a pas pu lire cette vidéo. Passage à un décodeur logiciel : il peut ne pas suivre sur une grande image.</string>
     <string name="t_c7911a46bd">Un balayage latéral ouvre un nouvel onglet</string>
@@ -6048,12 +5975,7 @@
     <string name="t_bf4af0e961">Dessin sur %s</string>
     <string name="t_0b2d83c3a6">mémoire insuffisante</string>
     <string name="t_fb5adef2e2">Enregistrement d\'une copie de %s avec le dessin ; elle est dans Tâches.</string>
-    <string name="t_321f7cc419">Effacez du doigt ce qui a été dessiné ; la photo elle-même reste intacte.</string>
-    <string name="t_eaf2427ce3">Dessinez sur la vidéo du doigt : le dessin apparaît sur toute la vidéo.</string>
     <string name="t_25f085220c">Pinceau</string>
-    <string name="t_4454a456fb">Effacer le dessin</string>
-    <string name="t_befbeb5c48">Touchez à nouveau le texte pour en changer les mots. Faites-le glisser pour le déplacer ; à deux doigts, pincez pour le redimensionner et tournez pour le faire pivoter.</string>
-    <string name="t_8eab3a8c0d">Touchez la photo là où le texte doit aller, puis tapez.</string>
     <string name="t_19e07430ee">Gras</string>
     <string name="t_1616e2e540">Italique</string>
     <string name="t_2cfb7502fa">Redresser</string>
@@ -6148,4 +6070,9 @@
     <string name="t_d9172c20c2">Fichier prêt pour une autre application</string>
     <string name="t_e1f5bf5e06">Placez les quatre coins dans le cadre</string>
     <string name="t_f1f3c0c32c">Ouvrir la copie locale enregistrée</string>
+    <string name="t_56aa9c30a8">Générique de fin détecté · À suivre</string>
+    <string name="t_6fbe1fba43">Continuer à regarder</string>
+    <string name="t_98d97acb63">Détecter automatiquement les intros et génériques</string>
+    <string name="t_97f53c9358">Mémoriser la luminosité vidéo</string>
+    <string name="t_88de67ad0e">Utiliser la luminosité du système</string>
 </resources>

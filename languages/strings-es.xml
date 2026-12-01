@@ -5777,7 +5777,9 @@
     <string name="t_46345dde34">La otra aplicación no terminó de escribir el archivo</string>
     <string name="t_f1f3c0c32c">Abrir copia local guardada</string>
     <string name="t_c6a240387d">Vuelve a seleccionar el archivo si la otra aplicación lo necesita</string>
-    <!-- Legacy translations retained for older app versions. -->
-    <string name="t_2288a3dc93">Las huellas cambiaron. Introduce tu contraseña y vuelve a activar el desbloqueo con huella.</string>
-    <string name="t_ea10de95c0">Desliza para avanzar o ajustar el brillo y el volumen, toca dos veces para saltar, pellizca para ampliar</string>
+    <string name="t_56aa9c30a8">Créditos finales detectados · A continuación</string>
+    <string name="t_6fbe1fba43">Seguir viendo</string>
+    <string name="t_98d97acb63">Detectar intros y créditos automáticamente</string>
+    <string name="t_97f53c9358">Recordar brillo del vídeo</string>
+    <string name="t_88de67ad0e">Usar brillo del sistema</string>
 </resources>

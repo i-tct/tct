@@ -3093,8 +3093,10 @@
     <string name="t_8ff5fe5ca1">Аудиодорожка</string>
     <string name="t_17770471cb">Субтитры</string>
     <string name="t_ccec3eed2e">Усиление громкости: %d%%</string>
+    <string name="t_56aa9c30a8">Обнаружены финальные титры · Далее</string>
     <string name="t_2fe1274f8c">Следующее через %d с</string>
     <string name="t_14109fb22c">Воспроизвести сейчас</string>
+    <string name="t_6fbe1fba43">Продолжить просмотр</string>
     <string name="t_c3658d153a">Заставка и титры</string>
     <string name="t_060c2681e0">Для каждой серии %s.</string>
     <string name="t_0001f9e828">Здесь (%s)</string>
@@ -3109,6 +3111,9 @@
     <string name="t_d3b79657a0">Воспроизводить в фоне при выходе</string>
     <string name="t_791f6a4215">Сохранить кадр</string>
     <string name="t_106ebfa3e1">Заставка и титры…</string>
+    <string name="t_98d97acb63">Автоматически определять заставки и титры</string>
+    <string name="t_97f53c9358">Запоминать яркость видео</string>
+    <string name="t_88de67ad0e">Использовать системную яркость</string>
     <string name="t_f33d51aa0e">Транслировать на ТВ…</string>
     <string name="t_0fcf36a0aa">Усиление громкости…</string>
     <string name="t_cd0bf6606d">Ночной режим</string>

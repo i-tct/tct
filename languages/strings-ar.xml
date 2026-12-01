@@ -21,7 +21,6 @@
     <string name="t_8b19c6f0b8">استخدام بصمة الإصبع</string>
     <string name="t_c4b6838e97">هل نسيت رمز PIN؟</string>
     <string name="t_4c29f7f033">هل نسيت كلمة المرور؟</string>
-    <string name="t_3c5b6e00db">افتح القفل بقفل الشاشة، ثم أعد تعيينه من الإعدادات ← قفل التطبيق.</string>
     <string name="t_dc0bd9d65a">لإزالة القفل، انتقل إلى إعدادات Android ← التطبيقات ← ManyFile ← التخزين ← محو البيانات. تتم إعادة تعيين الإعدادات وتسجيلات الدخول، وتبقى الملفات.</string>
     <string name="t_00a8804860">استخدام قفل الشاشة</string>
     <string name="t_9ce3bd4224">حسنًا</string>
@@ -199,7 +198,6 @@
     <string name="t_3dc656e659">المجلدات على طريقتك</string>
     <string name="t_e0bc85ecd6">شبكة أو قائمة، وما يعرضه كل صف، والصور المصغّرة، وقواعد التخطيط: التخطيط والفرز اللذان تُفتح بهما المجلدات المطابقة.</string>
     <string name="t_64fd779c46">عمليات الملفات</string>
-    <string name="t_7016f055d6">ما يجب فعله عندما يكون الملف موجودًا بالفعل، والتحقق من النسخ بعد إتمامها، وعدد المهام التي تعمل في آن واحد، وحد السرعة للخوادم.</string>
     <string name="t_a535bff5bb">فتح الملفات</string>
     <string name="t_6965503d98">كل نوع ملف عيّنته بـ «دائمًا» في فتح باستخدام…، لمحوه مرة أخرى.</string>
     <string name="t_6dbaef26e2">حجم الخط، والتفاف الكلمات، ومفاتيح الرموز فوق لوحة المفاتيح، والحفظ التلقائي.</string>
@@ -210,7 +208,6 @@
     <string name="t_a16b92145a">الأشرطة والأزرار</string>
     <string name="t_486bd144dd">ضع كل زر من أزرار المجلدات في الأعلى أو الأسفل، أو أخفه، بالترتيب الذي تريده. لأدوات التحرير ومحرر الأكواد والشاشات الأخرى مفاتيحها الخاصة.</string>
     <string name="t_a34fa2ead1">قفل التطبيق</string>
-    <string name="t_b568b1dea0">رمز PIN أو كلمة مرور أو بصمة إصبع قبل فتح ManyFile. للخزنات والمجلدات المقفلة أقفالها الخاصة.</string>
     <string name="t_a2bb39746d">النسخ الاحتياطي والاستعادة</string>
     <string name="t_47c80ca97f">إعداداتك وإشاراتك المرجعية وخوادمك إلى ملف أو Google Drive، واستعادتها بعد هاتف جديد أو إعادة تثبيت.</string>
     <string name="t_9afa263bd4">انتهت الجولة</string>
@@ -1953,10 +1950,6 @@
     <string name="t_729a5e11ac">مجلد مشفّر للملفات الخاصة (AES-256).</string>
     <string name="t_f77f885e48">استخدم عبارة مرور طويلة</string>
     <string name="t_5e0c5f5742">التخزين الخاص</string>
-    <string name="t_e97972e73a">مخفي عن التطبيقات الأخرى.</string>
-    <string name="t_72c4596d43">إلغاء تثبيت ManyFile أو محو بياناته يحذف هذه الخزنة وكل ما فيها. احتفظ بنسخة من إعداداتها ← نسخ احتياطي…، أو اختر تخزين الهاتف.</string>
-    <string name="t_e53bf8741c">تخزين الهاتف</string>
-    <string name="t_120c5a0f98">في المجلد المخفي %s. يمكن للتطبيقات الأخرى رؤيته أو نسخه أو حذفه.</string>
     <string name="t_381b612344">إخفاء الخزنة</string>
     <string name="t_adbbb7c3b6">الكلمة السرية</string>
     <string name="t_c0b72a6558">اكتب هذه الكلمة في البحث لفتح الخزنة.</string>
@@ -3842,7 +3835,6 @@
     <string name="t_5c97c504a8">استخدام التخطيط الافتراضي في كل مكان</string>
     <string name="t_0bae1e7361">قائمة ⋮ كشبكة</string>
     <string name="t_948ffef4cd">بلاطات بدلًا من قائمة، للملفات المحددة</string>
-    <string name="t_7e08ebec5e">المطوّر</string>
     <string name="t_cb5d2ec041">الاستعراض فوق الذاكرة الداخلية</string>
     <string name="t_97389b5878">الصعود إلى ‎/storage و/ (للقراءة فقط في الغالب)</string>
     <string name="t_a1a5fe8e87">الفتح عند البدء</string>
@@ -3887,7 +3879,6 @@
     <string name="t_90148442f2">المهام المتزامنة</string>
     <string name="t_3fe9af15c6">إبقاء الشاشة مضاءة أثناء المهام</string>
     <string name="t_f1a7eada6d">أثناء فتح ManyFile والنسخ أو النقل</string>
-    <string name="t_812412a05e">عمليات النقل</string>
     <string name="t_066a919645">التحقق من النسخ</string>
     <string name="t_5675a80259">مقارنة كل نسخة بالمصدر (أبطأ)</string>
     <string name="t_ea67080a63">إعادة محاولات الاتصال</string>
@@ -3949,7 +3940,6 @@
     <string name="t_504c3c526d">الاستئناف عندما يتوقف تطبيق آخر عن تشغيل الصوت</string>
     <string name="t_5458351c91">الإيماءات</string>
     <!-- The text before 0.5.17, for phones not updated yet. -->
-    <string name="t_ea10de95c0">اسحب للتقديم أو لضبط السطوع ومستوى الصوت، وانقر مرتين للتخطي، واقرص للتكبير</string>
     <string name="t_b7a32b7768">اسحب للتقديم أو لضبط السطوع ومستوى الصوت، وانقر مرتين للتخطي، واقرص للتكبير وانقر مرتين لإعادة تعيين التكبير</string>
     <string name="t_6fee1573b4">تخطي بالنقر المزدوج (ثوانٍ)</string>
     <string name="t_43da85c5b8">صورة داخل صورة</string>
@@ -4018,7 +4008,6 @@
     <string name="t_3af2279f9e">التشخيص</string>
     <string name="t_6b21fb791a">حول</string>
     <string name="t_bc4b633bc5">الشكل والمظهر</string>
-    <string name="t_c223505bc2">التخزين والوصول</string>
     <string name="t_b9e8b19d7b">تُحفظ التغييرات تلقائيًا</string>
     <string name="t_f35d2c95df">الخوادم ومفاتيح SSH</string>
     <string name="t_237a582e40">%d مفاتيح</string>
@@ -4093,8 +4082,6 @@
     <string name="t_c039829136">بلا: يستخدم كل مجلد التخطيط الافتراضي</string>
     <string name="t_cc0bee788a">قاعدة واحدة مفعّلة</string>
     <string name="t_8a5ae78217">%d قواعد مفعّلة</string>
-    <string name="t_e5249bfc44">الاستعراض فوق الذاكرة الداخلية</string>
-    <string name="t_4cfca2bfdc">يبدأ الاستعراض من الذاكرة الداخلية</string>
     <string name="t_e5ebde3f4c">وحدات التخزين للفهرسة</string>
     <string name="t_46185e8b73">المجلدات المستثناة</string>
     <string name="t_29d523efe9">لا تظهر ملفاتها في عمليات البحث في الهاتف كله. البحث داخل أحدها يعثر على ملفاته، لكن أبطأ.</string>
@@ -4118,17 +4105,10 @@
     <string name="t_a2ab8ba7e7">العرض في ManyFile</string>
     <string name="t_20d00e4523">إعادة تعيين اختيار الملف الموجود</string>
     <string name="t_4b0b4eb525">سيسأل النسخ فوق ملف موجود في كل مرة.</string>
-    <string name="t_6afde9656f">%s في آن واحد</string>
     <string name="t_03e5ecb5d0">يُطبَّق بعد إعادة التشغيل</string>
-    <string name="t_86a4261d84">تحقق</string>
-    <string name="t_abe6b0adc4">%d إعادات محاولة</string>
-    <string name="t_364ae882e0">%d في آن واحد</string>
     <string name="t_4f5279a8eb">الاستئناف من حيث توقف النقل</string>
     <string name="t_bf4cffd3cf">واحد في كل مرة</string>
     <string name="t_0d043bcb8f">حتى %d</string>
-    <string name="t_c6ee791cae">اتصالات تلقائية</string>
-    <string name="t_830dca4c09">%d اتصالات</string>
-    <string name="t_0965bb6376">بلا شبكات محدودة البيانات</string>
     <string name="t_40269f688b">تلقائي (حسب الحجم)</string>
     <string name="t_6ae1dfd749">ينتظر الباقي في قائمة الانتظار</string>
     <string name="t_cee1cb8a8b">سيسأل الحذف والاستبدال مرة أخرى.</string>
@@ -4355,7 +4335,6 @@
     <string name="t_1d2af3d8af">محمي بكلمة مرورك</string>
     <string name="t_9580fcbce0">نص عادي</string>
     <string name="t_5ca0637080">روابط otpauth://‎ غير مشفّرة</string>
-    <string name="t_2288a3dc93">تغيّرت بصمات الأصابع. أدخل كلمة مرورك، ثم فعّل فتح القفل ببصمة الإصبع مرة أخرى.</string>
     <string name="t_ccd93db50e">فتح قفل المصادقة</string>
     <string name="t_4df9efb0af">فشل فتح القفل ببصمة الإصبع. أدخل كلمة مرورك.</string>
     <string name="t_198b73ffd1">تأكيد كلمة مرورك</string>
@@ -5535,20 +5514,13 @@
     <string name="t_e1a2b65df8">السطوع</string>
     <string name="t_c4fc37ad99">التباين</string>
     <string name="t_20a32bc870">التشبع</string>
-    <string name="t_321f7cc419">امسح ما رُسم بإصبعك؛ تبقى الصورة نفسها.</string>
-    <string name="t_eaf2427ce3">ارسم على الفيديو بإصبعك: يظهر على الفيديو كله.</string>
-    <string name="t_305df7f786">ارسم على الصورة بإصبعك.</string>
     <string name="t_25f085220c">فرشاة</string>
     <string name="t_a5742851f0">ممحاة</string>
     <string name="t_027f0b07b1">رفيع</string>
     <string name="t_4318f26fa3">سميك</string>
-    <string name="t_b252bf1589">إزالة آخر ضربة</string>
-    <string name="t_4454a456fb">مسح الرسم</string>
     <string name="t_33641100d7">استبدال %s؟</string>
     <string name="t_11b551521a">سيُنقل الأصل إلى سلة المحذوفات.</string>
     <string name="t_4e0dd75b63">يغيّر هذا ملف التطبيق الآخر نهائيًا.</string>
-    <string name="t_befbeb5c48">انقر على النص مرة أخرى لتغيير كلماته. اسحبه لنقله؛ وبإصبعين، اقرص لتغيير حجمه ودوّر لإدارته.</string>
-    <string name="t_8eab3a8c0d">انقر على الصورة حيث يجب أن يكون النص، واكتب.</string>
     <string name="t_19e07430ee">عريض</string>
     <string name="t_1616e2e540">مائل</string>
     <string name="t_ebb549af8c">الفيديو كله</string>
@@ -5804,4 +5776,9 @@
     <string name="t_d9172c20c2">الملف جاهز لتطبيق آخر</string>
     <string name="t_e1f5bf5e06">ضع الزوايا الأربع داخل الإطار</string>
     <string name="t_f1f3c0c32c">فتح النسخة المحلية المحفوظة</string>
+    <string name="t_56aa9c30a8">تم اكتشاف شارة النهاية · التالي</string>
+    <string name="t_6fbe1fba43">متابعة المشاهدة</string>
+    <string name="t_98d97acb63">اكتشاف المقدمات والشارات تلقائيًا</string>
+    <string name="t_97f53c9358">تذكّر سطوع الفيديو</string>
+    <string name="t_88de67ad0e">استخدام سطوع النظام</string>
 </resources>
