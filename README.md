@@ -10,9 +10,15 @@ TCT is a Rust-powered WhatsApp bot manager for personal chats and group administ
 
 ## Get started
 
-1. Choose a platform below and follow its setup guide.
-2. [Pair your WhatsApp account](https://t-ct.org/pair/qr) when prompted for a session. Keep your session ID private.
+1. Use the **Get Session ID** button below to pair your WhatsApp account. Keep your session ID private.
+2. Choose a platform and follow its setup guide.
 3. [Set up the dashboard](https://youtu.be/XxxZQ-Jd5ac) to manage your bot.
+
+<p align="center">
+<a href="https://t-ct.org/pair/qr">
+  <img src="https://t-ct.org/media/getsessionid.png" alt="Get Session ID" width="320" />
+</a>
+</p>
 
 | Platform | Setup |
 | --- | --- |
@@ -42,9 +48,7 @@ irm https://t-ct.org/dl/windows | iex
 
 </details>
 
-## Commands
-
-`.`
+<!-- . -->
 
 ## Bot languages
 
