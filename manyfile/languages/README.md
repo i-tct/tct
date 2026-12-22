@@ -53,4 +53,3 @@ shows itself in it at once (right to left for Arabic, Hebrew, Persian, Urdu…).
 1. Put `strings-<code>.xml` in this folder.
 2. Add it to `languages.json` with its SHA-256 (`sha256sum strings-<code>.xml`) and `"version": 1`.
 3. When the file changes later, raise its `version` and update its `sha256`: phones using it download it again.
-4. From the repository root, run `sh manyfile/sync-languages.sh` and commit both folders together. Existing app versions use the root `languages/` URLs.
