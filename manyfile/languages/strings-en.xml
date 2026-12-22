@@ -151,6 +151,8 @@
     <string name="t_bd001d4d31">This build has no zsh</string>
     <string name="t_07c50d1cc0">Vault “%s” found on this phone: it is in the menu again</string>
     <string name="t_bf4862b529">%d vaults found on this phone: they are in the menu again</string>
+    <!-- app/src/main/kotlin/tct/manyfile/StartupUi.kt -->
+    <string name="t_33ce417454">Loading…</string>
     <!-- app/src/main/kotlin/tct/manyfile/TerminalActivity.kt -->
     <string name="t_ade89a27f4">Open the terminal</string>
     <string name="t_3cf48aeba6">The terminal is locked</string>
@@ -252,13 +254,13 @@
     <string name="t_86497a4694">Wi-Fi sharing</string>
     <string name="t_4f4deb952b">Shown while sharing on Wi-Fi</string>
     <!-- app/src/main/kotlin/tct/manyfile/tiles/QuickTiles.kt -->
-    <string name="t_fef57540fd">Syncing 1 folder</string>
-    <string name="t_312710317e">Syncing %d folders</string>
-    <!-- app/src/main/kotlin/tct/manyfile/widgets/StorageWidget.kt -->
     <string name="t_5ca99266c1">Cleaning…</string>
     <string name="t_9012295c16">Nothing to clean</string>
     <string name="t_62bd6459be">Freeing %1$s (%2$d items)</string>
     <string name="t_2033d3e5ac">Quick clean failed: %s</string>
+    <string name="t_fef57540fd">Syncing 1 folder</string>
+    <string name="t_312710317e">Syncing %d folders</string>
+    <!-- app/src/main/kotlin/tct/manyfile/widgets/StorageWidget.kt -->
     <string name="t_c1b27e77cd">%1$s free of %2$s</string>
     <string name="t_09e871c98f">Images</string>
     <string name="t_a862c2b21b">Downloads</string>
@@ -1111,6 +1113,10 @@
     <string name="t_348190873e">Shares can only be renamed on the server</string>
     <string name="t_4cf5340533">Shares can only be removed on the server</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/SshConnections.kt -->
+    <string name="t_d55fcfd628">%s could not reach %s</string>
+    <string name="t_8815714a89">The server it connects through was removed. Choose another in the server settings.</string>
+    <string name="t_fd52ac749b">These servers connect through each other</string>
+    <string name="t_d31ec71120">Couldn\'t connect through %s</string>
     <string name="t_6eb5f1993a">SSH key missing. Choose one in the server settings.</string>
     <string name="t_771e05f27b">Disconnected</string>
     <string name="t_c333a1e623">Invalid server response. Try again.</string>
@@ -1396,6 +1402,8 @@
     <string name="t_7e3d2c1338">Different storage device</string>
     <string name="t_a6f41200b6">Input/output error</string>
     <string name="t_aba442733b">Internal error</string>
+    <!-- core/model/src/main/kotlin/tct/manyfile/core/model/Remote.kt -->
+    <string name="t_0199794c4e">through %s</string>
     <!-- core/model/src/main/kotlin/tct/manyfile/core/model/Settings.kt -->
     <string name="t_8b656a5dd9">Cover</string>
     <string name="t_666bd59a99">Vinyl</string>
@@ -2079,7 +2087,6 @@
     <string name="t_c2e4747903">Save to ManyFile</string>
     <string name="t_f5f072a7c0">Saving to %s…</string>
     <string name="t_cf2d975502">Save %d files here</string>
-    <string name="t_33ce417454">Loading…</string>
     <string name="t_65d318a4fa">No files to save</string>
     <string name="t_fb649a9c47">and %d more</string>
     <string name="t_f142818a71">Save to</string>
@@ -3072,6 +3079,8 @@
     <string name="t_ec2cb0594b">Change cover photo…</string>
     <string name="t_c8ab32c385">Set cover photo…</string>
     <string name="t_8bb501781e">Remove cover photo</string>
+    <string name="t_6c765bb02c">Play on tap</string>
+    <string name="t_d11cfad48a">Tap a song to play it without opening the player</string>
     <string name="t_42c9942ef3">Stop and clear queue</string>
     <string name="t_e53407cfe1">Player</string>
     <string name="t_8670cb1f9e">Lyrics</string>
@@ -3281,12 +3290,16 @@
     <string name="t_b85ff05208">Small file</string>
     <string name="t_dab7a34f15">Saved next to the first photo.</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/SeriesScreen.kt -->
+    <string name="t_341caf1b9a">Scan for videos</string>
     <string name="t_e7f76b77a7">Shows</string>
     <string name="t_e6b228a410">No series found. Episodes are found by their names, such as “Show S01E02.mkv” or “Episode 2.mp4” in a “Show/Season 1” folder.</string>
     <string name="t_ce37069eab">%d seasons</string>
     <string name="t_bb4f08e94b">%d episodes</string>
     <string name="t_d866fad3ff">All watched</string>
     <string name="t_660aa315b7">%d watched</string>
+    <string name="t_9551de851f">No videos found in this folder</string>
+    <string name="t_1d0fd5dbda">Video scan complete</string>
+    <string name="t_3b180dfc08">Couldn\'t scan videos</string>
     <string name="t_661f21d640">Season %d</string>
     <string name="t_eaa8eb7e71">Options for season %d</string>
     <string name="t_ce54c56994">Mark season as watched</string>
@@ -3340,7 +3353,6 @@
     <string name="t_f45380c0ac">This phone has no Wi-Fi address</string>
     <string name="t_6a05d58356">Couldn\'t cast: %s</string>
     <string name="t_6a7191497a">Couldn\'t play video</string>
-    <string name="t_ad575e89bc">Skip intro</string>
     <string name="t_c5db3d91c4">Crop</string>
     <string name="t_b148ed24bf">Stretch</string>
     <string name="t_dab564d809">Fit</string>
@@ -3351,25 +3363,22 @@
     <string name="t_8ff5fe5ca1">Audio track</string>
     <string name="t_17770471cb">Subtitles</string>
     <string name="t_ccec3eed2e">Volume boost: %d%%</string>
-    <string name="t_56aa9c30a8">End credits detected · Up next</string>
     <string name="t_2fe1274f8c">Next in %d s</string>
     <string name="t_14109fb22c">Play now</string>
     <string name="t_6fbe1fba43">Keep watching</string>
     <string name="t_c3658d153a">Intro and credits</string>
     <string name="t_060c2681e0">For every episode of %s.</string>
     <string name="t_0001f9e828">Here (%s)</string>
-    <string name="t_d5c276fc49">Intro starts</string>
-    <string name="t_08a009fc6e">Intro ends</string>
-    <string name="t_93039e609d">Not set</string>
-    <string name="t_f3f91f5004">End credits start</string>
-    <string name="t_1c5009196a">%s before the end</string>
-    <string name="t_a80f3e9361">Skip intro shows while the intro plays. When the end credits start, the next episode follows after a countdown.</string>
+    <string name="t_d8bdf5c22b">Enter times in seconds, or use the current position. These are approximate for every episode.</string>
+    <string name="t_e3ad3324d9">Intro starts (seconds)</string>
+    <string name="t_e190d39662">Intro ends (seconds)</string>
+    <string name="t_50ba8a7b53">Skip last seconds</string>
+    <string name="t_880d41d28a">The intro and ending are skipped automatically. The next episode plays when auto-next is on.</string>
     <string name="t_d3aa3ae544">Double-tap to reset zoom</string>
     <string name="t_f3357ceb1d">Play in background</string>
     <string name="t_d3b79657a0">Play in background on exit</string>
     <string name="t_791f6a4215">Save frame</string>
     <string name="t_106ebfa3e1">Intro and credits…</string>
-    <string name="t_98d97acb63">Detect intros and credits automatically</string>
     <string name="t_97f53c9358">Remember video brightness</string>
     <string name="t_88de67ad0e">Use system brightness</string>
     <string name="t_f33d51aa0e">Cast to TV…</string>
@@ -3510,6 +3519,10 @@
     <string name="t_cee48b11fe">Not saved: %s</string>
     <string name="t_85dab4ffa8">Connected · home folder %s</string>
     <string name="t_3cfdd883ac">Test and save</string>
+    <string name="t_2e27bdebcd">Connect through</string>
+    <string name="t_6be3ac14cb">No, connect directly</string>
+    <string name="t_da777edafc">Another of your servers, for a computer that only it can reach</string>
+    <string name="t_d436fbe9d3">The address above is as %s sees it. For a tunnel that ends there, enter localhost and the tunnel\'s port.</string>
     <string name="t_f74c5aa5a7">Address can\'t contain spaces</string>
     <string name="t_65d6e1e5c0">Address only. Enter shares and folders in Start folder.</string>
     <string name="t_04a315c4cd">Address only. Enter folders in Start folder.</string>
@@ -3928,6 +3941,7 @@
     <string name="t_19de95033d">Saved automatically to a ManyFile folder</string>
     <string name="t_f6005584e2">Backing up…</string>
     <string name="t_bc3ec50969">Last backup %s</string>
+    <string name="t_7e9837d016">made when something changes</string>
     <string name="t_c60bd5d348">Not backed up yet</string>
     <string name="t_f012e3b37e">Back up to the cloud</string>
     <string name="t_3310b07eb6">No cloud account. Add Google Drive here, or OneDrive, Dropbox, pCloud or MEGA from the menu\'s Cloud.</string>
@@ -5058,6 +5072,7 @@
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/GitScreens.kt -->
     <string name="t_88adfb7df5">Git settings</string>
     <string name="t_5b010e0b46">Commit author</string>
+    <string name="t_93039e609d">Not set</string>
     <string name="t_e01abc7bbc">Signed in as %s</string>
     <string name="t_848d80ca32">Not signed in</string>
     <string name="t_1903e34a9f">https:// and SSH addresses work. Private repositories over https:// need sign-in or a personal access token; over SSH, your SSH key.</string>
@@ -5614,6 +5629,7 @@
     <string name="t_98ff4ccdcf">Into My Drive</string>
     <string name="t_3a38237fed">Add a place…</string>
     <string name="t_a73842af4c">%s waiting</string>
+    <string name="t_1836335030">Nothing new %s</string>
     <string name="t_9eeb34c4fb">Includes subfolders except hidden ones and Screenshots (add it separately).</string>
     <string name="t_2a33df93a2">Backup folder</string>
     <string name="t_46d81e2cf7">In each place. Each folder gets its own subfolder.</string>
@@ -5933,12 +5949,15 @@
     <string name="t_3a4758c3cc">Arrow</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/ImageViewerScreen.kt -->
     <string name="t_4dd57e9137">Rotate view</string>
+    <string name="t_ba50038d98">Copy picture</string>
     <string name="t_710de69baf">All images</string>
     <string name="t_001d54c280">Slideshow</string>
     <string name="t_4d85b47e97">Set as…</string>
     <string name="t_800a8aade2">Print…</string>
     <string name="t_5bf51225d2">Couldn\'t print image</string>
     <string name="t_722d76656a">Delete image?</string>
+    <string name="t_5e50729f48">Picture copied</string>
+    <string name="t_581cd5a98a">Couldn\'t copy the picture</string>
     <string name="t_e8f63a0202">Set as</string>
     <string name="t_f20e5a7689">Couldn\'t load this picture. Check the connection.</string>
     <string name="t_5af0e0504a">This picture can\'t be shown: it is damaged, or in a form Android can\'t read.</string>
