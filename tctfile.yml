@@ -149,7 +149,7 @@ BOTS:
   # ========================================
   # - SESSION_ID: "tct_3_tertiary"
   #   TIMEZONE: "Asia/Tokyo"
-  #   PREFIX: "/"
+  #   PREFIX: "."
   #   OPENWEATHER_API_KEY: "key_3"
   #   ALIVE_IMAGES: *default_alive_images
   #   WELCOME_IMAGES: *default_welcome_images
@@ -160,7 +160,7 @@ BOTS:
   # ========================================
   # - SESSION_ID: "tct_4_quart"
   #   TIMEZONE: "Europe/London"
-  #   PREFIX: "?"
+  #   PREFIX: "."
   #   OPENWEATHER_API_KEY: "key_4"
   #   ALIVE_IMAGES: *default_alive_images
   #   WELCOME_IMAGES: *default_welcome_images
