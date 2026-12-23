@@ -461,6 +461,8 @@
     <string name="t_dd5e64a627">Não foi possível iniciar o envio para Google Drive</string>
     <string name="t_e1b0e1cfce">Envio para Google Drive falhou: %s</string>
     <string name="t_5ddb392fce">Falha ao iniciar sessão no Google Drive</string>
+    <string name="t_14397ca22d">O Google Drive tem demasiados pedidos. Tente novamente dentro de um minuto.</string>
+    <string name="t_4912cf0a32">A Google está a recusar o ManyFile neste momento. A sua conta está bem: tente mais tarde.</string>
     <string name="t_4b562b29a9">sem conta Drive</string>
     <string name="t_7d3e7f77f6">não encontrado no Drive</string>
     <string name="t_7b2a6132f7">não é uma pasta</string>

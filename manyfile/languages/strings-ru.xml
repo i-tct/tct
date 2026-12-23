@@ -461,6 +461,8 @@
     <string name="t_dd5e64a627">Не удалось начать загрузку на Google Drive</string>
     <string name="t_e1b0e1cfce">Загрузка на Google Drive не удалась: %s</string>
     <string name="t_5ddb392fce">Ошибка входа в Google Drive</string>
+    <string name="t_14397ca22d">Слишком много запросов к Google Drive. Повторите попытку через минуту.</string>
+    <string name="t_4912cf0a32">Google сейчас отклоняет запросы ManyFile. С вашим аккаунтом всё в порядке: повторите попытку позже.</string>
     <string name="t_4b562b29a9">нет аккаунта Drive</string>
     <string name="t_7d3e7f77f6">не найдено на Drive</string>
     <string name="t_7b2a6132f7">не папка</string>

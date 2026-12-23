@@ -473,6 +473,8 @@
     <string name="t_dd5e64a627">No se pudo iniciar la subida a Google Drive</string>
     <string name="t_e1b0e1cfce">Error en la subida a Google Drive: %s</string>
     <string name="t_5ddb392fce">Error al iniciar sesión en Google Drive</string>
+    <string name="t_14397ca22d">Google Drive tiene demasiadas solicitudes. Inténtalo de nuevo en un minuto.</string>
+    <string name="t_4912cf0a32">Google rechaza a ManyFile en este momento. Tu cuenta está bien: inténtalo más tarde.</string>
     <string name="t_4b562b29a9">no hay cuenta de Drive</string>
     <string name="t_7d3e7f77f6">no se encuentra en Drive</string>
     <string name="t_7b2a6132f7">no es una carpeta</string>

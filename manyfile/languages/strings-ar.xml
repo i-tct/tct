@@ -470,6 +470,8 @@
     <string name="t_dd5e64a627">تعذّر بدء الرفع إلى Google Drive</string>
     <string name="t_e1b0e1cfce">فشل الرفع إلى Google Drive: ‏%s</string>
     <string name="t_5ddb392fce">فشل تسجيل الدخول إلى Google Drive</string>
+    <string name="t_14397ca22d">طلبات كثيرة جدًا على Google Drive. حاول مرة أخرى بعد دقيقة.</string>
+    <string name="t_4912cf0a32">ترفض Google تطبيق ManyFile في الوقت الحالي. حسابك سليم: حاول لاحقًا.</string>
     <string name="t_4b562b29a9">لا يوجد حساب Drive</string>
     <string name="t_7d3e7f77f6">غير موجود على Drive</string>
     <string name="t_7b2a6132f7">ليس مجلدًا</string>

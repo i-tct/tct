@@ -522,7 +522,6 @@
     <string name="t_bd7f28d59d">Couldn\'t connect to Google Drive: %s</string>
     <string name="t_dd5e64a627">Couldn\'t start Google Drive upload</string>
     <string name="t_e1b0e1cfce">Google Drive upload failed: %s</string>
-    <string name="t_5ddb392fce">Google Drive sign-in failed</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/cloud/DriveProvider.kt -->
     <string name="t_4b562b29a9">no Drive account</string>
     <string name="t_7d3e7f77f6">not found on Drive</string>
@@ -537,6 +536,10 @@
     <string name="t_94cda2c329">is a folder</string>
     <string name="t_84b49317d1">Drive files cannot be appended to</string>
     <string name="t_1d01fd0607">Google Docs files are read-only</string>
+    <!-- core/data/src/main/kotlin/tct/manyfile/core/data/cloud/DriveRefusal.kt -->
+    <string name="t_14397ca22d">Google Drive has too many requests. Try again in a minute.</string>
+    <string name="t_00734e6c89">Google Drive session expired. Sign in again.</string>
+    <string name="t_4912cf0a32">Google is refusing ManyFile at the moment. Your account is fine: try again later.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/cloud/DropboxApi.kt -->
     <string name="t_13eee6c1c0">Couldn\'t connect to Dropbox: %s</string>
     <string name="t_d498cffd6c">Dropbox sign-in failed (HTTP %s)</string>
@@ -559,7 +562,6 @@
     <string name="t_269dbb364f">Google Drive not available in this build</string>
     <string name="t_969e979045">Google sign-in failed: %s</string>
     <string name="t_42031f9957">Google did not return a refresh token</string>
-    <string name="t_00734e6c89">Google Drive session expired. Sign in again.</string>
     <string name="t_4b7747df34">Couldn\'t connect to %s: %s</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/cloud/LocalMega.kt -->
     <string name="t_8fdfb87825">MEGA\'s Rubbish bin only takes what is deleted</string>
@@ -2115,6 +2117,7 @@
     <string name="t_679e76874b">Delete parts after joining</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/TabContent.kt -->
     <string name="t_3a281c3f99">Close filter</string>
+    <string name="t_ada2e9e96f">Sign in</string>
     <string name="t_f870d12c29">From file index (updated %s) · Tap to search live</string>
     <string name="t_1e45b423bf">Offline (%s) · Showing cached listing</string>
     <string name="t_b2a47bde60">ManyFile sees the Drive files it made and those you choose.</string>
@@ -2929,7 +2932,6 @@
     <string name="t_9b7fe0812f">"  Signing in… (the first time, MEGA loads the whole file list)"</string>
     <string name="t_e49d5ebba1">Forgot the password? MEGA can only reset it with your recovery key, on mega.nz.</string>
     <string name="t_04a212215e">Confirm</string>
-    <string name="t_ada2e9e96f">Sign in</string>
     <!-- feature/home/src/main/kotlin/tct/manyfile/feature/home/RecentRows.kt -->
     <string name="t_d7854118cd">Any time</string>
     <string name="t_0e61c13b4b">Last %d days</string>

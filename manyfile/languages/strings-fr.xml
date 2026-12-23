@@ -415,6 +415,8 @@
     <string name="t_dd5e64a627">Impossible de démarrer l’envoi vers Google Drive</string>
     <string name="t_e1b0e1cfce">Échec de l’envoi vers Google Drive : %s</string>
     <string name="t_5ddb392fce">Échec de la connexion à Google Drive</string>
+    <string name="t_14397ca22d">Google Drive reçoit trop de demandes. Réessayez dans une minute.</string>
+    <string name="t_4912cf0a32">Google refuse ManyFile en ce moment. Votre compte n’est pas en cause : réessayez plus tard.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/cloud/DriveProvider.kt -->
     <string name="t_4b562b29a9">aucun compte Drive</string>
     <string name="t_7d3e7f77f6">introuvable sur Drive</string>
