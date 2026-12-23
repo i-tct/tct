@@ -3955,6 +3955,7 @@
     <string name="t_7e904cd27a">Continuar a reproduzir após sair do leitor</string>
     <string name="t_60addfda2c">Barra A reproduzir</string>
     <string name="t_f2c3a5e090">Controlos de reprodução na parte inferior do Início e do explorador de ficheiros</string>
+    <string name="t_baa4c7af9d">Mostra a música e os seus controlos na parte inferior do Início e do explorador de ficheiros. Desativado: só aparecem na notificação</string>
     <string name="t_4a6bf7d751">Atalho A reproduzir</string>
     <string name="t_c0580addf8">Mostrar A Reproduzir no Início e no menu de navegação quando a barra está desligada</string>
     <string name="t_a045b97f0f">Lembrar fila de reprodução</string>

@@ -3777,6 +3777,7 @@
     <string name="t_7e904cd27a">Continuer la lecture après avoir quitté le lecteur</string>
     <string name="t_60addfda2c">Barre de lecture en cours</string>
     <string name="t_f2c3a5e090">Commandes de lecture en bas de l’accueil et de l’explorateur de fichiers</string>
+    <string name="t_baa4c7af9d">Affiche le morceau et ses commandes en bas de l’accueil et de l’explorateur de fichiers. Désactivé : ils n’apparaissent que dans la notification</string>
     <string name="t_a045b97f0f">Mémoriser la file</string>
     <string name="t_bb64742f27">Restaurer la dernière chanson après un redémarrage</string>
     <string name="t_3d4da20a52">Ignorer les silences</string>

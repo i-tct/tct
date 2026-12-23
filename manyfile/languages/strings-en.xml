@@ -127,7 +127,6 @@
     <string name="t_5fbaeb25e2">No browser found</string>
     <string name="t_b283e9cec3">Signed out of %s</string>
     <string name="t_afac332a99">Signed out of MEGA</string>
-    <string name="t_1c388f146f">Now playing</string>
     <string name="t_deccaac6e9">Press back again to exit</string>
     <string name="t_49bec33b37">Tag: %s</string>
     <string name="t_73dd2f312b">Large files</string>
@@ -4243,10 +4242,8 @@
     <string name="t_3d08307f67">Save while typing (local files)</string>
     <string name="t_0559f5ef86">Background playback</string>
     <string name="t_7e904cd27a">Keep playing after leaving the player</string>
-    <string name="t_60addfda2c">Now playing bar</string>
-    <string name="t_f2c3a5e090">Playback controls at the bottom of Home and the file browser</string>
-    <string name="t_4a6bf7d751">Now playing shortcut</string>
-    <string name="t_c0580addf8">Show Now Playing on Home and in the navigation menu when the bar is off</string>
+    <string name="t_1c388f146f">Now playing</string>
+    <string name="t_baa4c7af9d">Show the song and its controls at the bottom of Home and the file browser. Off: only the notification shows them</string>
     <string name="t_a045b97f0f">Remember queue</string>
     <string name="t_bb64742f27">Restore the last song after a restart</string>
     <string name="t_3d4da20a52">Skip silence</string>

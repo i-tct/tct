@@ -3950,6 +3950,7 @@
     <string name="t_7e904cd27a">Seguir reproduciendo al salir del reproductor</string>
     <string name="t_60addfda2c">Barra de reproducción</string>
     <string name="t_f2c3a5e090">Controles de reproducción en la parte inferior de Inicio y del explorador de archivos</string>
+    <string name="t_baa4c7af9d">Muestra la canción y sus controles en la parte inferior de Inicio y del explorador de archivos. Desactivado: solo aparecen en la notificación</string>
     <string name="t_4a6bf7d751">Acceso directo a la reproducción actual</string>
     <string name="t_c0580addf8">Mostrar la reproducción actual en Inicio y en el menú de navegación cuando la barra está desactivada</string>
     <string name="t_a045b97f0f">Recordar la cola</string>
