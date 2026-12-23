@@ -3044,8 +3044,8 @@
     <string name="t_c7dfb6f1d9">Paused</string>
     <string name="t_7ef25a76e3">Running…</string>
     <!-- feature/jobs/src/main/kotlin/tct/manyfile/feature/jobs/JobService.kt -->
-    <string name="t_656752d537">Working in a vault</string>
     <string name="t_ab15b3fb1f">%d more queued</string>
+    <string name="t_656752d537">Working in a vault</string>
     <string name="t_0cd9fc2f71">Progress of copies, moves and other jobs</string>
     <!-- feature/jobs/src/main/kotlin/tct/manyfile/feature/jobs/PausedJobs.kt -->
     <string name="t_b3bd0b5a70">Resume</string>
@@ -4218,8 +4218,8 @@
     <string name="t_38e542fa30">Off: wait for an unmetered network</string>
     <string name="t_fe576212f0">Speed limit per download (KB/s, 0 = none)</string>
     <string name="t_9b9e7d0441">Reset all file types to automatic</string>
-    <string name="t_f79746cfb9">Delete button in viewers</string>
-    <string name="t_c2085a0ed4">Show Delete on screen in the image viewer and video player, instead of in the More menu</string>
+    <string name="t_71cc41e692">Delete button in the image viewer</string>
+    <string name="t_73dc33be9c">Show Delete on screen when a picture is open, instead of in the More menu</string>
     <string name="t_f6a91d2e99">Picture opening animation</string>
     <string name="t_4e214abf93">From a grid, a picture grows out of its tile and shrinks back into it. Off: pictures open and close at once</string>
     <string name="t_f0ca7dfbe8">Built-in document scanner</string>

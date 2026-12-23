@@ -3928,6 +3928,8 @@
     <string name="t_9b9e7d0441">Repor todos os tipos de ficheiro para automático</string>
     <string name="t_f79746cfb9">Botão Eliminar nos visualizadores</string>
     <string name="t_c2085a0ed4">Mostrar Eliminar no ecrã no visualizador de imagens e no leitor de vídeo, em vez de no menu Mais</string>
+    <string name="t_71cc41e692">Botão Eliminar no visualizador de imagens</string>
+    <string name="t_73dc33be9c">Mostrar Eliminar no ecrã quando uma imagem está aberta, em vez de no menu Mais</string>
     <string name="t_f6a91d2e99">Animação de abertura de imagem</string>
     <string name="t_4e214abf93">A partir de uma grelha, uma imagem cresce do seu bloco e encolhe de volta. Desligado: imagens abrem e fecham de imediato</string>
     <string name="t_f0ca7dfbe8">Digitalizador de documentos integrado</string>

@@ -3924,6 +3924,8 @@
     <string name="t_9b9e7d0441">Restablecer todos los tipos de archivo a automático</string>
     <string name="t_f79746cfb9">Botón Eliminar en los visores</string>
     <string name="t_c2085a0ed4">Muestra Eliminar en pantalla en el visor de imágenes y en el reproductor de vídeo, en lugar de en el menú Más</string>
+    <string name="t_71cc41e692">Botón Eliminar en el visor de imágenes</string>
+    <string name="t_73dc33be9c">Muestra Eliminar en pantalla al abrir una imagen, en lugar de en el menú Más</string>
     <string name="t_f6a91d2e99">Animación al abrir imágenes</string>
     <string name="t_4e214abf93">Desde una cuadrícula, la imagen crece desde su miniatura y vuelve a ella al cerrarse. Desactivado: las imágenes se abren y se cierran al instante</string>
     <string name="t_f0ca7dfbe8">Escáner de documentos integrado</string>

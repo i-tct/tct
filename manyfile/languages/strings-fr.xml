@@ -3940,6 +3940,8 @@
     <string name="t_9318c284b8">glisser-déposer</string>
     <string name="t_f79746cfb9">Bouton Supprimer dans les visionneuses</string>
     <string name="t_c2085a0ed4">Afficher Supprimer à l’écran dans la visionneuse d’images et le lecteur vidéo, au lieu du menu Plus</string>
+    <string name="t_71cc41e692">Bouton Supprimer dans la visionneuse d’images</string>
+    <string name="t_73dc33be9c">Afficher Supprimer à l’écran quand une image est ouverte, au lieu du menu Plus</string>
     <string name="t_f6a91d2e99">Animation d’ouverture des images</string>
     <string name="t_4e214abf93">Depuis une grille, l’image s’agrandit à partir de sa vignette et y revient à la fermeture. Désactivé : les images s’ouvrent et se ferment instantanément</string>
     <string name="t_c5b30f66ae">Coller dans le menu Plus</string>
