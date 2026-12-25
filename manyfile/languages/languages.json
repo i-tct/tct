@@ -6,45 +6,45 @@
       "name": "French",
       "native": "Français",
       "rtl": false,
-      "version": 92,
+      "version": 93,
       "file": "strings-fr.xml",
-      "sha256": "f60ce1965a5bda71672e04b921ed0494b6b50fb29d8b56369d73db07be7293ee"
+      "sha256": "11a95086be812750f71a8e44806c08141e3b3e31878609559c42a5d10088fe18"
     },
     {
       "code": "ar",
       "name": "Arabic",
       "native": "العربية",
       "rtl": true,
-      "version": 16,
+      "version": 17,
       "file": "strings-ar.xml",
-      "sha256": "946c5af05dd9e30f8578f2239dc47cc24d051619e195774dbc1bd2aa8536e736"
+      "sha256": "bac732a56b7f50dd9bd8e8e53051d89f6bae533fef9f6f142b4cb526cb091b4b"
     },
     {
       "code": "es",
       "name": "Spanish",
       "native": "Español",
       "rtl": false,
-      "version": 14,
+      "version": 15,
       "file": "strings-es.xml",
-      "sha256": "96fe7b12ddb7f401dc27ff1c84ff2b40a624833b0cc1e91c03d58502d8048588"
+      "sha256": "a865a5d70828d946577173dba9f3f240bda9f95db93ca24e1f175077fe8d277d"
     },
     {
       "code": "ru",
       "name": "Russian",
       "native": "Русский",
       "rtl": false,
-      "version": 6,
+      "version": 7,
       "file": "strings-ru.xml",
-      "sha256": "c3e3d47509cc224207d33166f0e5b6a791c9eedfa1202d3eecf07de5c79aaa18"
+      "sha256": "9b3d91df9f45418611c958642f0cd82f5d7a815bfba3473e6da80a89c242c2d5"
     },
     {
       "code": "pt",
       "name": "Portuguese",
       "native": "Português",
       "rtl": false,
-      "version": 6,
+      "version": 7,
       "file": "strings-pt.xml",
-      "sha256": "898dcf1a7c95acc6e3b4593b39bde61efb6a99ee3f19fa2c6f4aa3bdd79f6aab"
+      "sha256": "10b44b086b31fd7c2e14c65ed4b902cc0123e16ea634ada03e28912306824a3c"
     }
   ]
 }

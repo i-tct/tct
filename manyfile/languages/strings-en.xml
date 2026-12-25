@@ -259,12 +259,24 @@
     <string name="t_2033d3e5ac">Quick clean failed: %s</string>
     <string name="t_fef57540fd">Syncing 1 folder</string>
     <string name="t_312710317e">Syncing %d folders</string>
+    <!-- app/src/main/kotlin/tct/manyfile/widgets/SeriesWidget.kt -->
+    <string name="t_feb5bead8e">%s left</string>
+    <string name="t_021f6fec2f">Next: %s</string>
+    <string name="t_8fca30f774">Continue watching</string>
+    <string name="t_65624cf3dd">Nothing to continue. Tap to open Series.</string>
     <!-- app/src/main/kotlin/tct/manyfile/widgets/StorageWidget.kt -->
     <string name="t_c1b27e77cd">%1$s free of %2$s</string>
     <string name="t_09e871c98f">Images</string>
     <string name="t_a862c2b21b">Downloads</string>
     <string name="t_76eec760c9">Recent</string>
     <string name="t_fa893d87e1">Clean</string>
+    <!-- app/src/main/kotlin/tct/manyfile/widgets/ToolsWidget.kt -->
+    <string name="t_5819778898">Git</string>
+    <string name="t_acca64b835">Servers</string>
+    <string name="t_4853c808b1">Authenticator</string>
+    <string name="t_268c24d297">Downloader</string>
+    <string name="t_131260cbfb">Music</string>
+    <string name="t_020b418324">Basket</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/BatchRename.kt -->
     <string name="t_7cf99b4a1b">Invalid regular expression</string>
     <string name="t_5bf58d89c6">Duplicate name</string>
@@ -855,7 +867,6 @@
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/media/EngineFiles.kt -->
     <string name="t_445c57385f">Too many files named %s in %s</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/media/MediaCategories.kt -->
-    <string name="t_131260cbfb">Music</string>
     <string name="t_38adb0a141">Recordings</string>
     <string name="t_bbedf3df81">Call recordings</string>
     <string name="t_4da9c9af96">Camera</string>
@@ -1000,12 +1011,13 @@
     <string name="t_ff73bfe261">Making a PDF of %d photos</string>
     <string name="t_f7da0d8f7d">Saved as %s: 1 page (%s)</string>
     <string name="t_2876fe00ef">Saved as %s: %d pages (%s)</string>
+    <!-- core/data/src/main/kotlin/tct/manyfile/core/data/provider/BasketProvider.kt -->
+    <string name="t_bbcda4b051">Read-only location</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/provider/LocalProvider.kt -->
     <string name="t_c7c5d0af2e">Can\'t rename the root folder</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/provider/MediaProvider.kt -->
     <string name="t_d292af86c8">Collection not found</string>
     <string name="t_01e49e3a0d">Media permission required</string>
-    <string name="t_bbcda4b051">Read-only location</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/provider/ProviderRegistry.kt -->
     <string name="t_322d415426">Unsupported location: %s</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/provider/RecentProvider.kt -->
@@ -1090,6 +1102,7 @@
     <string name="t_f3658a7cbc">The server refused the upload</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/SecretStore.kt -->
     <string name="t_cff2437ae3">Couldn\'t save to secure storage</string>
+    <string name="t_117b87dc07">Couldn\'t read from secure storage</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/SftpProvider.kt -->
     <string name="t_3d24273be4">Already exists</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/SmbConnections.kt -->
@@ -1119,6 +1132,7 @@
     <string name="t_fd52ac749b">These servers connect through each other</string>
     <string name="t_d31ec71120">Couldn\'t connect through %s</string>
     <string name="t_6eb5f1993a">SSH key missing. Choose one in the server settings.</string>
+    <string name="t_724f5fe703">This build of ManyFile has no TCX</string>
     <string name="t_771e05f27b">Disconnected</string>
     <string name="t_c333a1e623">Invalid server response. Try again.</string>
     <string name="t_83ba27f71d">Server key not trusted</string>
@@ -1129,6 +1143,20 @@
     <string name="t_dff2603977">Unsupported private key (%s)</string>
     <string name="t_ed8ca8b999">Couldn\'t derive the public key</string>
     <string name="t_baee79a640">Couldn\'t create %s key (%s)</string>
+    <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/Tcx.kt -->
+    <string name="t_251d37d536">The computer</string>
+    <string name="t_86f1e1bbc7">TCX could not connect</string>
+    <string name="t_301ae27d55">through the relay</string>
+    <string name="t_7a4cc7e187">directly</string>
+    <string name="t_ed1cff66d6">A code has 16 letters and digits</string>
+    <string name="t_457763aa9a">No computer waits with this code. Check it, or make a new one there: sudo tcx pair</string>
+    <string name="t_f12e2f8712">%s is not connected now. Is it on, and on the internet?</string>
+    <string name="t_95544567ff">%s is there, but its SSH server does not answer</string>
+    <string name="t_04fc9015ec">This phone is not paired with %s any more. Pair it again in the server\'s settings.</string>
+    <string name="t_cbc69530c4">%s is blocked on the relay</string>
+    <string name="t_e8d20de5f7">Too many connections or tries. Wait a minute and try again.</string>
+    <string name="t_ce6989366b">TCX on %s and this ManyFile do not fit together. Update both.</string>
+    <string name="t_ac302bebab">The TCX relay cannot be reached. Check the internet connection.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/WebDavConnections.kt -->
     <string name="t_57dccaeb64">Invalid web address: %s</string>
     <string name="t_1447afeec9">User name and password required</string>
@@ -1447,8 +1475,6 @@
     <string name="t_ed8fa57334">Wait for Wi-Fi</string>
     <string name="t_90c93523ff">Shortcuts</string>
     <string name="t_f9312169ef">Pinned</string>
-    <string name="t_acca64b835">Servers</string>
-    <string name="t_8fca30f774">Continue watching</string>
     <string name="t_d6fe3d8e30">Quick access</string>
     <string name="t_848eed0fbd">Tags</string>
     <string name="t_ed1d842d7d">Saved searches</string>
@@ -1621,6 +1647,7 @@
     <string name="t_dcad9fdb40">Renamed to %s</string>
     <string name="t_6cdb1a4b32">1 item copied</string>
     <string name="t_0f3e8c73d7">%d items copied</string>
+    <string name="t_095601670a">Already in the basket</string>
     <string name="t_2c1fe6037a">1 item cut</string>
     <string name="t_1b02e2f776">%d items cut</string>
     <string name="t_35ca42c93f">Adding 1 item to %s…</string>
@@ -1793,6 +1820,7 @@
     <string name="t_ebfb55f443">archive</string>
     <string name="t_97003d2b45">Compress %s</string>
     <string name="t_6310f9e149">Archive name</string>
+    <string name="t_d937d21f81">Into</string>
     <string name="t_fc6d5e04b3">Most compatible</string>
     <string name="t_96c1e6598a">Best compression. Needs 7-Zip or similar.</string>
     <string name="t_866bc74fa2">Keeps Linux file permissions</string>
@@ -1803,6 +1831,8 @@
     <string name="t_86db27cc49">At least 4 characters</string>
     <string name="t_af214b5be5">File names aren\'t encrypted</string>
     <string name="t_f5e41c0928">Compress</string>
+    <string name="t_bca15dee13">Save the archive in</string>
+    <string name="t_ecbcb0e424">Here</string>
     <string name="t_12352091ea">Change search</string>
     <string name="t_d66c343912">Search in %s</string>
     <string name="t_9b4ab3cba4">Text inside files</string>
@@ -1976,7 +2006,6 @@
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/LinkDialogs.kt -->
     <string name="t_b0505940a1">%s (link)</string>
     <string name="t_46eb6823c1">Make the link in…</string>
-    <string name="t_ecbcb0e424">Here</string>
     <string name="t_12915b62e2">Create link to “%s”</string>
     <string name="t_aef36502d6">In</string>
     <string name="t_49b1cd843f">Change…</string>
@@ -2126,7 +2155,9 @@
     <string name="t_b993b0c537">No results</string>
     <string name="t_495148fb9c">Bin is empty</string>
     <string name="t_2fe9475554">No files opened lately</string>
+    <string name="t_fc5e73b873">The basket is empty</string>
     <string name="t_f79171b805">No files with this tag</string>
+    <string name="t_0d704f9ff1">Select files in any folder, then ⋮ → Add to basket. Do it in more folders, and copy, move, archive or share all of it at once.</string>
     <string name="t_0bedec147e">Try a broader query.</string>
     <string name="t_1de8dba368">Syntax:</string>
     <string name="t_970d192f23">Showing first %s results. Refine your search.</string>
@@ -2420,6 +2451,8 @@
     <string name="t_adf39f54a4">Remove from archive</string>
     <string name="t_03f6fdec3b">Lock folder…</string>
     <string name="t_38d13bda5c">Cut</string>
+    <string name="t_cf28d7f613">Take out of basket</string>
+    <string name="t_1d978ebd10">Add to basket</string>
     <string name="t_a1e34f9157">More actions</string>
     <string name="t_fd6c3ebf7b">Install</string>
     <string name="t_f963014162">Open folder</string>
@@ -2490,6 +2523,12 @@
     <string name="t_001de2b938">Calculate size</string>
     <string name="t_9c04c97209">Show as a list</string>
     <string name="t_d1e53662d1">Show as a grid</string>
+    <string name="t_ec631db921">1 in the basket</string>
+    <string name="t_0d5ab52a05">%d in the basket</string>
+    <string name="t_65dff825e3">Basket options</string>
+    <string name="t_4af6bc6cc3">Open basket</string>
+    <string name="t_9797b30642">Archive all…</string>
+    <string name="t_2692c4c1b5">Empty the basket</string>
     <string name="t_295763d01c">Clipboard history</string>
     <string name="t_731b577ab2">Paste here</string>
     <string name="t_f003567b45">Choose cover…</string>
@@ -2766,8 +2805,6 @@
     <string name="t_158ab41cbc">Share on Wi-Fi</string>
     <string name="t_9ce2d5721f">Speed test</string>
     <string name="t_e0b473f572">Bootable USB</string>
-    <string name="t_5819778898">Git</string>
-    <string name="t_4853c808b1">Authenticator</string>
     <string name="t_c880999562">System files</string>
     <string name="t_9239ee2cda">General</string>
     <string name="t_6292acfc09">Customize menu</string>
@@ -2791,8 +2828,6 @@
     <string name="t_fba9ba171e">Group (“%s” pins to Home)</string>
     <string name="t_786131468d">No colour</string>
     <!-- feature/home/src/main/kotlin/tct/manyfile/feature/home/ContinueWatching.kt -->
-    <string name="t_021f6fec2f">Next: %s</string>
-    <string name="t_feb5bead8e">%s left</string>
     <string name="t_7d612ab1cf">All series</string>
     <!-- feature/home/src/main/kotlin/tct/manyfile/feature/home/DrawerEditor.kt -->
     <string name="t_288dfe8f4d">Drag to reorder. Tap a section to arrange its items.</string>
@@ -3080,6 +3115,7 @@
     <string name="t_ec2cb0594b">Change cover photo…</string>
     <string name="t_c8ab32c385">Set cover photo…</string>
     <string name="t_8bb501781e">Remove cover photo</string>
+    <string name="t_a6d432dd66">Add widget to home screen</string>
     <string name="t_6c765bb02c">Play on tap</string>
     <string name="t_d11cfad48a">Tap a song to play it without opening the player</string>
     <string name="t_42c9942ef3">Stop and clear queue</string>
@@ -3493,6 +3529,7 @@
     <string name="t_733165aa27">From your storage\'s access keys, with the secret key below</string>
     <string name="t_1e043a250d">Your account on the server</string>
     <string name="t_9c9f03a839">Name (optional)</string>
+    <string name="t_095ba68888">My computer</string>
     <string name="t_29e35c25bd">My server</string>
     <string name="t_ee1acfa55e">Authentication</string>
     <string name="t_aab2dc7561">SSH key</string>
@@ -3659,6 +3696,16 @@
     <string name="t_fcb78747b3">Copy into</string>
     <string name="t_18bbc2e1f4">Phone folder to sync</string>
     <string name="t_fbc8e65374">Granted folder</string>
+    <!-- feature/remote/src/main/kotlin/tct/manyfile/feature/remote/TcxPairing.kt -->
+    <string name="t_ad033bb4f6">Connect by</string>
+    <string name="t_d70f93df5e">Address</string>
+    <string name="t_fb8ea279be">Your own computer from any network, with nothing to open on its router. TCX runs on the computer and is paired with this phone once.</string>
+    <string name="t_376ac89e51">Pair a computer…</string>
+    <string name="t_13964f0385">Pair again, or another…</string>
+    <string name="t_4c20c4fea7">Pair a computer</string>
+    <string name="t_b1b6a3b477">On the computer, run this and type the code it shows:</string>
+    <string name="t_885d4c69db">Good once, for 10 minutes</string>
+    <string name="t_2537f88ac2">Pair</string>
     <!-- feature/remote/src/main/kotlin/tct/manyfile/feature/remote/terminal/PipeShellSession.kt -->
     <string name="t_191ff95c4a">Shell closed</string>
     <string name="t_c25c911980">Shell ended</string>
@@ -4202,6 +4249,9 @@
     <string name="t_0305eace06">Small file limit (MB)</string>
     <string name="t_fc70834a90">Browse above home folder</string>
     <string name="t_cc0e42ba94">Off: servers stop at your home folder</string>
+    <string name="t_cd31c9b308">Connect by TCX</string>
+    <string name="t_6c1c7dbd0c">SFTP servers can be your own computers where TCX runs, reached from any network</string>
+    <string name="t_9391952973">TCX relay</string>
     <string name="t_958e21ea8d">Server thumbnails</string>
     <string name="t_04324d9bfa">Images up to 4 MB, Wi-Fi only</string>
     <string name="t_2b38179374">Cloud thumbnails</string>
@@ -4450,6 +4500,7 @@
     <string name="t_4f5279a8eb">Resume where the transfer stopped</string>
     <string name="t_bf4cffd3cf">One at a time</string>
     <string name="t_0d043bcb8f">Up to %d</string>
+    <string name="t_98f68818f7">Enter an address like https://relay.example.com</string>
     <string name="t_12409bb81f">Online previews</string>
     <string name="t_40269f688b">Automatic (by size)</string>
     <string name="t_6ae1dfd749">Others wait in the queue</string>
@@ -5097,8 +5148,6 @@
     <string name="t_a1141eb968">Token</string>
     <string name="t_3dd3aefec1">Shown as the author of your commits.</string>
     <string name="t_280975f5fe">Clone repository</string>
-    <string name="t_d70f93df5e">Address</string>
-    <string name="t_d937d21f81">Into</string>
     <string name="t_158ad18d1b">GitHub and GitLab require a personal access token for private repositories.</string>
     <string name="t_d8cdb57335">Clone</string>
     <string name="t_552ec9abbd">Clone into</string>
@@ -5116,6 +5165,7 @@
     <string name="t_3925ae71ef">Server address…</string>
     <string name="t_f5a3146b24">Commit author…</string>
     <string name="t_5297d927b8">A rebase or cherry-pick is in progress. Finish it in another Git client.</string>
+    <string name="t_70084d408a">Looking through the files…</string>
     <string name="t_8aa57de6dc">Changes</string>
     <string name="t_6100ef6990">Changes (%d)</string>
     <string name="t_90ccd64974">History</string>
