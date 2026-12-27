@@ -6089,4 +6089,17 @@
     <string name="t_dd96994d01">Cópia de segurança</string>
     <string name="t_918659b7c8">As suas marcações estão guardadas de novo</string>
     <string name="t_bfb100a5b7">Não foi possível guardar as suas marcações: %s. A tentar de novo…</string>
+    <string name="t_738c0fa0da">Todos os vídeos e músicas recomeçam do início. Não pode ser anulado.</string>
+    <string name="t_1827dc2c90">O que viu é esquecido, em todos os vídeos e séries. Não pode ser anulado.</string>
+    <string name="t_a8cb76bcf8">Todos os audiolivros e podcasts recomeçam do início. As suas marcas ficam. Não pode ser anulado.</string>
+    <string name="t_115fd05176">As mudanças de nome, movimentos e eliminações feitos até agora já não poderão ser anulados.</string>
+    <string name="t_d84feaef33">Nenhum ficheiro é eliminado. As pastas com muitas imagens demoram mais a mostrá-las da primeira vez.</string>
+    <string name="t_33079285a8">Nada é eliminado nos seus servidores. Sem rede, as pastas deles só aparecem depois de carregadas de novo.</string>
+    <string name="t_aaf9956220">Os PDF e livros eletrónicos abrem na primeira página; vídeos e músicas recomeçam do início. Não pode ser anulado.</string>
+    <string name="t_81a5982b64">Nada é eliminado nos seus servidores, e as suas alterações por enviar ficam. Os ficheiros são transferidos de novo quando os abrir.</string>
+    <string name="t_66343a5905">Nada é eliminado nos seus servidores. As imagens são transferidas de novo quando as abrir.</string>
+    <string name="t_a45d20b924">Os comandos que escreveu são esquecidos. Não pode ser anulado.</string>
+    <string name="t_bb861145d7">Remover todos os cookies?</string>
+    <string name="t_ad887bb776">Os vídeos que exigem início de sessão deixam de funcionar até adicionar cookies de novo.</string>
+    <string name="t_7027e1d28f">Todos os resultados anteriores são eliminados. Não pode ser anulado.</string>
 </resources>

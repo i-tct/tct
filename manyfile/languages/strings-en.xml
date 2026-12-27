@@ -4730,11 +4730,14 @@
     <string name="t_adf3eff057">Embedded only</string>
     <string name="t_f9f2cf2c3d">Subtitle size (%)</string>
     <string name="t_2dc4118930">Height above the bottom (%)</string>
+    <string name="t_738c0fa0da">Every video and song starts from the beginning again. This can\'t be undone.</string>
     <string name="t_e7a5b6c2ac">No saved positions</string>
     <string name="t_44918af203">1 position cleared</string>
     <string name="t_b45f7550c6">%s positions cleared</string>
+    <string name="t_1827dc2c90">What you have watched is forgotten, for all videos and series. This can\'t be undone.</string>
     <string name="t_f0c8a58e0f">No watch history</string>
     <string name="t_45b31d37cb">Watch history cleared</string>
+    <string name="t_a8cb76bcf8">Every audiobook and podcast starts from the beginning again. Your marks stay. This can\'t be undone.</string>
     <string name="t_cdcb25b81d">No listening history</string>
     <string name="t_a0ab0d2fda">Listening history cleared</string>
     <string name="t_c5b0f55380">Access the whole file system, including /data and /system, on rooted devices.</string>
@@ -4774,15 +4777,21 @@
     <string name="t_933ffbc8b8">Over this size the oldest go first. What you delete stays for at least a day, even when it alone is larger.</string>
     <string name="t_391b25ceff">On · everything is kept</string>
     <string name="t_49a0ac6998">On · %s</string>
+    <string name="t_115fd05176">Renames, moves and deletes done so far can\'t be undone any more.</string>
     <string name="t_9825d6ce8f">Undo history cleared</string>
     <string name="t_248a513824">All recent locations will be removed.</string>
     <string name="t_23739e93c8">Never (delete manually)</string>
     <string name="t_27ec24775a">%d years</string>
     <string name="t_2d8a6f7c34">1 day</string>
     <string name="t_0e3dee7646">%d days</string>
+    <string name="t_d84feaef33">No file is deleted. Folders with many pictures show them more slowly the first time.</string>
     <string name="t_9cfb511684">Thumbnail cache cleared: %s freed</string>
+    <string name="t_33079285a8">Nothing on your servers is deleted. Without a network their folders can\'t be shown until they are loaded again.</string>
     <string name="t_b468c457e4">Saved server listings cleared</string>
+    <string name="t_aaf9956220">PDFs and e-books open at the first page, videos and music start from the beginning. This can\'t be undone.</string>
+    <string name="t_81a5982b64">Nothing on your servers is deleted, and your changes that are not sent yet stay. Files are downloaded again when you open them.</string>
     <string name="t_546cd4bf3c">Downloaded server files cleared: %s freed</string>
+    <string name="t_66343a5905">Nothing on your servers is deleted. Pictures are downloaded again when you open them.</string>
     <string name="t_4edf530016">Viewed online pictures cleared: %s freed</string>
     <string name="t_27e7700fda">sent</string>
     <string name="t_e3efaff80b">tap to view · deleted after 30 days</string>
@@ -5727,6 +5736,8 @@
     <string name="t_7805e245ea">Local terminal</string>
     <string name="t_8cbea0dd03">Clear screen</string>
     <string name="t_c47ae15370">Help</string>
+    <string name="t_83cf0697bd">Clear history?</string>
+    <string name="t_a45d20b924">The commands you typed are forgotten. This can\'t be undone.</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/MediaCookies.kt -->
     <string name="t_0b36fa288c">In Firefox or Edge, install the “Cookie-Editor” extension.</string>
     <string name="t_4b288db3e0">In that browser, open the site and sign in.</string>
@@ -5771,8 +5782,10 @@
     <string name="t_c66681096e">Remove cookies for %s</string>
     <string name="t_099a36d730">New cookies for a site replace its old ones.</string>
     <string name="t_110e8619f3">Paste cookies</string>
-    <string name="t_9c26bc3e8d">All cookies removed.</string>
     <string name="t_4100ef4df5">Remove all</string>
+    <string name="t_bb861145d7">Remove all cookies?</string>
+    <string name="t_ad887bb776">Videos that need sign-in stop working until you add cookies again.</string>
+    <string name="t_9c26bc3e8d">All cookies removed.</string>
     <string name="t_d69cb0445c">How to get them</string>
     <string name="t_cce614369b">A cookies.txt file from another extension also works.</string>
     <string name="t_ba8f571e0f">Expiry</string>
@@ -5806,7 +5819,6 @@
     <string name="t_da2dc9040b">Load %d more</string>
     <string name="t_4b86b7c050">More results</string>
     <string name="t_3aa357c551">Save media downloads to</string>
-    <string name="t_83cf0697bd">Clear history?</string>
     <string name="t_8f50156f4a">All %s links and searches will be removed.</string>
     <string name="t_af5bfbc02f">Downloading %s of %s</string>
     <string name="t_e5b662e5f8">Update engine</string>
@@ -6010,6 +6022,7 @@
     <string name="t_8bdf057f91">Upload</string>
     <string name="t_61e604ee45">%.1f Mbit/s</string>
     <string name="t_3028a53865">%.0f ms</string>
+    <string name="t_7027e1d28f">All earlier results are deleted. This can\'t be undone.</string>
     <string name="t_1de3821092">Test failed: %s</string>
     <string name="t_8aa40d6d52">↓ download over time</string>
     <string name="t_c7e1862ff5">↑ upload over time</string>

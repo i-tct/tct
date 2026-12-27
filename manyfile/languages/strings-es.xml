@@ -6091,4 +6091,17 @@
     <string name="t_ffd7963aa4">Android le oculta a ManyFile algunas aplicaciones y sus carpetas, así que puede haber más.</string>
     <string name="t_dd96994d01">Copia de seguridad</string>
     <string name="t_aee43dd710">Abrir otra vez la última sesión</string>
+    <string name="t_738c0fa0da">Todos los vídeos y canciones vuelven a empezar desde el principio. No se puede deshacer.</string>
+    <string name="t_1827dc2c90">Se olvida lo que has visto, de todos los vídeos y series. No se puede deshacer.</string>
+    <string name="t_a8cb76bcf8">Todos los audiolibros y pódcasts vuelven a empezar desde el principio. Tus marcas se conservan. No se puede deshacer.</string>
+    <string name="t_115fd05176">Los cambios de nombre, traslados y borrados hechos hasta ahora ya no se podrán deshacer.</string>
+    <string name="t_d84feaef33">No se borra ningún archivo. Las carpetas con muchas imágenes tardan más en mostrarlas la primera vez.</string>
+    <string name="t_33079285a8">No se borra nada en tus servidores. Sin red, sus carpetas no se pueden mostrar hasta que se carguen de nuevo.</string>
+    <string name="t_aaf9956220">Los PDF y libros electrónicos se abren en la primera página; los vídeos y la música empiezan desde el principio. No se puede deshacer.</string>
+    <string name="t_81a5982b64">No se borra nada en tus servidores y tus cambios sin enviar se conservan. Los archivos se descargan de nuevo al abrirlos.</string>
+    <string name="t_66343a5905">No se borra nada en tus servidores. Las imágenes se descargan de nuevo al abrirlas.</string>
+    <string name="t_7027e1d28f">Se borran todos los resultados anteriores. No se puede deshacer.</string>
+    <string name="t_a45d20b924">Se olvidan los comandos que has escrito. No se puede deshacer.</string>
+    <string name="t_bb861145d7">¿Quitar todas las cookies?</string>
+    <string name="t_ad887bb776">Los vídeos que requieren iniciar sesión dejan de funcionar hasta que añadas cookies de nuevo.</string>
 </resources>

@@ -6384,4 +6384,17 @@
     <string name="t_dd96994d01">Sauvegarde</string>
     <string name="t_918659b7c8">Vos annotations sont de nouveau enregistrées</string>
     <string name="t_bfb100a5b7">Impossible d’enregistrer vos annotations : %s. Nouvel essai…</string>
+    <string name="t_738c0fa0da">Toutes les vidéos et musiques repartent du début. Action irréversible.</string>
+    <string name="t_1827dc2c90">Ce que vous avez regardé est oublié, pour toutes les vidéos et séries. Action irréversible.</string>
+    <string name="t_a8cb76bcf8">Tous les livres audio et podcasts repartent du début. Vos repères restent. Action irréversible.</string>
+    <string name="t_115fd05176">Les renommages, déplacements et suppressions déjà faits ne pourront plus être annulés.</string>
+    <string name="t_d84feaef33">Aucun fichier n’est supprimé. Les dossiers avec beaucoup d’images s’affichent plus lentement la première fois.</string>
+    <string name="t_33079285a8">Rien n’est supprimé sur vos serveurs. Sans réseau, leurs dossiers ne s’affichent pas avant d’être rechargés.</string>
+    <string name="t_aaf9956220">Les PDF et livres numériques s’ouvrent à la première page, les vidéos et musiques repartent du début. Action irréversible.</string>
+    <string name="t_81a5982b64">Rien n’est supprimé sur vos serveurs, et vos modifications non envoyées restent. Les fichiers sont téléchargés à nouveau quand vous les ouvrez.</string>
+    <string name="t_66343a5905">Rien n’est supprimé sur vos serveurs. Les images sont téléchargées à nouveau quand vous les ouvrez.</string>
+    <string name="t_a45d20b924">Les commandes que vous avez saisies sont oubliées. Action irréversible.</string>
+    <string name="t_bb861145d7">Supprimer tous les cookies ?</string>
+    <string name="t_ad887bb776">Les vidéos qui demandent une connexion ne fonctionnent plus tant que vous n’ajoutez pas de nouveaux cookies.</string>
+    <string name="t_7027e1d28f">Tous les résultats précédents sont supprimés. Action irréversible.</string>
 </resources>
