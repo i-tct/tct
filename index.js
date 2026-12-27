@@ -2,8 +2,13 @@ const { spawn } = require("child_process");
 const fs = require("fs");
 const path = require("path");
 const https = require("https");
+const { pipeline } = require("stream");
 
 const RESTART_DELAY = 2000;
+const STOP_TIMEOUT = 20000;
+const DOWNLOAD_TIMEOUT = 60000;
+const DOWNLOAD_ATTEMPTS = 3;
+const MIN_BINARY_SIZE = 100000;
 
 const platformMap = {
   linux: "tct-linux",
@@ -19,58 +24,80 @@ const CONFIG_TEMPLATE_URL = "https://gist.githubusercontent.com/i-tct/1433de6fbe
 
 function downloadFile(url, destPath) {
   return new Promise((resolve, reject) => {
-    https.get(url, (res) => {
+    const partPath = `${destPath}.part`;
+    const fail = (err) => fs.unlink(partPath, () => reject(err));
+
+    const request = https.get(url, (res) => {
       if ([301, 302, 307, 308].includes(res.statusCode)) {
-        return downloadFile(res.headers.location, destPath)
-          .then(resolve)
-          .catch(reject);
+        res.resume();
+        return downloadFile(new URL(res.headers.location, url).href, destPath).then(resolve, reject);
       }
 
       if (res.statusCode !== 200) {
+        res.resume();
         return reject(new Error(`Download failed: HTTP ${res.statusCode}`));
       }
 
-      const file = fs.createWriteStream(destPath);
-      res.pipe(file);
+      const expected = Number(res.headers["content-length"]) || 0;
 
-      file.on("finish", () => {
-        file.close(() => {
+      pipeline(res, fs.createWriteStream(partPath), (err) => {
+        if (err) return fail(err);
+        try {
+          const size = fs.statSync(partPath).size;
+          if (size === 0 || (expected && size !== expected)) {
+            return fail(new Error(`Download incomplete: ${size} of ${expected} bytes`));
+          }
+          fs.renameSync(partPath, destPath);
           resolve();
-        });
+        } catch (e) {
+          fail(e);
+        }
       });
+    });
 
-      file.on("error", (err) => {
-        fs.unlink(destPath, () => reject(err));
-      });
-    }).on("error", reject);
+    request.setTimeout(DOWNLOAD_TIMEOUT, () => request.destroy(new Error("Download timed out")));
+    request.on("error", reject);
   });
 }
 
-function downloadBinary() {
-  return new Promise((resolve, reject) => {
-    if (fs.existsSync(programPath)) {
-      const stats = fs.statSync(programPath);
-      // Basic integrity check
-      if (stats.size > 100000) {
-        return resolve();
-      }
-      console.log("Binary is corrupted. Re-downloading...");
-      fs.unlinkSync(programPath);
-    }
+function isComplete(file) {
+  const size = fs.statSync(file).size;
+  if (size <= MIN_BINARY_SIZE) return false;
 
-    console.log(`Downloading fresh binary from: ${DOWNLOAD_URL}`);
-    downloadFile(DOWNLOAD_URL, programPath)
-      .then(() => {
-        try {
-          if (process.platform !== "win32") {
-            fs.chmodSync(programPath, 0o755);
-          }
-        } catch {}
-        console.log("Binary downloaded successfully.");
-        resolve();
-      })
-      .catch(reject);
-  });
+  const header = Buffer.alloc(64);
+  const fd = fs.openSync(file, "r");
+  try {
+    fs.readSync(fd, header, 0, header.length, 0);
+  } finally {
+    fs.closeSync(fd);
+  }
+  const isElf64 = header.readUInt32BE(0) === 0x7f454c46 && header[4] === 2;
+  if (!isElf64) return true;
+
+  // An ELF file ends with its section table, so a cut-off download ends before it.
+  const tableStart = header.readUInt32LE(40) + header.readUInt32LE(44) * 2 ** 32;
+  const tableSize = header.readUInt16LE(58) * header.readUInt16LE(60);
+  return size >= tableStart + tableSize;
+}
+
+async function downloadBinary() {
+  if (fs.existsSync(programPath)) {
+    if (isComplete(programPath)) return;
+    console.log("Binary is incomplete. Downloading it again...");
+  }
+
+  console.log(`Downloading fresh binary from: ${DOWNLOAD_URL}`);
+  for (let attempt = 1; ; attempt++) {
+    try {
+      await downloadFile(DOWNLOAD_URL, programPath);
+      console.log("Binary downloaded successfully.");
+      return;
+    } catch (err) {
+      if (attempt === DOWNLOAD_ATTEMPTS) throw err;
+      console.error(`${err.message}. Trying again in ${attempt * 5}s...`);
+      await new Promise((resolve) => setTimeout(resolve, attempt * 5000));
+    }
+  }
 }
 
 async function generateConfig() {
@@ -102,16 +129,19 @@ async function generateConfig() {
 
   let lines = content ? content.split("\n") : [];
 
-  const legacyKeys = ["SESSION_ID", "PREFIX", "TIMEZONE", "OPENWEATHER_API_KEY", "MISTRAL_API_KEY"];
-  lines = lines.filter(line => !legacyKeys.some(k => new RegExp(`^${k}\\s*:`, "i").test(line)));
+  // Without SESSION_ID in the environment, the bots are the ones the user wrote in the file.
+  if (process.env.SESSION_ID || !found) {
+    const legacyKeys = ["SESSION_ID", "PREFIX", "TIMEZONE", "OPENWEATHER_API_KEY", "MISTRAL_API_KEY"];
+    lines = lines.filter(line => !legacyKeys.some(k => new RegExp(`^${k}\\s*:`, "i").test(line)));
 
-  const botsIndex = lines.findIndex(line => /^BOTS\s*:/i.test(line));
-  if (botsIndex !== -1) {
-    let endIndex = botsIndex + 1;
-    while (endIndex < lines.length && (lines[endIndex].trim() === "" || lines[endIndex].startsWith(" ") || lines[endIndex].startsWith("-"))) {
-      endIndex++;
+    const botsIndex = lines.findIndex(line => /^BOTS\s*:/i.test(line));
+    if (botsIndex !== -1) {
+      let endIndex = botsIndex + 1;
+      while (endIndex < lines.length && (lines[endIndex].trim() === "" || lines[endIndex].startsWith(" ") || lines[endIndex].startsWith("-"))) {
+        endIndex++;
+      }
+      lines.splice(botsIndex, endIndex - botsIndex);
     }
-    lines.splice(botsIndex, endIndex - botsIndex);
   }
 
   if (process.env.SESSION_ID) {
@@ -162,10 +192,12 @@ async function generateConfig() {
     forceOverrideEnvVars("SERVER_PORT", dynamicPort);
   }
 
-  fs.writeFileSync(configFile, lines.join("\n"));
+  const updated = lines.join("\n");
+  if (updated !== content) fs.writeFileSync(configFile, updated);
 }
 
 let child = null;
+let stopping = false;
 
 async function start() {
   try {
@@ -175,6 +207,7 @@ async function start() {
   } catch {}
 
   await generateConfig();
+  if (stopping) return process.exit(0);
 
   console.log("Starting TCT...");
 
@@ -195,6 +228,8 @@ async function start() {
 }
 
 function restart() {
+  child = null;
+  if (stopping) return process.exit(0);
   console.log(`Restarting in ${RESTART_DELAY / 1000}s...\n`);
   setTimeout(start, RESTART_DELAY);
 }
@@ -210,11 +245,15 @@ async function main() {
 }
 
 function shutdown() {
+  if (stopping) return;
+  stopping = true;
   console.log("\nShutting down...");
-  if (child) {
-    child.kill("SIGTERM");
-  }
-  process.exit(0);
+  if (!child) return process.exit(0);
+  child.kill("SIGTERM");
+  setTimeout(() => {
+    if (child) child.kill("SIGKILL");
+    process.exit(0);
+  }, STOP_TIMEOUT);
 }
 
 process.on("SIGINT", shutdown);
