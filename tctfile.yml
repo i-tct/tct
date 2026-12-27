@@ -16,9 +16,8 @@ SERVER_PORT: 3003
 #UNIX_SOCKET_PATH: "/tmp/tct.sock"
 
 # --- Global API & Network Overrides ---
-# Set HTTP/HTTPS Proxy. Use "none" or "off" to explicitly disable. Leave commented
-#HTTP_PROXY: "none"
-#HTTPS_PROXY: "none"
+# Your own proxy, if this host blocks WhatsApp (Hugging Face can). Else leave it commented.
+#HTTPS_PROXY: "http://name:password@host:port"
 
 # API Mode (production/testing). Test API URL is used when mode is "test".
 
@@ -71,7 +70,7 @@ DATABASE:
 # POSTGRESQL BACKUP SYNC
 # Optional: Sync your SQLite data to a remote PostgreSQL database.
 # ------------------------------------------------------------------------------
-#POSTGRES_URL: "postgresql://postgres.xxxxxxxxx:x0LO1DIxEY0HvDaX@aws-1-eu-west-1.pooler.supabase.com:5432/postgres"
+#POSTGRES_URL: "postgresql://username:PASSWORD@host:5432/database"
 POSTGRES_SYNC_INTERVAL: 60   # Time in seconds.
 
 # ==============================================================================
