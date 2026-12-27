@@ -24,7 +24,7 @@
     <string name="t_8b19c6f0b8">Use fingerprint</string>
     <string name="t_c4b6838e97">Forgot PIN?</string>
     <string name="t_4c29f7f033">Forgot password?</string>
-    <string name="t_c1628e5fe0">Unlock with your screen lock, then reset it in Settings → Security &amp; privacy.</string>
+    <string name="t_22a146c7fc">Unlock with your screen lock, then reset the PIN or password in Settings → Security &amp; privacy.</string>
     <string name="t_dc0bd9d65a">To remove the lock, go to Android Settings → Apps → ManyFile → Storage → Clear data. Settings and sign-ins are reset; files are kept.</string>
     <string name="t_00a8804860">Use screen lock</string>
     <string name="t_9ce3bd4224">OK</string>
@@ -83,14 +83,14 @@
     <string name="t_09ca55ca52">Share</string>
     <!-- app/src/main/kotlin/tct/manyfile/Gates.kt -->
     <string name="t_e409061e91">Connect to continue</string>
-    <string name="t_72b8a9749b">ManyFile needs to check that it is up to date. Turn on the internet, or allow ManyFile to use the network (Settings → Apps → ManyFile).</string>
+    <string name="t_8baa81a887">ManyFile needs to check for updates. Connect to the internet, or allow network access (Settings → Apps → ManyFile).</string>
     <string name="t_2b3691c548">Couldn\'t reach ManyFile\'s server. Check the connection and try again.</string>
     <string name="t_042c862e44">Try again</string>
     <string name="t_d69225a7d4">App settings</string>
     <string name="t_7e3520a973">Leave</string>
     <string name="t_5c3627df89">Continue anyway (debug build)</string>
     <string name="t_5dc17c155f">This copy of ManyFile was changed</string>
-    <string name="t_1b5120dc9e">It isn\'t signed by ManyFile\'s developer, so it can\'t be trusted with your files. Install ManyFile from its official page.</string>
+    <string name="t_1dbe39a2e8">This copy is not signed by ManyFile\'s developer and can\'t be trusted with your files. Install ManyFile from the official page.</string>
     <string name="t_b681fffb28">Get ManyFile</string>
     <!-- app/src/main/kotlin/tct/manyfile/ItemShortcuts.kt -->
     <string name="t_5641cb4250">Home screen doesn\'t support shortcuts</string>
@@ -113,7 +113,7 @@
     <string name="t_aa1e788a40">Couldn\'t open %s: %s</string>
     <string name="t_49b2cdc976">Couldn\'t download Media Engine. Try again in Media Downloader.</string>
     <string name="t_58bbba5a19">“%s” is empty</string>
-    <string name="t_e69a57957c">ManyFile can\'t show this kind of file itself. Decrypt it to open it in another app.</string>
+    <string name="t_777768870f">ManyFile can\'t display this file type. Decrypt it to open it in another app.</string>
     <string name="t_20db5d20c5">Saved “%s” (%d pages)</string>
     <string name="t_3cb76d3aa2">Couldn\'t save scan: %s</string>
     <string name="t_f0654249e2">Google scanner unavailable (%s). Using built-in scanner.</string>
@@ -146,16 +146,16 @@
     <string name="t_bbfa773e5a">Close</string>
     <!-- app/src/main/kotlin/tct/manyfile/ManyFileApp.kt -->
     <string name="t_acc2b64685">This file doesn\'t run</string>
-    <string name="t_b27240fba2">Python comes with the Media Engine: install it from the Media Downloader to run Python files.</string>
+    <string name="t_4bf1c6a766">Python is part of the Media Engine. To run Python files, install the Media Engine from the Media Downloader.</string>
     <string name="t_bd001d4d31">This build has no zsh</string>
-    <string name="t_07c50d1cc0">Vault “%s” found on this phone: it is in the menu again</string>
+    <string name="t_0df0658102">Vault “%s” found on this phone and restored to the menu</string>
     <string name="t_bf4862b529">%d vaults found on this phone: they are in the menu again</string>
     <!-- app/src/main/kotlin/tct/manyfile/StartupUi.kt -->
     <string name="t_33ce417454">Loading…</string>
     <!-- app/src/main/kotlin/tct/manyfile/TerminalActivity.kt -->
     <string name="t_ade89a27f4">Open the terminal</string>
     <string name="t_3cf48aeba6">The terminal is locked</string>
-    <string name="t_6a9b0ef546">Unlock it with your fingerprint or screen lock.</string>
+    <string name="t_fbbca9e887">Unlock with your fingerprint or screen lock.</string>
     <!-- app/src/main/kotlin/tct/manyfile/TerminalShortcuts.kt -->
     <string name="t_a1f52cdcb3">Terminal</string>
     <string name="t_a731ca287e">Phone terminal</string>
@@ -165,7 +165,7 @@
     <string name="t_2a4d562b1d">Tabs</string>
     <string name="t_08a0d1d3a6">Each folder can have its own tab. Swipe sideways between them; hold a tab for more.</string>
     <string name="t_cd3e9b3e44">Where you are</string>
-    <string name="t_6620474075">Tap a folder in the path to go back to it; hold it to copy the path.</string>
+    <string name="t_1311b3f21d">Tap a folder in the path to open that folder. Press and hold to copy the path.</string>
     <string name="t_4570413ebc">Your buttons</string>
     <string name="t_aed4b5357a">Home, a new tab, search, sort and view. The bar steps aside while files scroll and comes back when they stop. Settings → Bars and buttons moves them or hides them.</string>
     <string name="t_4bab2d8fe1">More</string>
@@ -173,17 +173,17 @@
     <string name="t_5888ea8707">Further down in ⋮</string>
     <string name="t_1bc3ec0a9b">A new incognito tab, a new window, Reopen closed tab, Undo, Filter this folder and Folder properties.</string>
     <string name="t_ca89063ab3">Select files</string>
-    <string name="t_614bab81b0">Hold a file to select it, then tap others to add them. Slide without letting go to select as you pass; hold a second file to select everything up to it. The bar at the bottom shares, copies, moves, compresses or deletes them; ⋮ has the rest: encrypt, lock a folder, and Choose cover… to put a picture on a folder.</string>
+    <string name="t_65b28e05cb">Press and hold a file to start selecting, then tap other files. Slide to select several, or press and hold a second file to select the whole range. Use the bottom bar to share, copy, move, compress or delete. More actions are under ⋮: encrypt, lock a folder, and Choose cover… to set a folder picture.</string>
     <string name="t_31ba98404e">Welcome to ManyFile</string>
-    <string name="t_f04a41b6ee">A tour that opens each place as it goes: Home, the menu, your files and Settings. Skip it any time: Settings → About → Welcome tour shows it again.</string>
+    <string name="t_81949300ab">A guided tour of Home, the menu, your files and Settings. Skip at any time; to repeat the tour, open Settings → About → Welcome tour.</string>
     <string name="t_bce0641417">Search</string>
-    <string name="t_a8ca17c8dd">Finds files on the whole phone. Filters like size:&gt;50MB or ext:pdf narrow it down.</string>
+    <string name="t_c5a3873f20">Finds files on the whole phone. Narrow the results with filters like size:&gt;50MB or ext:pdf.</string>
     <string name="t_f1096a5b4c">Your files</string>
-    <string name="t_d3ba2a5ddd">Tap a storage card on Home, or one in the menu, to open your files. Hold any tile on Home to move, recolour or hide it.</string>
+    <string name="t_56ec9eea4e">Tap a storage card on Home or in the menu to open your files. Press and hold any tile on Home to move, recolour or hide the tile.</string>
     <string name="t_6ccb60071b">Categories</string>
-    <string name="t_42e6f31703">Every picture, video, song, document and download on the phone, wherever it is. Encrypted ones are here too, with a lock.</string>
+    <string name="t_2811f29bc6">All pictures, videos, songs, documents and downloads on the phone, in any folder. Encrypted files are included and marked with a lock.</string>
     <string name="t_6d471ec85a">Lock a card</string>
-    <string name="t_3d57840580">Hold a card\'s name, like Categories, to lock it: it then opens only after your fingerprint or screen lock. To lock one tile, hold it and choose Lock…</string>
+    <string name="t_2de255f0e0">Press and hold a card\'s name, like Categories, to require your fingerprint or screen lock. To lock a single tile, press and hold the tile and choose Lock…</string>
     <string name="t_147d44fce2">Cloud drives</string>
     <string name="t_39f6e18e10">Google Drive, OneDrive, Dropbox, pCloud and MEGA. In a cloud folder, ⋮ → Analyze storage finds copies, old files and what takes the room.</string>
     <string name="t_4fa8cc860c">Tools</string>
@@ -191,26 +191,26 @@
     <string name="t_437736fdb5">Jobs</string>
     <string name="t_a2fcd8479b">Copies, moves and downloads run here in the background: pause, stop or retry them.</string>
     <string name="t_c9ae02841b">The menu</string>
-    <string name="t_764ca4fdc4">Every storage and place: servers, cloud drives, vaults and locked folders, and all the tools. ☰ opens it, or a swipe from the left on Home.</string>
+    <string name="t_931219fcf7">All storage, servers, cloud drives, vaults, locked folders and tools. Tap ☰ or swipe from the left on Home to open the menu.</string>
     <string name="t_02b0a8c4ed">Deep in the menu</string>
     <string name="t_63d90549fc">Scroll down for the tools few find: Folder sync and Folder rules, Terminal and Commands, Git, Share on Wi-Fi, Media Downloader, Bootable USB, Similar photos and Words in photos.</string>
     <string name="t_9a6f37a7bf">Search settings</string>
     <string name="t_cbfaf37ee5">Every setting can be found by a word: theme, lock, backup…</string>
     <string name="t_6a462fb6d1">Dual pane</string>
-    <string name="t_f7094075d4">Two folders side by side. Turn it on here, under Wide screens &amp; drag and drop; Dual pane on phones gives two narrow panes in portrait. Then ⋮ has Compare panes and Browse both together, and files drag across.</string>
+    <string name="t_02976ab208">Two folders side by side. Enable Dual pane here, under Wide screens &amp; drag and drop; Dual pane on phones shows two narrow panes in portrait. Compare panes and Browse both together are then available under ⋮, and files can be dragged between panes.</string>
     <string name="t_3dc656e659">Folders your way</string>
     <string name="t_e0bc85ecd6">Grid or list, what each row shows, thumbnails, and Layout rules: the layout and sort that matching folders open with.</string>
     <string name="t_64fd779c46">File operations</string>
-    <string name="t_d8131854b3">What to do when a file already exists, checking copies once made, and how many jobs run at once. Servers, cloud drives and downloads have their own page, Network &amp; downloads.</string>
+    <string name="t_23eef4c35c">Handling of existing files, copy verification and the number of simultaneous jobs. Servers, cloud drives and downloads are under Network &amp; downloads.</string>
     <string name="t_a535bff5bb">Opening files</string>
     <string name="t_6965503d98">Every file type you set with Always in Open with…, to clear again.</string>
     <string name="t_6dbaef26e2">Font size, word wrap, the symbol keys above the keyboard, and autosave.</string>
     <string name="t_27c655fab2">Bin &amp; history</string>
-    <string name="t_d6c15bf24b">How long the Bin keeps files, how big it may get, recent locations and the undo history.</string>
+    <string name="t_8891ee6ee9">Bin retention and size limit, recent locations and undo history.</string>
     <string name="t_41def7a0fe">Appearance</string>
     <string name="t_225249488b">Theme, colours, glass or solid, and Home\'s icon size and style.</string>
     <string name="t_a16b92145a">Bars and buttons</string>
-    <string name="t_486bd144dd">Put each folder button at the top or the bottom, or hide it, in the order you like. Editing tools, the code editor and other screens have their own switches.</string>
+    <string name="t_6cac4eff04">Show each folder button at the top or bottom, hide unused buttons, and set the order. Editing tools, the code editor and other screens have separate settings.</string>
     <string name="t_27f69f1ce1">Security &amp; privacy</string>
     <string name="t_17a49d2e0c">The app lock (a PIN, password or fingerprint before ManyFile opens), blocking screenshots, locked folders and encrypted files. Vaults and locked folders have their own locks.</string>
     <string name="t_a2bb39746d">Back up &amp; restore</string>
@@ -224,7 +224,7 @@
     <string name="t_6c4221327b">Caches, temporary files and empty folders. Tap to look in the Cleaner.</string>
     <!-- app/src/main/kotlin/tct/manyfile/background/UpdatedReceiver.kt -->
     <string name="t_16213f85d7">App updates</string>
-    <string name="t_04d2afa7ee">When ManyFile has updated itself</string>
+    <string name="t_6b26a35e1b">After ManyFile is updated</string>
     <string name="t_8eb5235314">ManyFile updated</string>
     <string name="t_9f22f82e3b">ManyFile updated to %s</string>
     <string name="t_a12f15758e">Tap to open</string>
@@ -242,7 +242,7 @@
     <string name="t_07c2964c41">Google Drive</string>
     <string name="t_80753c9865">OneDrive</string>
     <!-- app/src/main/kotlin/tct/manyfile/share/WifiShareService.kt -->
-    <string name="t_c97eb71d29">Android stopped it</string>
+    <string name="t_6232b3b3c1">Stopped by Android</string>
     <string name="t_ae25ad8e48">Receiving on Wi-Fi</string>
     <string name="t_b30469ec12">Sharing on Wi-Fi</string>
     <string name="t_78015132e1">1 file received</string>
@@ -251,9 +251,9 @@
     <string name="t_c36e16e244">%d downloads</string>
     <string name="t_f974b356ce">Stop receiving</string>
     <string name="t_0e45aee6e5">Stop sharing</string>
-    <string name="t_b24450f5d5">Android didn\'t let it run in the background</string>
+    <string name="t_636f370770">Android blocked background activity</string>
     <string name="t_abf4fe7b22">Wi-Fi sharing stopped</string>
-    <string name="t_4cc195f0f8">Android ends it after 6 hours a day</string>
+    <string name="t_18e927b06d">Android limits this to 6 hours per day</string>
     <string name="t_86497a4694">Wi-Fi sharing</string>
     <string name="t_4f4deb952b">Shown while sharing on Wi-Fi</string>
     <!-- app/src/main/kotlin/tct/manyfile/tiles/QuickTiles.kt -->
@@ -267,7 +267,7 @@
     <string name="t_feb5bead8e">%s left</string>
     <string name="t_021f6fec2f">Next: %s</string>
     <string name="t_8fca30f774">Continue watching</string>
-    <string name="t_65624cf3dd">Nothing to continue. Tap to open Series.</string>
+    <string name="t_88cd80be9b">Nothing to resume. Tap to open Series.</string>
     <!-- app/src/main/kotlin/tct/manyfile/widgets/StorageWidget.kt -->
     <string name="t_c1b27e77cd">%1$s free of %2$s</string>
     <string name="t_09e871c98f">Images</string>
@@ -338,9 +338,9 @@
     <string name="t_637e04ccac">Photos and videos saved or made in the app</string>
     <string name="t_1267e6f712">Snaps saved to the phone</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/analyze/DuplicateCheck.kt -->
-    <string name="t_dd2424bc90">the copy to keep is gone or changed</string>
-    <string name="t_53c0262db1">it is not there any more</string>
-    <string name="t_334e0abf0a">it was changed since the search</string>
+    <string name="t_80049471fc">the copy to keep is missing or has changed</string>
+    <string name="t_bbfe4438b6">the file no longer exists</string>
+    <string name="t_2016e1cc26">the file has changed since the scan</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/analyze/DuplicateScans.kt -->
     <string name="t_76cf24e1f1">Finding duplicates in %s</string>
     <string name="t_f5919e65c3">Finding duplicates in %s folders</string>
@@ -362,8 +362,8 @@
     <string name="t_85496e5cf7">No compatible APK in %s</string>
     <string name="t_46144f4f62">Damaged or encrypted bundle: %s</string>
     <string name="t_e1728ee80f">%s requires Android API %s or later (device: API %s)</string>
-    <string name="t_2c739dcfd1">Couldn\'t write app data to %s: %s. Copy it from the bundle manually.</string>
-    <string name="t_ec0ac605ad">Unknown size for %s. Copy it to the device first.</string>
+    <string name="t_c03e0fd2a9">Couldn\'t write app data to %s: %s. Copy the data from the bundle manually.</string>
+    <string name="t_7062d1c77b">Unknown size for %s. Copy the file to the device first.</string>
     <string name="t_cb810a4a9b">Couldn\'t start install: %s</string>
     <string name="t_faa780715a">Install failed: %s</string>
     <string name="t_a31c13dfc4">%s installed</string>
@@ -371,11 +371,11 @@
     <string name="t_a0dff4e37f">Installed %s</string>
     <string name="t_7bb4405cdf">Installed</string>
     <string name="t_467c81f2be">Install cancelled</string>
-    <string name="t_54d4d50f4c">it conflicts with an installed app (different signature or a newer version)</string>
-    <string name="t_4aa838d5a1">it is not compatible with this device</string>
+    <string name="t_0d5476bba5">conflict with an installed app (different signature or a newer version)</string>
+    <string name="t_2957daa3e2">not compatible with this device</string>
     <string name="t_a1f5f99b23">the APK is invalid or damaged</string>
     <string name="t_0fc4eec513">there is not enough storage</string>
-    <string name="t_475a9bb34b">it was blocked</string>
+    <string name="t_e2cea4ed1b">installation was blocked</string>
     <string name="t_af6321ca7a">unknown error</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/android/AppEvents.kt -->
     <string name="t_f2f8570ddd">Updated</string>
@@ -415,9 +415,9 @@
     <string name="t_90208b15be">Internal storage</string>
     <string name="t_8a5fddc8cf">External storage</string>
     <string name="t_0671f5c9bb">Checking drive…</string>
-    <string name="t_3031de220d">File system damaged. Repair the drive on a computer, then reconnect it.</string>
+    <string name="t_b6de620857">File system damaged. Repair the drive on a computer, then reconnect the drive.</string>
     <string name="t_6a401649dc">Unsupported file system. Format the drive as exFAT or FAT32 on a computer (erases all data).</string>
-    <string name="t_4fea5951ae">Drive not mounted. Reconnect it.</string>
+    <string name="t_9cc73f4bea">Drive not mounted. Reconnect the drive.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/archive/ArchiveFormats.kt -->
     <string name="t_60a4b91e46">Not enough memory (requires %s MB)</string>
     <string name="t_4b74811f53">Creating LZMA files is not supported. Use XZ.</string>
@@ -441,7 +441,7 @@
     <string name="t_ea247d99f3">Couldn\'t save archive</string>
     <string name="t_6639b8f655">Uploading %s</string>
     <string name="t_69b5951067">%s files, %s → %s</string>
-    <string name="t_2f1dbfa8a4">Copy the archive to the device to edit it</string>
+    <string name="t_159f61767b">Copy the archive to the device before editing</string>
     <string name="t_63a66c4371">Adding %s to %s</string>
     <string name="t_6dcfcf26a0">unsupported archive</string>
     <string name="t_56add0c092">%s files added</string>
@@ -505,10 +505,10 @@
     <string name="t_0b600a4c0d">Folders can\'t be deleted here</string>
     <string name="t_8c2db56cb8">Stopped. Nothing was added to the drive.</string>
     <string name="t_00125dfe81">Verification failed. The drive may be faulty or counterfeit.</string>
-    <string name="t_4033d27a8d">The file changed while it was being copied</string>
+    <string name="t_3581c726cc">The file changed during copying</string>
     <string name="t_c2ea5cca10">“%s” can\'t be a file name on this drive</string>
     <string name="t_587a31fcf7">Not enough space on the drive</string>
-    <string name="t_791a51581f">The drive\'s exFAT file system is damaged. Check it on a computer.</string>
+    <string name="t_747f843f4e">The drive\'s exFAT file system is damaged. Repair the drive on a computer.</string>
     <string name="t_4e25d36146">This partition isn\'t exFAT</string>
     <string name="t_601370be47">This exFAT version isn\'t supported</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/bootusb/ImageWriter.kt -->
@@ -517,7 +517,7 @@
     <string name="t_68056223d6">%s (%s) is larger than the drive (%s)</string>
     <string name="t_d64fc5f46a">%s is larger than the drive (%s). Writing stopped.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/bootusb/ScsiDisk.kt -->
-    <string name="t_2c2113bb6c">USB drive not ready. Reconnect it and try again.</string>
+    <string name="t_fad2ea5631">USB drive not ready. Reconnect the drive and try again.</string>
     <string name="t_a0d1a7a966">USB drive reports no size. Check the card in the reader.</string>
     <string name="t_e5ac37810f">write-protected</string>
     <string name="t_f9f200d3f3">no media</string>
@@ -525,7 +525,7 @@
     <string name="t_18724189d4">no response</string>
     <string name="t_5d30208c3b">USB drive: %s failed (%s)</string>
     <string name="t_8c36cd4fe4">USB drive not responding. Check the connection.</string>
-    <string name="t_630ef839c2">USB drive communication error. Reconnect it and try again.</string>
+    <string name="t_4bd29db8b0">USB drive communication error. Reconnect the drive and try again.</string>
     <string name="t_730fafd1bd">No card in the reader</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/bootusb/UsbSticks.kt -->
     <string name="t_09aa3b689b">USB drive</string>
@@ -533,13 +533,13 @@
     <string name="t_a1ea2dbd36">Not a USB storage device</string>
     <string name="t_6f26fa6e76">Unsupported USB drive</string>
     <string name="t_d7d371b6cf">Couldn\'t open USB drive</string>
-    <string name="t_8f39fdf8d4">USB drive busy. Close other apps using it or reconnect it.</string>
+    <string name="t_17ba4b3b78">USB drive busy. Close other apps using the drive, or reconnect the drive.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/bootusb/Ventoy.kt -->
     <string name="t_d3d2e39d26">Drives over 2 TB require GPT</string>
     <string name="t_04e7b2370a">Ventoy not found on this drive</string>
     <string name="t_47e6bb01ff">Partition table damaged</string>
     <string name="t_fcaee2bf7b">Ventoy EFI partition image is incomplete</string>
-    <string name="t_70374615c8">Ventoy works only on drives with 512-byte sectors; this one has %s-byte sectors. Choose One image to write an ISO to it directly.</string>
+    <string name="t_31e5c3ad8b">Ventoy requires a drive with 512-byte sectors; this drive has %s-byte sectors. Choose One image to write an ISO directly to the drive.</string>
     <string name="t_8f0f4124e7">Drive too small for Ventoy (minimum %s MB)</string>
     <string name="t_a1bf92eff4">Cancelled</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/bootusb/VentoyRelease.kt -->
@@ -574,9 +574,9 @@
     <string name="t_84b49317d1">Drive files cannot be appended to</string>
     <string name="t_1d01fd0607">Google Docs files are read-only</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/cloud/DriveRefusal.kt -->
-    <string name="t_14397ca22d">Google Drive has too many requests. Try again in a minute.</string>
+    <string name="t_e13c6b61cd">Google Drive is receiving too many requests. Try again in a minute.</string>
     <string name="t_00734e6c89">Google Drive session expired. Sign in again.</string>
-    <string name="t_4912cf0a32">Google is refusing ManyFile at the moment. Your account is fine: try again later.</string>
+    <string name="t_43a0a734ac">Google is temporarily rejecting requests from ManyFile. Your account is not affected. Try again later.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/cloud/DropboxApi.kt -->
     <string name="t_13eee6c1c0">Couldn\'t connect to Dropbox: %s</string>
     <string name="t_d498cffd6c">Dropbox sign-in failed (HTTP %s)</string>
@@ -604,8 +604,8 @@
     <string name="t_8fdfb87825">MEGA\'s Rubbish bin only takes what is deleted</string>
     <string name="t_5f488d0583">Not a MEGA link</string>
     <string name="t_e88dbbf192">Not found on MEGA</string>
-    <string name="t_c7037ca9eb">This MEGA link isn\'t open here any more: open it again</string>
-    <string name="t_e8ef2b0ad7">A shared MEGA link can only be read: copy what you need from it</string>
+    <string name="t_c5d79088ce">This MEGA link is no longer open. Open the link again</string>
+    <string name="t_29b71ccddf">Shared MEGA links are read-only. Copy the files you need</string>
     <string name="t_8c4adfde08">Couldn\'t prepare the upload</string>
     <string name="t_b9fc7f6205">MEGA access denied</string>
     <string name="t_ca2bfd69a1">Already exists on MEGA</string>
@@ -642,11 +642,11 @@
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/cloud/PhotoBackup.kt -->
     <string name="t_61a5e43caf">Photo backup</string>
     <string name="t_09fef5d8d9">Failed</string>
-    <string name="t_60b85cc92a">Checking the photo backup</string>
+    <string name="t_6b3085dd36">Verifying the photo backup</string>
     <string name="t_2f3eaded97">%s is missing</string>
-    <string name="t_723ad50512">%s there</string>
-    <string name="t_048dee0078">%s missing, sent again</string>
-    <string name="t_ef26ecdb4e">%s missing, and no longer on this phone</string>
+    <string name="t_7ec6628522">%s verified</string>
+    <string name="t_5a4eed02f5">%s missing, uploaded again</string>
+    <string name="t_f69f61973d">%s missing and no longer on this phone</string>
     <string name="t_b5f497d505">Nothing backed up yet</string>
     <string name="t_b17aa907c9">%s: not available</string>
     <string name="t_475c848673">Not found</string>
@@ -660,7 +660,7 @@
     <string name="t_e1577eecb8">Starts %s</string>
     <string name="t_9f4bbd5727">Download removed</string>
     <string name="t_9e0c55f3b9">Waiting for other downloads</string>
-    <string name="t_f37ab15c83">Asking the server…</string>
+    <string name="t_a6178414f2">Contacting the server…</string>
     <string name="t_fa285893a3">size unknown</string>
     <string name="t_2828e73daa">resumable</string>
     <string name="t_3a217db3f2">not resumable</string>
@@ -739,7 +739,7 @@
     <string name="t_e5bf9100e3">Keys can\'t be stored on this device</string>
     <string name="t_bf12f3e3b6">No SSH key yet</string>
     <string name="t_cf6c04adad">Not an SSH address: %s</string>
-    <string name="t_caf21b7d06">No SSH key yet. In Git settings (⚙), create one, then add it to your account on %s.</string>
+    <string name="t_4448c0d0f6">No SSH key yet. Create a key in Git settings (⚙), then add the key to your account on %s.</string>
     <string name="t_8e32c8a320">The server refused the Git request: %s</string>
     <string name="t_9a81e71c8a">%s refused ManyFile\'s SSH key. In Git settings (⚙), add the SSH key to your account there.</string>
     <string name="t_097d1d06ec">The server\'s key was not trusted</string>
@@ -793,7 +793,6 @@
     <string name="t_75d6f9a0fd">%s: already moved</string>
     <string name="t_79c4bd7d26">Skipped %s: cannot copy into itself</string>
     <string name="t_84cf960c63">%s files at a time</string>
-    <string name="t_7ec6628522">%s verified</string>
     <string name="t_6231ee64a0">Deleting %s</string>
     <string name="t_fb0f281efc">%s of %s not deleted: %s</string>
     <string name="t_d0900532a0">%s items deleted</string>
@@ -843,8 +842,8 @@
     <string name="t_abf610ed20">Vault job</string>
     <string name="t_62bb1a25d8">Vault is locked</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/jobs/JobOutcomes.kt -->
-    <string name="t_178c033e78">%s: done, but %s</string>
-    <string name="t_fb9dbd39dd">some failed</string>
+    <string name="t_3871f837c0">%s: completed with errors: %s</string>
+    <string name="t_c7e365f27f">some items failed</string>
     <string name="t_fceb627b87">Failed: %s</string>
     <string name="t_d9172c20c2">File ready for another app</string>
     <string name="t_6d4a0243db">File saved successfully</string>
@@ -855,18 +854,18 @@
     <string name="t_0ab5e68450">%s moved to the Bin</string>
     <string name="t_64e8e0aaa1">Deleted %s</string>
     <string name="t_1c63bd052c">%s deleted</string>
-    <string name="t_8fa274cbfb">%s is not deleted</string>
-    <string name="t_951e2310cd">%s not deleted</string>
-    <string name="t_77343714f4">%s left alone: %s</string>
+    <string name="t_59382c33eb">Could not delete %s</string>
+    <string name="t_48d62ef059">%s could not be deleted</string>
+    <string name="t_b39181481a">%s skipped: %s</string>
     <string name="t_7acb2e0cce">Nothing to delete</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/jobs/Room.kt -->
-    <string name="t_c10bebade2">Not enough space: %s needed, %s free. Nothing was changed.</string>
+    <string name="t_51afbf84ba">Not enough space: %s required, %s available. No changes were made.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/jobs/StreamTransfer.kt -->
     <string name="t_b92df9afae">destination is read-only</string>
     <string name="t_0d6830202e">destination exists and is a file</string>
     <string name="t_b218aef6d4">Skipped %s: not a valid name</string>
     <string name="t_a740f81f82">Skipped %s: a link to a folder</string>
-    <string name="t_9dcddde1ba">%s: another file with the same size is there. The original stays.</string>
+    <string name="t_cd0d5cb4a7">%s: a different file of the same size already exists. The original was kept.</string>
     <string name="t_f05eac1fd2">%s is already there, but the original couldn\'t be deleted: %s</string>
     <string name="t_bb2167a62b">Verified %s</string>
     <string name="t_0b3c4a170f">A file with that name already exists</string>
@@ -874,7 +873,7 @@
     <string name="t_fefebdc2cb">%s: %s — retrying in %s s (%s of %s)</string>
     <string name="t_4dd40e7bf7">%s changed, restarting</string>
     <string name="t_cc86940dec">Resuming %s at %s</string>
-    <string name="t_8da8dfe256">%s: %s parts at once</string>
+    <string name="t_0a22b58746">%s: %s simultaneous parts</string>
     <string name="t_0fc8fb362a">Copy is %s of %s bytes</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/links/ManyFileLinks.kt -->
     <string name="t_a80ba7ca8e">Android does not allow symbolic links on this phone\'s storage or SD cards. A ManyFile link works here.</string>
@@ -899,18 +898,18 @@
     <string name="t_6b2bb89038">Couldn\'t extract audio from %s: %s</string>
     <string name="t_3f8d275ef2">Saved %s audio files</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/media/CoverWriter.kt -->
-    <string name="t_45bf29e864">The song is gone</string>
+    <string name="t_eb10cb6b12">Song not found</string>
     <string name="t_f75b99ed8a">Cover photos can be written into MP3, FLAC and M4A songs. This song is %s.</string>
     <string name="t_2d182baf0c">ManyFile can\'t change files in this folder</string>
     <string name="t_09609ad080">Not enough free space to write the cover photo</string>
-    <string name="t_8b4efcf28c">The song couldn\'t be replaced; it was left as it was</string>
+    <string name="t_e757f229fb">Couldn\'t replace the song. The original was not changed</string>
     <string name="t_325e93085f">The cover photo couldn\'t be written: %s</string>
-    <string name="t_e8b534fc5b">The song couldn\'t be read back after writing; it was left as it was</string>
+    <string name="t_6962ad09d6">Verification failed after writing. The original song was not changed</string>
     <string name="t_ed9c61d97a">This song is too short to hold a cover</string>
-    <string name="t_7a99712faa">This song\'s tags couldn\'t be read, so it was left as it was</string>
+    <string name="t_be5d926a36">Couldn\'t read this song\'s tags. The song was not changed</string>
     <string name="t_b99da4c21e">This song\'s tags are in an old form ManyFile can\'t change (ID3v2.%s)</string>
     <string name="t_4a28b9ecd6">This song has no cover photo inside</string>
-    <string name="t_830bcbe6e1">This doesn\'t look like an MP3 song, so it was left as it was</string>
+    <string name="t_cbcd491f52">Not a valid MP3 file. The song was not changed</string>
     <string name="t_fbfbf9d32d">The picture is too big for this song</string>
     <string name="t_87fde479cc">This song is in a form ManyFile can\'t change (a fragmented MP4)</string>
     <string name="t_c9e1f0a907">This song is too big for ManyFile to change</string>
@@ -946,9 +945,9 @@
     <string name="t_1277060019">yt-dlp updates require Media Engine 0.2.0 or later. Update the engine.</string>
     <string name="t_a685a97a58">Downloading requires Media Engine 0.3.0 or later. Update the engine.</string>
     <string name="t_a0769a6a58">Cookies require Media Engine 0.5.0 or later. Update the engine.</string>
-    <string name="t_02df32b1e9">Cutting songs requires Media Engine 0.7.0 or later. Update it in Media Downloader.</string>
-    <string name="t_66dd268eea">MP3, fades and other formats require Media Engine 0.12.0 or later. Update it in Media Downloader.</string>
-    <string name="t_6898c33a2a">Converting requires Media Engine 0.13.0 or later. Update it in Media Downloader.</string>
+    <string name="t_f24597bad0">Cutting songs requires Media Engine 0.7.0 or later. Update the engine in Media Downloader.</string>
+    <string name="t_270f5f2a6d">MP3, fades and other formats require Media Engine 0.12.0 or later. Update the engine in Media Downloader.</string>
+    <string name="t_0b3471e444">Converting requires Media Engine 0.13.0 or later. Update the engine in Media Downloader.</string>
     <string name="t_d25165091f">No response</string>
     <string name="t_52e2db890a">Media Engine timed out after %s s</string>
     <string name="t_bb4320e135">Media Engine stopped</string>
@@ -1072,7 +1071,7 @@
     <string name="t_322d415426">Unsupported location: %s</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/provider/PutInPlace.kt -->
     <string name="t_0f494aeb03">Couldn\'t write %s</string>
-    <string name="t_f8b5241494">Couldn\'t replace %s. The old file is kept as %s</string>
+    <string name="t_63ffd633e4">Couldn\'t replace %s. The previous file was saved as %s</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/provider/RecentProvider.kt -->
     <string name="t_95c6a85a61">Recent files</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/provider/SafProvider.kt -->
@@ -1113,8 +1112,8 @@
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/RemoteFiles.kt -->
     <string name="t_1c5f05516b">Couldn\'t save the downloaded file</string>
     <string name="t_6ba992c20d">File not opened from a server</string>
-    <string name="t_9756be9521">Settings allow server transfers only on Wi-Fi</string>
-    <string name="t_c5895ab35a">File changed on the server since it was opened</string>
+    <string name="t_e9916f4310">Server transfers are limited to Wi-Fi in Settings</string>
+    <string name="t_c830ee9732">File changed on the server after opening</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/RemoteSync.kt -->
     <string name="t_a52ebc955d">Sync not supported for this server</string>
     <string name="t_2624baa27b">Sync %s to this phone</string>
@@ -1134,7 +1133,7 @@
     <string name="t_6f37b32461">%s sent</string>
     <string name="t_d0555004bb">%s conflicts, both versions kept</string>
     <string name="t_344bccf57a">%s unchanged</string>
-    <string name="t_1f4adb2c1a">Couldn\'t read: %s. Nothing in there was synced or deleted.</string>
+    <string name="t_1aa25c625b">Couldn\'t read: %s. This folder was not synced and no files were deleted.</string>
     <string name="t_59fb01b2b3">%s files to delete. Review and confirm in Preview.</string>
     <string name="t_883c3c9801">Couldn\'t download %s files. See the job log.</string>
     <string name="t_bfbe046d6e">Couldn\'t copy %s files. See the job log.</string>
@@ -1157,7 +1156,7 @@
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/SftpProvider.kt -->
     <string name="t_3d24273be4">Already exists</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/SmbConnections.kt -->
-    <string name="t_63c0bdd9f8">Unknown user “%s”. Check the user name (on Linux, add it with sudo smbpasswd -a %s).</string>
+    <string name="t_28b3c9a370">Unknown user “%s”. Check the user name (on Linux, add the user with sudo smbpasswd -a %s).</string>
     <string name="t_5e492b860d">Share “%s” not found</string>
     <string name="t_ccc985f76b">“%s” is not a folder share</string>
     <string name="t_d016004473">Permission denied</string>
@@ -1179,11 +1178,11 @@
     <string name="t_4cf5340533">Shares can only be removed on the server</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/SshConnections.kt -->
     <string name="t_d55fcfd628">%s could not reach %s</string>
-    <string name="t_8815714a89">The server it connects through was removed. Choose another in the server settings.</string>
-    <string name="t_fd52ac749b">These servers connect through each other</string>
+    <string name="t_3ce855522a">The intermediate server was removed. Choose another in the server settings.</string>
+    <string name="t_e75764748b">These servers reference each other</string>
     <string name="t_d31ec71120">Couldn\'t connect through %s</string>
     <string name="t_6eb5f1993a">SSH key missing. Choose one in the server settings.</string>
-    <string name="t_724f5fe703">This build of ManyFile has no TCX</string>
+    <string name="t_79cdd09bd2">TCX is not included in this build of ManyFile</string>
     <string name="t_771e05f27b">Disconnected</string>
     <string name="t_c333a1e623">Invalid server response. Try again.</string>
     <string name="t_83ba27f71d">Server key not trusted</string>
@@ -1197,17 +1196,17 @@
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/Tcx.kt -->
     <string name="t_251d37d536">The computer</string>
     <string name="t_86f1e1bbc7">TCX could not connect</string>
-    <string name="t_301ae27d55">through the relay</string>
-    <string name="t_7a4cc7e187">directly</string>
+    <string name="t_2f1ed1984e">via relay</string>
+    <string name="t_24a1733ca8">direct</string>
     <string name="t_ed1cff66d6">A code has 16 letters and digits</string>
-    <string name="t_457763aa9a">No computer waits with this code. Check it, or make a new one there: sudo tcx pair</string>
-    <string name="t_f12e2f8712">%s is not connected now. Is it on, and on the internet?</string>
-    <string name="t_95544567ff">%s is there, but its SSH server does not answer</string>
-    <string name="t_04fc9015ec">This phone is not paired with %s any more. Pair it again in the server\'s settings.</string>
+    <string name="t_b83b1fa588">No computer found for this code. Check the code, or generate a new one on the computer: sudo tcx pair</string>
+    <string name="t_ace7a387a0">%s is offline. Check that the computer is on and connected to the internet.</string>
+    <string name="t_973472f7d8">%s is online, but its SSH server is not responding</string>
+    <string name="t_fa95f40781">This phone is no longer paired with %s. Pair again in the server settings.</string>
     <string name="t_cbc69530c4">%s is blocked on the relay</string>
-    <string name="t_e8d20de5f7">Too many connections or tries. Wait a minute and try again.</string>
-    <string name="t_ce6989366b">TCX on %s and this ManyFile do not fit together. Update both.</string>
-    <string name="t_ac302bebab">The TCX relay cannot be reached. Check the internet connection.</string>
+    <string name="t_f7c4ea6b93">Too many connections or attempts. Try again in a minute.</string>
+    <string name="t_bdcff898a9">TCX on %s is not compatible with this version of ManyFile. Update both.</string>
+    <string name="t_57989c678e">The TCX relay is unreachable. Check your internet connection.</string>
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/remote/WebDavConnections.kt -->
     <string name="t_57dccaeb64">Invalid web address: %s</string>
     <string name="t_1447afeec9">User name and password required</string>
@@ -1266,7 +1265,7 @@
     <string name="t_ebde10bd11">Open this folder with a WebDAV client</string>
     <string name="t_64e403658b">A folder with that name already exists</string>
     <string name="t_14dcd259fc">%s is already being uploaded</string>
-    <string name="t_3164994704">%s already exists. Rename it or allow changes on the phone.</string>
+    <string name="t_e879984880">%s already exists. Rename the file or allow changes on the phone.</string>
     <string name="t_e375504586">Not enough space on the phone for %s</string>
     <string name="t_c30434104b">Can\'t delete the shared folder</string>
     <string name="t_148794ccce">Can\'t delete %s. Allow changes on the phone first.</string>
@@ -1338,7 +1337,7 @@
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/vault/FolderLocks.kt -->
     <string name="t_31108d23e8">Only folders can be locked</string>
     <string name="t_dfb7f456ce">Only folders on device storage can be locked</string>
-    <string name="t_a878744344">Can\'t lock a whole storage. Lock a folder in it.</string>
+    <string name="t_e0d3f5350d">Can\'t lock an entire storage. Lock a folder instead.</string>
     <string name="t_74ff2c666a">Android folder can\'t be locked</string>
     <string name="t_5ba542213a">Already a vault</string>
     <string name="t_306aaf3333">This folder is inside a vault</string>
@@ -1369,7 +1368,7 @@
     <!-- core/data/src/main/kotlin/tct/manyfile/core/data/workflow/WorkflowRunner.kt -->
     <string name="t_cac6669f37">Dry run: %s</string>
     <string name="t_0b049b5346">Nothing to do</string>
-    <string name="t_1da74e65d7">Dry run: nothing is changed. Each step says what it would do.</string>
+    <string name="t_e5dd119979">Dry run: no changes are made. Each step shows the planned action.</string>
     <string name="t_ff7ccc5ae7">Step %s: %s</string>
     <string name="t_3d71746f72">Too many items (over %s). Narrow the pattern.</string>
     <string name="t_221f097b6a">Dry run: 1 step checked, nothing changed</string>
@@ -1490,7 +1489,7 @@
     <string name="t_a6f41200b6">Input/output error</string>
     <string name="t_aba442733b">Internal error</string>
     <!-- core/model/src/main/kotlin/tct/manyfile/core/model/Remote.kt -->
-    <string name="t_0199794c4e">through %s</string>
+    <string name="t_ec6c0deca1">via %s</string>
     <!-- core/model/src/main/kotlin/tct/manyfile/core/model/Settings.kt -->
     <string name="t_8b656a5dd9">Cover</string>
     <string name="t_666bd59a99">Vinyl</string>
@@ -1613,6 +1612,11 @@
     <string name="t_af74f7c536">Copy</string>
     <string name="t_9248841065">Waiting for approval…</string>
     <string name="t_860075b324">Open copies the code to the clipboard.</string>
+    <!-- core/ui/src/main/kotlin/tct/manyfile/core/ui/CastDialog.kt -->
+    <string name="t_ccd8f74668">Cast to TV</string>
+    <string name="t_78edcf85ff">Looking for TVs on this Wi-Fi…</string>
+    <string name="t_06574648af">No TV answered. The TV must be on and on the same Wi-Fi, with sharing (DLNA, screen mirroring or media sharing) allowed in its settings.</string>
+    <string name="t_1178a4ffb4">Search again</string>
     <!-- core/ui/src/main/kotlin/tct/manyfile/core/ui/Components.kt -->
     <string name="t_8d886c0ba6">Something went wrong</string>
     <!-- core/ui/src/main/kotlin/tct/manyfile/core/ui/CrashReportDialog.kt -->
@@ -1643,7 +1647,7 @@
     <string name="t_dbc0994e58">Photos and files from other apps, through Android\'s picker</string>
     <string name="t_6e157c5da4">Create</string>
     <!-- core/ui/src/main/kotlin/tct/manyfile/core/ui/IdentityCheck.kt -->
-    <string name="t_6619f4706d">Confirm it\'s you</string>
+    <string name="t_9a69c71a2e">Confirm your identity</string>
     <!-- core/ui/src/main/kotlin/tct/manyfile/core/ui/NewFileType.kt -->
     <string name="t_e87b92956e">Will be created as %s</string>
     <string name="t_d68de7d227">(executable)</string>
@@ -1719,7 +1723,7 @@
     <string name="t_598d2917d3">Copying %d items…</string>
     <string name="t_09701b4954">Moving…</string>
     <string name="t_392ee8550d">This archive cannot be changed</string>
-    <string name="t_642747cf97">ManyFile does not know where these came from: they were copied in, or added before ManyFile 0.5.12. Move them out to a folder you choose.</string>
+    <string name="t_71911ea21a">The original location of these files is unknown: they were copied in, or added before ManyFile 0.5.12. Move them to a folder of your choice.</string>
     <string name="t_598c517419">Removing 1 from the vault, back to its folder</string>
     <string name="t_32fe19a1d4">Removing %s from the vault, back to their folders</string>
     <string name="t_29f4873027">Removing %1$s from the vault; %2$s have no folder recorded</string>
@@ -1738,7 +1742,7 @@
     <string name="t_4740701415">%d duplicates selected</string>
     <string name="t_cd9d3e68e2">Removed from Quick access</string>
     <string name="t_cb3176be9c">Added to Quick access</string>
-    <string name="t_4af21ff552">Hidden. Show hidden files to see it.</string>
+    <string name="t_08412b4b99">Hidden. Visible when hidden files are shown.</string>
     <string name="t_28ff73f36c">%d items hidden. Show hidden files to see them.</string>
     <string name="t_c28b0d0b6f">1 item shown</string>
     <string name="t_adc69b6dba">%d items shown</string>
@@ -1792,8 +1796,8 @@
     <string name="t_7ba3eb6052">Enter a path</string>
     <string name="t_bf985a4134">Extract to %s?</string>
     <string name="t_3b5818d1f8">%s files, %s.</string>
-    <string name="t_5ebb4bd1e6">%s of the names are there already. What happens to them is asked or follows Settings.</string>
-    <string name="t_9f2308c416">Only %s are free: it doesn\'t fit unless files there are replaced.</string>
+    <string name="t_1ce4c2728a">%s files with the same name already exist. They are handled as set in Settings.</string>
+    <string name="t_327ad8711a">Only %s available. There is not enough space unless existing files are replaced.</string>
     <string name="t_6d84ceaf60">Extract</string>
     <string name="t_8fe9cab887">Compare “%s” with…</string>
     <string name="t_8d105cf44d">Compare</string>
@@ -1809,7 +1813,7 @@
     <string name="t_1db74771ff">Save search</string>
     <string name="t_048a4d60ac">From %s</string>
     <string name="t_6dd72cb1ae">Size unknown</string>
-    <string name="t_db900ca40a">Stays until %s</string>
+    <string name="t_0505e3454c">Kept until %s</string>
     <string name="t_2f3b5c55bc">Browse</string>
     <string name="t_3cbe6d6b9a">Restore</string>
     <string name="t_ecc6d6904d">Restore to…</string>
@@ -1900,7 +1904,7 @@
     <string name="t_86db27cc49">At least 4 characters</string>
     <string name="t_af214b5be5">File names aren\'t encrypted</string>
     <string name="t_f5e41c0928">Compress</string>
-    <string name="t_bca15dee13">Save the archive in</string>
+    <string name="t_945612e56c">Save archive to</string>
     <string name="t_ecbcb0e424">Here</string>
     <string name="t_12352091ea">Change search</string>
     <string name="t_d66c343912">Search in %s</string>
@@ -1968,15 +1972,14 @@
     <string name="t_09979a78c9">File name</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/ConflictFiles.kt -->
     <string name="t_6403f2b7eb">New</string>
-    <string name="t_3b920f698c">Already there</string>
     <string name="t_ad91605081">Comparing…</string>
-    <string name="t_2f06b746b5">Both have the same contents.</string>
-    <string name="t_e4a8acae00">Their contents are different.</string>
-    <string name="t_0b27873898">Couldn\'t compare them.</string>
+    <string name="t_ff89b21daa">The files are identical.</string>
+    <string name="t_ea3036ed01">The files are different.</string>
+    <string name="t_ecf36045c2">Couldn\'t compare the files.</string>
     <string name="t_1d47386a97">newer</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/ConvertAudioDialog.kt -->
     <string name="t_ceafe39770">Checking Media Engine…</string>
-    <string name="t_5dd6485d09">Requires Media Engine. Install it from Media Downloader.</string>
+    <string name="t_b73845822f">Requires Media Engine, available in Media Downloader.</string>
     <string name="t_a7a0e54905">Not available in this version</string>
     <string name="t_d58754228e">Update ManyFile to use this Media Engine.</string>
     <string name="t_fec0e30489">Media Engine signature mismatch</string>
@@ -1987,20 +1990,20 @@
     <string name="t_915b068a0c">%d kbps · recommended</string>
     <string name="t_3a4fa45a06">%d kbps · smallest</string>
     <string name="t_d8c17ad73c">%d kbps</string>
-    <string name="t_e48da9df35">Lossless: the sound as it is in the file.</string>
+    <string name="t_0b0d769963">Lossless: the original audio without re-encoding.</string>
     <string name="t_78003c0d88">Saved next to the original. Videos give their sound.</string>
     <string name="t_3f15ce7953">Convert</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/DriveLockDialog.kt -->
     <string name="t_ba552c2af9">Fingerprint unlock was reset. Use the password.</string>
     <string name="t_595ef66527">Couldn\'t unlock</string>
     <string name="t_638ef4c4e9">Password to open %s</string>
-    <string name="t_ea66305942">Asked before its files show, until it locks again (below).</string>
-    <string name="t_6e4420fd6a">Optional: asked before its files show, until it locks again (below). Backups and syncs to it carry on.</string>
+    <string name="t_1e8ca028d9">Required to open the server until the next automatic lock (below).</string>
+    <string name="t_deed282d97">Optional. Required to open the server until the next automatic lock (below). Backups and syncs are not affected.</string>
     <string name="t_d850ee188c">New password</string>
     <string name="t_0731d31716">At least %d characters</string>
     <string name="t_19dff4dad0">Current password</string>
-    <string name="t_2cbb37f451">Or type a new password above to change it too.</string>
-    <string name="t_11bac5b072">Forgot it? Signing out of the account, or deleting the server, takes it off.</string>
+    <string name="t_d28547cb64">To change the password, enter a new one above.</string>
+    <string name="t_e4ef563984">Forgot the password? Sign out of the account or delete the server to remove the lock.</string>
     <string name="t_114bea5817">Password removed</string>
     <string name="t_acef17d00b">Remove password</string>
     <string name="t_84ffbceea4">Fingerprint unlock is off</string>
@@ -2015,7 +2018,7 @@
     <string name="t_aca95ca149">Lock when the screen turns off</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/EncryptDialogs.kt -->
     <string name="t_35b9be37fa">Encrypt %s</string>
-    <string name="t_4d45dd261a">Makes an encrypted copy of each file next to it, in the same folder: photo.jpg becomes photo.jpg.mfenc (AES-256). Tap it and type the password to view it or get it back.</string>
+    <string name="t_d71278c652">Creates an encrypted copy of each file in the same folder: photo.jpg becomes photo.jpg.mfenc (AES-256). To view or decrypt the copy, tap the file and enter the password.</string>
     <string name="t_1fe494b252">At least 8 characters</string>
     <string name="t_1f139aada3">Keep the original</string>
     <string name="t_c6ff112dd2">Keep the originals</string>
@@ -2030,7 +2033,7 @@
     <string name="t_6ce8fc3d8c">Keep the encrypted files</string>
     <string name="t_72c38db397">Decrypt</string>
     <string name="t_5a0d4da935">Open “%s”</string>
-    <string name="t_dd90e6c005">View opens it in ManyFile without a decrypted copy, and locks it again when you leave it. Decrypt makes a normal copy.</string>
+    <string name="t_a81dc1d29a">View opens the file in ManyFile without creating a decrypted copy, and locks the file on exit. Decrypt creates a normal copy.</string>
     <string name="t_b1b8530bbd">Opening…</string>
     <string name="t_fed4c9053d">Fingerprint</string>
     <string name="t_69bd4ef9fb">View</string>
@@ -2086,8 +2089,8 @@
     <string name="t_12915b62e2">Create link to “%s”</string>
     <string name="t_aef36502d6">In</string>
     <string name="t_49b1cd843f">Change…</string>
-    <string name="t_1d5c27837f">Works everywhere and takes no space. ManyFile opens what it leads to; other apps see an empty folder.</string>
-    <string name="t_1a20b2b43a">The file system\'s own link: other apps follow it too.</string>
+    <string name="t_4aa5fa0da5">Works on all storage and uses no space. ManyFile opens the target; other apps see an empty folder.</string>
+    <string name="t_7d3bfe3f9a">A file system link, also supported by other apps.</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/PdfCompressDialog.kt -->
     <string name="t_c07b4e9ca5">%s PDFs</string>
     <string name="t_44d090a5de">Reduces image resolution. Text and graphics are unchanged.</string>
@@ -2152,9 +2155,9 @@
     <string name="t_8deacf1ded">A name (system, media_rw) or a number (1000).</string>
     <string name="t_9f278eae8b">System partition</string>
     <string name="t_ec9fcaf163">Mounted read-write: system files can be changed.</string>
-    <string name="t_e0979f2fb2">Mounted read-only, as Android keeps it.</string>
+    <string name="t_cd55614f19">Mounted read-only (Android default).</string>
     <string name="t_2c10305939">Unknown (root didn\'t answer)</string>
-    <string name="t_79b25c672a">A wrong change to system files can stop the phone from starting. Mount it read-only again when you are done.</string>
+    <string name="t_aa770d4a38">Incorrect changes to system files can prevent the phone from starting. Remount as read-only when finished.</string>
     <string name="t_9b19a5a212">Read-only</string>
     <string name="t_3cb3806962">Read-write</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/PermissionGate.kt -->
@@ -2226,17 +2229,17 @@
     <string name="t_ada2e9e96f">Sign in</string>
     <string name="t_f870d12c29">From file index (updated %s) · Tap to search live</string>
     <string name="t_1e45b423bf">Offline (%s) · Showing cached listing</string>
-    <string name="t_b2a47bde60">ManyFile sees the Drive files it made and those you choose.</string>
+    <string name="t_08c757080d">ManyFile can access only Drive files created by ManyFile and files you select.</string>
     <string name="t_c3b69e661e">Choose…</string>
-    <string name="t_f9f7bad5af">%s more items are on a card or drive that is not in this phone now.</string>
-    <string name="t_328b66ae89">%s has changes that are not sent</string>
+    <string name="t_325a56b8e3">%s more items are on a card or drive that is not connected.</string>
+    <string name="t_81c6e6cf68">%s has unsent changes</string>
     <string name="t_cd0af6cfca">No matches</string>
     <string name="t_b993b0c537">No results</string>
     <string name="t_495148fb9c">Bin is empty</string>
     <string name="t_2fe9475554">No files opened lately</string>
     <string name="t_fc5e73b873">The basket is empty</string>
     <string name="t_f79171b805">No files with this tag</string>
-    <string name="t_0d704f9ff1">Select files in any folder, then ⋮ → Add to basket. Do it in more folders, and copy, move, archive or share all of it at once.</string>
+    <string name="t_728d7b4670">Select files in any folder, then ⋮ → Add to basket. Collect files from several folders, then copy, move, archive or share them together.</string>
     <string name="t_0bedec147e">Try a broader query.</string>
     <string name="t_1de8dba368">Syntax:</string>
     <string name="t_970d192f23">Showing first %s results. Refine your search.</string>
@@ -2248,19 +2251,19 @@
     <string name="t_68034a4313">Other apps\' folders are hidden. Turn on Shizuku or root in Settings → Root access.</string>
     <string name="t_09f0662f45">Open all</string>
     <string name="t_8ea09b3a9d">Device is rooted. Turn on root access to manage all files.</string>
-    <string name="t_554e4255c8">Shizuku is installed. Turn it on for more access.</string>
+    <string name="t_fc4e19ba2b">Shizuku is installed. Enable Shizuku for more access.</string>
     <string name="t_26563efc2a">Turn on</string>
     <string name="t_0a915a5987">Unlock %s</string>
-    <string name="t_f38008ed2d">Unlock it to continue where you left off.</string>
+    <string name="t_6f84242c48">Unlock to continue where you left off.</string>
     <string name="t_8e9a3fb3ca">Not used for</string>
     <string name="t_d97bc69a36">Photos, music, recorded videos, backups and the Documents folder are excluded.</string>
     <string name="t_0fd6928c27">No unused files in %s</string>
     <string name="t_799c303727">No files in %s larger than %s</string>
     <string name="t_68c3f78b24">No matches in %s for “%s”</string>
     <string name="t_830489bc03">Larger than %s</string>
-    <string name="t_0148c17e96">It was deleted, moved or renamed.</string>
+    <string name="t_2c136ad1aa">The item was deleted, moved or renamed.</string>
     <string name="t_cb7cda502c">Go to %s</string>
-    <string name="t_13d75d4ca5">This ManyFile link leads to a place that is gone</string>
+    <string name="t_be39d31263">The target of this ManyFile link no longer exists</string>
     <string name="t_bf23940d55">A ManyFile link</string>
     <!-- feature/browser/src/main/kotlin/tct/manyfile/feature/browser/TabSession.kt -->
     <string name="t_a798882f1c">Locked</string>
@@ -2278,13 +2281,13 @@
     <string name="t_729a5e11ac">An encrypted folder for private files (AES-256).</string>
     <string name="t_f77f885e48">Use a long passphrase</string>
     <string name="t_97e823252f">Phone storage (recommended)</string>
-    <string name="t_28f9017b34">In the hidden folder %s on this phone. It stays when ManyFile is updated, uninstalled or its data is cleared, and ManyFile itself stays small. Other apps can see the folder, copy or delete it, but can\'t open the encrypted files inside.</string>
+    <string name="t_e8ff5fdc0b">Stored in the hidden folder %s on this phone. The vault is kept when ManyFile is updated or uninstalled, or when app data is cleared. Other apps can see, copy or delete the folder, but can\'t open the encrypted files inside.</string>
     <string name="t_eb0b64c5ed">A folder you choose…</string>
-    <string name="t_14eb8f6005">In %s. Other apps can see the vault\'s folder there, copy or delete it, but can\'t open it. ManyFile remembers where it is; after reinstalling ManyFile, open that folder to find the vault again.</string>
+    <string name="t_3ce3e1bbdf">Stored in %s. Other apps can see, copy or delete the vault folder, but can\'t open the files inside. After reinstalling ManyFile, open that folder to restore the vault.</string>
     <string name="t_820f087af0">Any folder on this phone or its memory card.</string>
     <string name="t_bdfb70622f">Inside ManyFile (private storage)</string>
-    <string name="t_8dd9659e52">Other apps can\'t see it at all.</string>
-    <string name="t_57f6b926e3">Its files count as ManyFile\'s own data, so the app grows as big as the vault. Uninstalling ManyFile, or Clear data in Android\'s settings, deletes the vault and everything in it, without asking. Choose it only if you keep a backup elsewhere (the vault\'s settings → Back up…).</string>
+    <string name="t_ee3f5f8dac">Not visible to other apps.</string>
+    <string name="t_1f63688c52">The vault is stored as ManyFile app data and increases the app\'s size. Uninstalling ManyFile, or Clear data in Android\'s settings, permanently deletes the vault without confirmation. Choose this option only if you keep a backup elsewhere (vault settings → Back up…).</string>
     <string name="t_381b612344">Hide vault</string>
     <string name="t_adbbb7c3b6">Secret word</string>
     <string name="t_c0b72a6558">Type this word in Search to open the vault.</string>
@@ -2294,17 +2297,17 @@
     <string name="t_42bb3c3fd1">Put the vault here</string>
     <string name="t_6df927cf65">Choose an ordinary folder on this phone or its memory card.</string>
     <string name="t_0351241548">Lock “%s”</string>
-    <string name="t_0f06d796ad">Encrypts all files in this folder (AES-256). Other apps see it as empty.</string>
+    <string name="t_dbca8872a4">Encrypts all files in this folder (AES-256). The folder appears empty in other apps.</string>
     <string name="t_38a77aa164">Files added later by other apps are encrypted when you open the folder.</string>
     <string name="t_4f71d01245">Without the password or recovery code, files can\'t be recovered.</string>
     <string name="t_a39832c5a6">Couldn\'t lock folder</string>
     <string name="t_891ebccd5b">Lock</string>
-    <string name="t_5b47759a9b">Nothing else leads to a hidden vault: if you forget the secret word, ManyFile can\'t show it again (the recovery code replaces only the password). Write the word down with the recovery code.</string>
+    <string name="t_fc47e96d43">A hidden vault can only be opened with the secret word. ManyFile can\'t recover a forgotten secret word (the recovery code replaces only the password). Write down the secret word together with the recovery code.</string>
     <string name="t_7610fb9858">Save your recovery code</string>
-    <string name="t_4f9fe24857">Use this code if you forget the password. It won\'t be shown again.</string>
+    <string name="t_4057631fc0">Use this code if you forget the password. The code is shown only once.</string>
     <string name="t_079729c4ff">This vault is hidden: keep its secret word with this code. Only the word leads to the vault.</string>
     <string name="t_e3bf670cb1">I saved the code</string>
-    <string name="t_c2cd21138e">Opened with this phone\'s copy of vault.json. The vault\'s folder is not repaired yet.</string>
+    <string name="t_fc1a03a9a3">Opened using the copy of vault.json stored on this phone. The vault folder has not been repaired yet.</string>
     <string name="t_8e3868a957">Restored missing or modified vault.json</string>
     <string name="t_31ca4ab109">The vault\'s folder or its vault.json is missing.</string>
     <string name="t_8fec18efc4">This folder is not a ManyFile vault, or its vault.json is damaged.</string>
@@ -2322,9 +2325,9 @@
     <string name="t_b83d4295d2">Keep locked</string>
     <string name="t_84a85f39b9">Remove lock</string>
     <string name="t_a24652d5f4">Encrypt new files?</string>
-    <string name="t_653b9c986d">1 unencrypted item was added to “%s” while it was locked.</string>
-    <string name="t_1712ce4b6f">%d unencrypted items were added to “%s” while it was locked.</string>
-    <string name="t_11a2dfb246">Change it any time in this folder\'s settings.</string>
+    <string name="t_e1e5552653">1 unencrypted item was added to “%s” while the folder was locked.</string>
+    <string name="t_6c521db7e0">%d unencrypted items were added to “%s” while the folder was locked.</string>
+    <string name="t_929e17265e">Can be changed at any time in the folder settings.</string>
     <string name="t_b86f74e295">New files in this folder</string>
     <string name="t_10a8fd63e5">Ask me</string>
     <string name="t_807a16554f">Encrypt automatically</string>
@@ -2348,30 +2351,30 @@
     <string name="t_a04d26af55">The decoy vault and its files will be deleted.</string>
     <string name="t_d20f255a3c">Decoy removed</string>
     <string name="t_f8db75aa81">Couldn\'t remove decoy</string>
-    <string name="t_e521bcb1b8">Opens on another phone too: copy its whole folder there, and use the password or the recovery code.</string>
-    <string name="t_10ec2c630b">Its vault.json can\'t be read: only this phone can open it now. Open it once more, or make a backup.</string>
-    <string name="t_70eaada3cf">Recovery code: kept (%s)</string>
-    <string name="t_23ca9f3fea">Recovery code: not checked. Without it and the password nobody can open the vault, also not after a new phone.</string>
-    <string name="t_f1d78c23fb">Check my recovery code…</string>
-    <string name="t_16df9d2d91">That is the recovery code of this vault.</string>
+    <string name="t_d90c2a71fc">Can be opened on another phone: copy the entire folder and use the password or recovery code.</string>
+    <string name="t_319b9b056a">vault.json can\'t be read, so only this phone can open the vault. Open the vault again to repair the file, or create a backup.</string>
+    <string name="t_a8259deba2">Recovery code: confirmed (%s)</string>
+    <string name="t_12d8004964">Recovery code: not confirmed. Without the password or the recovery code, the vault can\'t be opened, including on a new phone.</string>
+    <string name="t_794117115b">Confirm recovery code…</string>
+    <string name="t_bb3a355114">The recovery code is correct.</string>
     <string name="t_4b5e84be0e">Check</string>
     <string name="t_b9559ce489">Shown in menu</string>
     <string name="t_83f9746242">In private storage</string>
     <string name="t_9c2a37b4cb">In %s</string>
-    <string name="t_8523abd36e">Inside ManyFile: uninstalling it, or Clear data in Android\'s settings, deletes this vault. Keep a backup with Back up… below.</string>
+    <string name="t_4197cf8410">Stored inside ManyFile. Uninstalling the app, or Clear data in Android\'s settings, deletes this vault. Create a backup with Back up… below.</string>
     <string name="t_73c9914aeb">Hide from menu</string>
-    <string name="t_684106ebf4">Hidden. Type the secret word in Search to open it.</string>
-    <string name="t_e6f91ee086">Hidden from the menu. Type the secret word in Search to open it.</string>
+    <string name="t_6d5fa1647f">Hidden. To open the vault, enter the secret word in Search.</string>
+    <string name="t_9373330ff9">Hidden from the menu. To open the vault, enter the secret word in Search.</string>
     <string name="t_e56e2c8342">Back up…</string>
     <string name="t_bf252800df">Move to private storage</string>
     <string name="t_066c9e8510">Move to the vault folder</string>
     <string name="t_ea44a4fced">Remove from menu</string>
-    <string name="t_4b57cf3c18">To remove it from the menu, hide it with a secret word.</string>
+    <string name="t_1768b39047">To remove the vault from the menu, set a secret word.</string>
     <string name="t_64020ed7b0">Remove “%s” from the menu?</string>
-    <string name="t_52337a78ff">The vault and its files are kept. To open it again, show hidden files and tap its folder: %s</string>
+    <string name="t_03f22acdb7">The vault and its files are kept. To reopen the vault, show hidden files and tap the folder: %s</string>
     <string name="t_3b97ef6d8a">Removed from menu</string>
     <string name="t_d378f6c459">Hide “%s”</string>
-    <string name="t_ae4c86de8f">The vault is removed from the menu. To open it, type the secret word in Search.</string>
+    <string name="t_bbefeb10c2">The vault is removed from the menu. To open the vault, enter the secret word in Search.</string>
     <string name="t_34d8b60fe2">Hide</string>
     <string name="t_7cf3c5adc9">Lock icon on locked folders</string>
     <string name="t_ce628bf596">Off: locked folders look like any other folder</string>
@@ -2526,7 +2529,7 @@
     <string name="t_bb17fdb81a">MEGA</string>
     <string name="t_c11ff348d8">Shizuku /</string>
     <string name="t_fb6a41581c">/ (read-only)</string>
-    <string name="t_ceea703ae9">Tab pinned. Folders from it open in new tabs.</string>
+    <string name="t_8c383904a4">Tab pinned. Folders open in new tabs.</string>
     <string name="t_f3c45661b8">Tab unpinned</string>
     <string name="t_47de7d246f">Server idle</string>
     <string name="t_e857805da7">Server connecting</string>
@@ -2538,7 +2541,7 @@
     <string name="t_adf39f54a4">Remove from archive</string>
     <string name="t_03f6fdec3b">Lock folder…</string>
     <string name="t_38d13bda5c">Cut</string>
-    <string name="t_cf28d7f613">Take out of basket</string>
+    <string name="t_dc3585af6b">Remove from basket</string>
     <string name="t_1d978ebd10">Add to basket</string>
     <string name="t_a1e34f9157">More actions</string>
     <string name="t_fd6c3ebf7b">Install</string>
@@ -2555,7 +2558,7 @@
     <string name="t_4c24e5aa26">Copy to…</string>
     <string name="t_c0a3ef619a">Move to…</string>
     <string name="t_9c51baf285">Create link…</string>
-    <string name="t_e5405d8093">Change where it leads…</string>
+    <string name="t_8f7de51afc">Change target…</string>
     <string name="t_37f0297a2e">Unhide</string>
     <string name="t_43a1488ee2">Show in gallery</string>
     <string name="t_cd4c044ae4">Encrypt…</string>
@@ -2615,7 +2618,7 @@
     <string name="t_65dff825e3">Basket options</string>
     <string name="t_4af6bc6cc3">Open basket</string>
     <string name="t_9797b30642">Archive all…</string>
-    <string name="t_2692c4c1b5">Empty the basket</string>
+    <string name="t_81f53e3e0a">Clear basket</string>
     <string name="t_295763d01c">Clipboard history</string>
     <string name="t_731b577ab2">Paste here</string>
     <string name="t_f003567b45">Choose cover…</string>
@@ -2655,7 +2658,7 @@
     <string name="t_d61529a34a">Automatically move, copy or process new files in a folder.</string>
     <string name="t_2850f8aead">No rules</string>
     <string name="t_2af00e23c4">Run now</string>
-    <string name="t_a7ee0e69eb">Last runs</string>
+    <string name="t_476489cf57">Run history</string>
     <string name="t_b454359e65">Edit…</string>
     <string name="t_2695739497">Delete…</string>
     <string name="t_3e51f628a6">Move new PDFs from Download to Documents</string>
@@ -2665,7 +2668,7 @@
     <string name="t_c97f94116d">Blank rule</string>
     <string name="t_de6bd22a50">Sort new downloads by type (%d rules)</string>
     <string name="t_3e2e7e1b51">New downloads: %s</string>
-    <string name="t_761882c261">Last runs of “%s”</string>
+    <string name="t_359730db4f">Run history of “%s”</string>
     <string name="t_b5a85952f1">Delete “%s”?</string>
     <string name="t_f4ac187ed7">Files already moved or copied are not affected.</string>
     <string name="t_957050b961">(with subfolders)</string>
@@ -2688,16 +2691,15 @@
     <string name="t_1bd8668ccc">From MB</string>
     <string name="t_86c5d8c11c">To MB</string>
     <string name="t_7c5dd7d732">After days</string>
-    <string name="t_1e0ca3c02e">Empty: any size, at once. After days: only when a file hasn\'t changed for that long.</string>
+    <string name="t_59281e068a">Leave empty for any size and no delay. After days: only files unchanged for that period.</string>
     <string name="t_97c89a4d66">Action</string>
     <string name="t_0bc4731fb1">Run Command</string>
     <string name="t_1a03b7e1e7">No Commands. Create one in Command Center. Variables: {file}, {file.name}, {file.stem}, {file.ext}, {file.folder}.</string>
     <string name="t_f80988dc7a">Choose destination…</string>
     <string name="t_26e5cc973b">Duplicate names get “(2)”. Nothing is overwritten.</string>
     <string name="t_4c2bddf386">Include existing files</string>
-    <string name="t_1976fc2a0a">What would it do?</string>
-    <string name="t_286903c44a">No file in the folder now matches.</string>
-    <string name="t_050f4ff023">%s files in the folder now match, %s:</string>
+    <string name="t_8aa2189218">No files in the folder match.</string>
+    <string name="t_df80f87f00">%s matching files, %s:</string>
     <string name="t_bc4d3632fa">Folder to watch</string>
     <string name="t_c913c9f060">Exclude folder</string>
     <string name="t_d42713493c">Destination</string>
@@ -2816,12 +2818,12 @@
     <string name="t_5774f6af4a">Line (1–%s)</string>
     <string name="t_6bef9c1762">Enter a line number</string>
     <string name="t_826179ae10">File changed on server</string>
-    <string name="t_2f18f02b3e">%s was changed on the server. Overwrite it with your version? Until you decide, your version is kept on this phone.</string>
+    <string name="t_c2457ac14a">%s was changed on the server. Overwrite with your version? Your version is kept on this phone until you choose.</string>
     <string name="t_0625c54e03">Overwrite</string>
-    <string name="t_e0e6240997">None yet. What a file held before you save it is kept here for 7 days, 5 at most.</string>
-    <string name="t_7c847ac6d1">Tap one to put it into the editor. Nothing is saved until you save.</string>
+    <string name="t_faa8f94eb7">No earlier versions. Up to 5 previous versions are kept for 7 days.</string>
+    <string name="t_741c8c8411">Tap a version to load in the editor. The file is not changed until you save.</string>
     <string name="t_a663a94886">Save as UTF-8?</string>
-    <string name="t_f3e3bfaac0">This file\'s encoding (%s) has no “%s”. Nothing was saved yet. UTF-8 holds every letter.</string>
+    <string name="t_57ee520a9e">This file\'s encoding (%s) does not support “%s”. The file has not been saved. UTF-8 supports all characters.</string>
     <string name="t_5e83814bf7">Save as UTF-8</string>
     <string name="t_e84712fbf4">Go back</string>
     <string name="t_29267269c0">Unsaved changes</string>
@@ -2852,7 +2854,7 @@
     <string name="t_e7ea9775d8">Autosave on (local copy only)</string>
     <string name="t_0a44446762">Save failed</string>
     <string name="t_1b18781995">Saved to %s</string>
-    <string name="t_21e6ef6c21">Not sent yet, kept on this phone: %s</string>
+    <string name="t_123275f516">Not uploaded, saved on this phone: %s</string>
     <string name="t_ee360b4a54">Invalid replacement: %s</string>
     <string name="t_8952f4157a">Too many matches (%s). Narrow the search.</string>
     <string name="t_f6a6d0a2e7">Text changed. Try again.</string>
@@ -2867,13 +2869,13 @@
     <string name="t_b643174ad6">Find (case-insensitive)</string>
     <string name="t_e4fe1ff455">Line %s copied</string>
     <!-- feature/editor/src/main/kotlin/tct/manyfile/feature/editor/UnsentEditsUi.kt -->
-    <string name="t_6eacbfc199">Go on editing</string>
+    <string name="t_b101465f31">Continue editing</string>
     <string name="t_4cd0172b9f">Discard your changes?</string>
-    <string name="t_927e280435">Your version of %s from %s is deleted from this phone. The server\'s file stays as it is.</string>
-    <string name="t_2602b96ecd">Changes not sent</string>
-    <string name="t_a27ab1976e">You have changes to %s from %s that are not on the server yet.</string>
-    <string name="t_c199cb9992">Files of servers and cloud drives you changed here. They stay on this phone until they are sent or you discard them.</string>
-    <string name="t_10b5e734f2">Everything is sent.</string>
+    <string name="t_4b6e736247">Your version of %s from %s will be deleted from this phone. The file on the server is not affected.</string>
+    <string name="t_9fea4354f2">Unsent changes</string>
+    <string name="t_2e9a6ab6c4">Your changes to %s from %s have not been uploaded.</string>
+    <string name="t_ec43515a3d">Files from servers and cloud drives edited on this phone. They are kept until uploaded or discarded.</string>
+    <string name="t_6d3531adc8">All changes are uploaded.</string>
     <!-- feature/editor/src/main/kotlin/tct/manyfile/feature/editor/view/CodeEditorView.kt -->
     <string name="t_59413051f3">Too much text for the clipboard (%d characters)</string>
     <!-- feature/home/src/main/kotlin/tct/manyfile/feature/home/AddCloud.kt -->
@@ -2943,7 +2945,7 @@
     <!-- feature/home/src/main/kotlin/tct/manyfile/feature/home/DrawerEditor.kt -->
     <string name="t_288dfe8f4d">Drag to reorder. Tap a section to arrange its items.</string>
     <string name="t_551a46e55e">Hide %s</string>
-    <string name="t_12e93a8a78">To hide it, set a secret word in the vault\'s settings</string>
+    <string name="t_d4a2a63e0a">To hide the vault, set a secret word in the vault settings</string>
     <!-- feature/home/src/main/kotlin/tct/manyfile/feature/home/HomeCards.kt -->
     <string name="t_f5e4635242">S3 storage</string>
     <string name="t_98b0ed858a">Add account</string>
@@ -2969,17 +2971,17 @@
     <string name="t_60660d0972">%s unlocked</string>
     <string name="t_ca461e627d">Unlock %s?</string>
     <string name="t_64974141bc">Lock %s?</string>
-    <string name="t_51c31e8486">It will open without the screen lock.</string>
-    <string name="t_9fc0b54c39">It will open only after your fingerprint or screen lock.</string>
+    <string name="t_9cba52a2f1">Opens without the screen lock.</string>
+    <string name="t_8093c3f0f6">Requires your fingerprint or screen lock to open.</string>
     <string name="t_8cbe703f2a">Hide %s?</string>
-    <string name="t_76985e982d">Show it again from Rearrange Home.</string>
+    <string name="t_ec2c46ae68">Can be restored in Rearrange Home.</string>
     <string name="t_d098e97544">Remove %s from Quick access?</string>
     <string name="t_e49d44d8c5">The folder and its files are not deleted.</string>
     <string name="t_4924cbd767">Replace %s</string>
     <string name="t_316f0b5edb">%d active jobs</string>
-    <string name="t_4403c81ef9">1 file has changes that are not sent</string>
-    <string name="t_27e54994ce">%s files have changes that are not sent</string>
-    <string name="t_f9f4c272c0">%s hidden. Rearrange Home shows it again.</string>
+    <string name="t_6f3771ecbc">1 file has unsent changes</string>
+    <string name="t_70b6ff790c">%s files have unsent changes</string>
+    <string name="t_542b544d31">%s hidden. Restore in Rearrange Home.</string>
     <string name="t_57d24fdbad">Edit tools</string>
     <string name="t_c5e23457aa">connected</string>
     <string name="t_544aa0b589">Manage bookmarks</string>
@@ -3017,11 +3019,11 @@
     <!-- feature/home/src/main/kotlin/tct/manyfile/feature/home/IntroScreen.kt -->
     <string name="t_da575a69ef">A fast file manager with tabs, built-in viewers and tools. No ads, no account.</string>
     <string name="t_715a0227f5">Internal storage, SD cards and USB drives</string>
-    <string name="t_cdc43ca06a">Many folders open at once, in tabs: swipe between them; the Home button is always first</string>
+    <string name="t_1bbf7bea15">Open several folders in tabs and swipe between them. The Home button is always first</string>
     <string name="t_0179ab9721">Copy, move and compress in the background, with progress in Jobs and the notification</string>
     <string name="t_8fd5fdfb1e">Deleted files go to the Bin first, and most actions can be undone</string>
     <string name="t_53ae9483e2">Find and organise</string>
-    <string name="t_46d5ed2573">Get to the right file quickly, and keep it there.</string>
+    <string name="t_ca14f2dcd4">Quick access to the files you need.</string>
     <string name="t_62c3a3cc2d">Search names and contents, with filters like size:&gt;50MB or ext:pdf</string>
     <string name="t_23055c7878">Bookmarks, recent files, tags and notes on files</string>
     <string name="t_cd2f822642">List, grid, gallery, columns or tree views, per folder</string>
@@ -3031,7 +3033,7 @@
     <string name="t_9e9da68637">Pictures, videos and music, with a gallery, a player and playlists</string>
     <string name="t_48f188fc95">PDFs, Word, Excel and PowerPoint files, e-books, Markdown, JSON, CSV, SQLite</string>
     <string name="t_07d471f17c">ZIP, TAR and other archives open like folders; extract or create them</string>
-    <string name="t_522c41f09e">Tap a file\'s icon for a Quick look before opening it</string>
+    <string name="t_58d9e1ead6">Tap a file\'s icon for a Quick look preview</string>
     <string name="t_b748b02e2f">Edit text and code</string>
     <string name="t_e7c891bd5a">A real editor, not just a viewer.</string>
     <string name="t_9fe16c627a">Syntax colours for Kotlin, Python, JavaScript, Go, C and many more</string>
@@ -3054,7 +3056,7 @@
     <string name="t_9c8463528d">Let ManyFile do the repetitive work.</string>
     <string name="t_59f635319b">Workflows: tidy old PDFs, date-stamp screenshots, back up a folder</string>
     <string name="t_d260687a96">Steps with conditions and loops over files</string>
-    <string name="t_a801c6c8d5">Pin a workflow to Home and run it with one tap</string>
+    <string name="t_b26bddb139">Pin workflows to Home and run them with one tap</string>
     <string name="t_65864cc1ee">Everything long runs as a job: pause, cancel, retry</string>
     <string name="t_946990c5eb">Private and tidy</string>
     <string name="t_052b1b1829">Keep what matters safe and free up space.</string>
@@ -3063,21 +3065,21 @@
     <string name="t_98b5a73212">See what fills your storage and find duplicates</string>
     <string name="t_6a00b26685">Install APK and XAPK files, look inside them, list your apps</string>
     <string name="t_a300c94c1e">And a few more tools</string>
-    <string name="t_a3a677acc6">Small things that save a trip to another app.</string>
+    <string name="t_3d50707a12">Built-in tools for everyday tasks.</string>
     <string name="t_d22927dfe8">A speed test: download, upload, ping, and against your own servers</string>
     <string name="t_d13dc48f67">Two panes side by side, drag and drop, keyboard shortcuts</string>
     <string name="t_b517ba9b97">Themes, OLED black, text size and many settings</string>
     <string name="t_6063be3923">Updates when ManyFile starts, with what\'s new</string>
     <string name="t_90e40d5043">Get started</string>
-    <string name="t_a2b12db535">Next, Android asks for access to your files: ManyFile needs it to manage them.</string>
+    <string name="t_7f8e3639aa">Next, Android asks for access to your files. ManyFile requires this permission to manage files.</string>
     <!-- feature/home/src/main/kotlin/tct/manyfile/feature/home/MegaSignIn.kt -->
     <string name="t_39602474a5">Add a MEGA account</string>
-    <string name="t_8f3779f392">MEGA encrypts your files on the phone before they leave it, with keys made from your password. ManyFile signs in with MEGA\'s own code and keeps only the sign-in session, encrypted, never the password.</string>
+    <string name="t_65f40c78ed">MEGA encrypts your files on the phone before upload, using keys derived from your password. ManyFile signs in with MEGA\'s official library and stores only the encrypted sign-in session, never the password.</string>
     <string name="t_84add5b295">Email</string>
     <string name="t_08fca16a4e">Code from your authenticator app</string>
     <string name="t_d7fc5611e2">This account has two-factor authentication on</string>
     <string name="t_9b7fe0812f">"  Signing in… (the first time, MEGA loads the whole file list)"</string>
-    <string name="t_e49d5ebba1">Forgot the password? MEGA can only reset it with your recovery key, on mega.nz.</string>
+    <string name="t_e29ce02815">Forgot the password? Reset the password with your recovery key on mega.nz.</string>
     <string name="t_04a212215e">Confirm</string>
     <!-- feature/home/src/main/kotlin/tct/manyfile/feature/home/RecentRows.kt -->
     <string name="t_d7854118cd">Any time</string>
@@ -3102,8 +3104,8 @@
     <string name="t_08adbbf6cc">Nothing opened yet</string>
     <string name="t_9f0a8072e1">Nothing here for this filter</string>
     <string name="t_e43d7b93c2">Clear recents?</string>
-    <string name="t_4848fab15a">Remove the %s shown, or everything Recents has kept? Files themselves are not deleted.</string>
-    <string name="t_b0bdce253c">Everything Recents has kept is removed. Files themselves are not deleted.</string>
+    <string name="t_fc206e40c0">Remove the %s shown, or clear all of Recents? The files are not deleted.</string>
+    <string name="t_2562930490">All items in Recents will be removed. The files are not deleted.</string>
     <string name="t_5f48c58018">Clear the shown</string>
     <string name="t_c043160a89">Clear all</string>
     <string name="t_b35da2bbd9">Remove from recents</string>
@@ -3162,8 +3164,8 @@
     <string name="t_57e831c688">In 1 hour</string>
     <string name="t_d773ae92ff">In 3 hours</string>
     <string name="t_b2ed6a1077">Tonight at 1:00</string>
-    <string name="t_50892b1c0d">ManyFile keeps a notification while it waits.</string>
-    <string name="t_47d9c8dcb5">Not enough room: %1$s needed, %2$s free</string>
+    <string name="t_44d1bcc58d">A notification is shown until the download starts.</string>
+    <string name="t_9e663f0552">Not enough space: %1$s required, %2$s available</string>
     <string name="t_39979482c5">Couldn\'t start download</string>
     <string name="t_10428cc6dc">Manage downloads in Jobs.</string>
     <string name="t_822c4a99c0">Save downloads to</string>
@@ -3181,16 +3183,14 @@
     <!-- feature/jobs/src/main/kotlin/tct/manyfile/feature/jobs/JobCenterScreen.kt -->
     <string name="t_f263067014">Clear finished</string>
     <string name="t_e0f919e2b0">No jobs</string>
-    <string name="t_ea09bc3b24">Try the %s failed downloads again</string>
-    <string name="t_fcffba7167">1 job was cut off when ManyFile closed</string>
-    <string name="t_f698a9a06d">%s jobs were cut off when ManyFile closed</string>
-    <string name="t_b8db515e7a">Look</string>
-    <string name="t_4319a1b9dd">Go on</string>
-    <string name="t_5e65f10e67">Looking…</string>
-    <string name="t_6b7a50d37e">1 half-written file, %s</string>
-    <string name="t_030779ce5e">%s half-written files, %s</string>
-    <string name="t_b4654affbd">Some places can\'t be reached now.</string>
-    <string name="t_41791d37da">Nothing half-written is left.</string>
+    <string name="t_e1626eefcd">Retry %s failed downloads</string>
+    <string name="t_ef149b7dbe">1 job was interrupted when ManyFile closed</string>
+    <string name="t_ef897143c6">%s jobs were interrupted when ManyFile closed</string>
+    <string name="t_36c4a06fc2">Scanning…</string>
+    <string name="t_3779f30ff4">1 incomplete file, %s</string>
+    <string name="t_4fb39143cf">%s incomplete files, %s</string>
+    <string name="t_e5c093a68d">Some locations are unavailable.</string>
+    <string name="t_99df91e709">No incomplete files found.</string>
     <string name="t_db49f5c0f0">Find leftovers</string>
     <string name="t_9f739494cf">Remove leftovers</string>
     <string name="t_028d19e616">Pause job</string>
@@ -3203,8 +3203,8 @@
     <string name="t_e185048ce3">Check again</string>
     <string name="t_67a04c79a1">Start now</string>
     <string name="t_f1f3c0c32c">Open saved local copy</string>
-    <string name="t_c6a240387d">Select the file again if the other app needs it</string>
-    <string name="t_f6089457d7">Took %s</string>
+    <string name="t_35bb6839a5">If needed, select the file again in the other app</string>
+    <string name="t_621b942a03">Duration: %s</string>
     <string name="t_6a599877d7">Queued</string>
     <string name="t_c9232862f3">Action needed</string>
     <string name="t_b21ede4090">Paused at %s / %s</string>
@@ -3227,18 +3227,18 @@
     <string name="t_dee288c90b">That photo couldn\'t be read</string>
     <string name="t_022e998176">Cover photo set</string>
     <string name="t_cc1b1ce108">These lyrics couldn\'t be removed</string>
-    <string name="t_247a5c4e6a">Still not there. Put the card or drive back in first.</string>
-    <string name="t_59e7a86f41">Not found on this phone under its old name</string>
+    <string name="t_4533ee9f49">Not found. Reconnect the card or drive first.</string>
+    <string name="t_594db2875b">Not found on this phone under its previous name</string>
     <string name="t_07e691808a">Found: %s of %s</string>
     <string name="t_635159be7a">No app to choose photos was found</string>
     <string name="t_f517ea8bcf">Cover photo removed</string>
-    <string name="t_04d4e08e6a">Mark %s</string>
+    <string name="t_23ac143623">Bookmark %s</string>
     <string name="t_940985f975">Delete song?</string>
-    <string name="t_a877eb1266">This song\'s file is gone</string>
+    <string name="t_314bb1fbd9">The file of this song was not found</string>
     <string name="t_81f102d06e">ManyFile may not read this song\'s file</string>
-    <string name="t_e0d3d9841a">This song can\'t be played: it is damaged, or in a form the player can\'t read</string>
+    <string name="t_ee56d6a655">Couldn\'t play this song: damaged file or unsupported format</string>
     <string name="t_9484a65c98">The connection was lost while playing</string>
-    <string name="t_0bcaf0934c">This song\'s file couldn\'t be read: it may be damaged</string>
+    <string name="t_64489c5426">Couldn\'t read this song. The file may be damaged</string>
     <string name="t_8cf92e03af">Playback error: %s</string>
     <string name="t_a40f5b84f3">Close player</string>
     <string name="t_586fa7a8e5">NOW PLAYING</string>
@@ -3251,7 +3251,7 @@
     <string name="t_8bb501781e">Remove cover photo</string>
     <string name="t_a6d432dd66">Add widget to home screen</string>
     <string name="t_6c765bb02c">Play on tap</string>
-    <string name="t_d11cfad48a">Tap a song to play it without opening the player</string>
+    <string name="t_cd99bb8c87">Play songs with a single tap without opening the player</string>
     <string name="t_42c9942ef3">Stop and clear queue</string>
     <string name="t_e53407cfe1">Player</string>
     <string name="t_8670cb1f9e">Lyrics</string>
@@ -3271,7 +3271,7 @@
     <string name="t_3c9564ea04">Volume and equalizer</string>
     <string name="t_55005478d5">Player style: %s</string>
     <string name="t_135da9c677">No lyrics</string>
-    <string name="t_06130c572f">This song has no lyrics in its tags. Add a .lrc or .txt file with the same name next to it, or in a Lyrics folder.</string>
+    <string name="t_87ab447183">No lyrics found in this song\'s tags. Add a .lrc or .txt file with the same name to the song\'s folder or to a Lyrics folder.</string>
     <string name="t_df65659012">Search online</string>
     <string name="t_a4b60bd994">The song\'s name and artist are sent to free lyrics databases.</string>
     <string name="t_5fa2b60c33">Lyrics options</string>
@@ -3291,7 +3291,7 @@
     <string name="t_298c390561">Playing</string>
     <string name="t_6ff42b75c9">Playback speed</string>
     <string name="t_413ab38b18">Only for this folder</string>
-    <string name="t_82efa11d1c">Everything in %s plays at this speed, the rest as before</string>
+    <string name="t_8fe046efa6">This speed applies only to files in %s</string>
     <string name="t_ec4b043313">Music fades out and pauses.</string>
     <string name="t_443c5817d6">%s minutes</string>
     <string name="t_272cfbb6dc">End of chapter</string>
@@ -3321,11 +3321,7 @@
     <string name="t_7a031620c9">Sample rate</string>
     <string name="t_13ae374e9d">Nothing playing</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/CastControls.kt -->
-    <string name="t_ccd8f74668">Cast to TV</string>
-    <string name="t_78edcf85ff">Looking for TVs on this Wi-Fi…</string>
-    <string name="t_06574648af">No TV answered. The TV must be on and on the same Wi-Fi, with sharing (DLNA, screen mirroring or media sharing) allowed in its settings.</string>
-    <string name="t_8b6df3f942">The video plays from this phone over Wi-Fi: keep ManyFile open on this video while it plays.</string>
-    <string name="t_1178a4ffb4">Search again</string>
+    <string name="t_75c89ba452">The video is streamed from this phone over Wi-Fi. Keep ManyFile open on this video during playback.</string>
     <string name="t_15ad613d2a">Playing on %s</string>
     <string name="t_1f7a2c7537">Stop casting</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/CompressPhotosDialog.kt -->
@@ -3376,25 +3372,24 @@
     <string name="t_72f7b2efde">Fade out</string>
     <string name="t_5751d51aff">Same (%s)</string>
     <string name="t_9f01510c90">The sound is copied exactly, without re-encoding.</string>
-    <string name="t_11004627fa">The sound is re-encoded for this. The song itself stays unchanged.</string>
+    <string name="t_b94cab4562">The audio will be re-encoded. The original file is not changed.</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/LongListening.kt -->
     <string name="t_153a102885">Chapter %s</string>
     <string name="t_9efa29ee92">Chapter %s of %s</string>
-    <string name="t_9be3c1223f">Mark this place</string>
-    <string name="t_b8f93d9754">Chapters and marks</string>
-    <string name="t_738056da90">Marks</string>
-    <string name="t_86965cb41b">Remove the mark %s</string>
+    <string name="t_5e57a79583">Add bookmark</string>
+    <string name="t_0f3a073692">Chapters and bookmarks</string>
+    <string name="t_0b1f72a756">Remove bookmark %s</string>
     <string name="t_034e273304">Chapters</string>
-    <string name="t_6b9199e779">This recording has no chapters. Mark a place to find it again.</string>
-    <string name="t_23cc73a23b">The card or drive with this music was taken out. The queue waits where it was.</string>
-    <string name="t_c6d2900627">%s is not where it was. It may have been moved, renamed or deleted.</string>
-    <string name="t_e9c7bd37fa">%s songs of the queue are not where they were.</string>
-    <string name="t_79ec8b38a5">%s couldn\'t be played: it may be damaged.</string>
-    <string name="t_539e09c4df">%s songs of the queue couldn\'t be played.</string>
-    <string name="t_650809339a">Find it</string>
+    <string name="t_65cea940da">This recording has no chapters. Add a bookmark to return to a position.</string>
+    <string name="t_a415733ae1">The card or drive with this music was removed. The queue is paused at the current position.</string>
+    <string name="t_139949d294">%s was not found. The file may have been moved, renamed or deleted.</string>
+    <string name="t_77a2a01a1b">%s songs in the queue were not found.</string>
+    <string name="t_f6fd5ffb7f">%s couldn\'t be played. The file may be damaged.</string>
+    <string name="t_a9c49f933c">%s songs in the queue couldn\'t be played.</string>
+    <string name="t_b13230c3ff">Locate file</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/MediaCleanupScreen.kt -->
     <string name="t_65eab689f1">Photos and videos to review</string>
-    <string name="t_68e0844987">Go through photos one by one</string>
+    <string name="t_f97979c81f">Review photos one by one</string>
     <string name="t_f4cabb0026">Blurry (%d)</string>
     <string name="t_704d6e32d3">Dark (%d)</string>
     <string name="t_64783c256e">Screenshots (%d)</string>
@@ -3410,7 +3405,7 @@
     <string name="t_7d4278a875">30 days</string>
     <string name="t_170621ac08">90 days</string>
     <string name="t_e91535d890">Older than %s</string>
-    <string name="t_be0a22c6f9">Videos of 50 MB or more that would be much smaller at 720p. Compressing makes a copy; the video itself stays.</string>
+    <string name="t_d4643ed6a7">Videos of 50 MB or more that would be much smaller at 720p. Compressing creates a copy; the original is kept.</string>
     <string name="t_07a1392707">No big videos to shrink.</string>
     <string name="t_5506a0bf13">%1$s, about %2$s at 720p: saves %3$s</string>
     <string name="t_000767aa61">%d photos</string>
@@ -3444,11 +3439,11 @@
     <string name="t_3e241e3cc6">Add to playlist</string>
     <string name="t_093990c14f">1 song</string>
     <string name="t_b96fb0e5ee">%d songs</string>
-    <string name="t_fd08f7f4d3">No recordings of ten minutes or more.</string>
+    <string name="t_c7b3367072">No recordings of 10 minutes or longer.</string>
     <string name="t_bb72b60d6b">Continue listening</string>
     <string name="t_4fa0c3aafd">Audiobooks and podcasts</string>
-    <string name="t_276ca9137a">Heard to the end</string>
-    <string name="t_43d9e063c2">Start %s from the beginning</string>
+    <string name="t_355bcc577d">Finished</string>
+    <string name="t_32c29862c9">Restart %s</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/NowPlayingBar.kt -->
     <string name="t_7dd843728a">Stop and close</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/PhotoTextScreens.kt -->
@@ -3485,7 +3480,7 @@
     <string name="t_dab7a34f15">Saved next to the first photo.</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/SeriesScreen.kt -->
     <string name="t_bf1c1cf3b1">Mark the whole series as watched</string>
-    <string name="t_a3bbf67e86">Start the series over</string>
+    <string name="t_f9f860ac14">Restart series</string>
     <string name="t_341caf1b9a">Scan for videos</string>
     <string name="t_e7f76b77a7">Shows</string>
     <string name="t_e6b228a410">No series found. Episodes are found by their names, such as “Show S01E02.mkv” or “Episode 2.mp4” in a “Show/Season 1” folder.</string>
@@ -3507,7 +3502,7 @@
     <string name="t_62255f5671">Season</string>
     <string name="t_8669aa56eb">Episode</string>
     <string name="t_c0292a546a">This is not an episode</string>
-    <string name="t_a37f6d6639">Read it from the file name again</string>
+    <string name="t_cc72eb1846">Detect from file name</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/ServerDataSource.kt -->
     <string name="t_74536a0d2e">File changed during playback</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/SetAsSoundDialog.kt -->
@@ -3521,11 +3516,9 @@
     <string name="t_4b9f1eb3e5">A copy is saved to the %s folder.</string>
     <string name="t_aba7bf5351">Couldn\'t open settings: %s</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/SwipePhotosScreen.kt -->
-    <string name="t_99ccb33911">Done (%s go)</string>
-    <string name="t_eb1ed2dbd6">That was the last one.</string>
-    <string name="t_70765eebba">Goes</string>
-    <string name="t_89c41b1523">Stays</string>
-    <string name="t_27559261ff">Back one</string>
+    <string name="t_2643cd1b7d">Done (%s to delete)</string>
+    <string name="t_0bb6fb11b4">All photos reviewed.</string>
+    <string name="t_466fc49274">Keep</string>
     <string name="t_e1128d6bd1">Move %d photos to Bin?</string>
     <string name="t_cbfb83ff7e">Keep all</string>
     <!-- feature/media/src/main/kotlin/tct/manyfile/feature/media/TrimVideoScreen.kt -->
@@ -3558,7 +3551,7 @@
     <string name="t_f2419cc1f8">Unsupported audio: %s</string>
     <string name="t_4eb4195537">unknown format</string>
     <string name="t_7ff212a332">Restarting the video decoder</string>
-    <string name="t_0a98a65045">The phone\'s own decoder could not play this video. Switched to a software decoder: it may not keep up with a large picture.</string>
+    <string name="t_b4b949f1f2">The hardware decoder could not play this video. Switched to a software decoder; high-resolution video may not play smoothly.</string>
     <string name="t_46283221aa">Switched to another video decoder</string>
     <string name="t_2ae612d0c6">Empty file (0 bytes)</string>
     <string name="t_6d1ab8bfd2">Sleep timer: paused</string>
@@ -3574,6 +3567,7 @@
     <string name="t_58ab96ae5e">Delete video?</string>
     <string name="t_8ff5fe5ca1">Audio track</string>
     <string name="t_17770471cb">Subtitles</string>
+    <string name="t_98f9fb5bf1">%s, muted</string>
     <string name="t_ccec3eed2e">Volume boost: %d%%</string>
     <string name="t_2fe1274f8c">Next in %d s</string>
     <string name="t_14109fb22c">Play now</string>
@@ -3660,7 +3654,7 @@
     <string name="t_7c0d8a5e5d">Server key changed</string>
     <string name="t_00746c7db9">Trust this server?</string>
     <string name="t_66205362c4">The key for %s has changed. This may indicate an attack. Continue only if you expected this change.</string>
-    <string name="t_1ce57a469d">%s (%s) uses an untrusted certificate. Trust it only if this fingerprint matches the server\'s:</string>
+    <string name="t_67a8aa6525">%s (%s) uses an untrusted certificate. Continue only if this fingerprint matches the server\'s:</string>
     <string name="t_93126aa0d3">First connection to %s (%s). Check that the fingerprint matches the server\'s:</string>
     <string name="t_6defd00e9d">I know why the key changed</string>
     <string name="t_a181beeb5d">Trust new key</string>
@@ -3685,7 +3679,7 @@
     <string name="t_0af149c2ed">Encryption</string>
     <string name="t_45bdfd9b16">TLS (FTPS)</string>
     <string name="t_b2ca8c5b19">Names, passwords and files travel unencrypted: only on a network you trust.</string>
-    <string name="t_66313d74c9">Port 21 asks the server for TLS; port 990 starts with it.</string>
+    <string name="t_51bd6785f5">Port 21 uses explicit TLS; port 990 uses implicit TLS.</string>
     <string name="t_92ec635088">Endpoint</string>
     <string name="t_59282240ab">Backblaze: s3.REGION.backblazeb2.com · R2: ACCOUNT.r2.cloudflarestorage.com · MinIO: http://nas:9000</string>
     <string name="t_1d5d1effa9">Server URL</string>
@@ -3733,8 +3727,8 @@
     <string name="t_3cfdd883ac">Test and save</string>
     <string name="t_2e27bdebcd">Connect through</string>
     <string name="t_6be3ac14cb">No, connect directly</string>
-    <string name="t_da777edafc">Another of your servers, for a computer that only it can reach</string>
-    <string name="t_d436fbe9d3">The address above is as %s sees it. For a tunnel that ends there, enter localhost and the tunnel\'s port.</string>
+    <string name="t_4435030b7b">Use another server as a gateway to a computer that is not directly reachable</string>
+    <string name="t_cf10c45ae6">Enter the address as seen from %s. For a tunnel that ends there, enter localhost and the tunnel port.</string>
     <string name="t_f74c5aa5a7">Address can\'t contain spaces</string>
     <string name="t_65d6e1e5c0">Address only. Enter shares and folders in Start folder.</string>
     <string name="t_04a315c4cd">Address only. Enter folders in Start folder.</string>
@@ -3773,7 +3767,7 @@
     <string name="t_b4ae78629a">Open terminal</string>
     <string name="t_6220e95d62">Sync a folder…</string>
     <string name="t_ed28e0686e">Disconnect</string>
-    <string name="t_92b4b1f2dc">Drag a server to move it. Home and the menu follow this order.</string>
+    <string name="t_3e0eb2aaa8">Drag to reorder servers. Home and the menu use the same order.</string>
     <string name="t_394b08fe41">not connected</string>
     <string name="t_f8f4714587">connecting…</string>
     <string name="t_c16a8e1612">reconnecting (attempt %d)</string>
@@ -3835,11 +3829,11 @@
     <string name="t_61f0476d32">Deleted on the server since the last sync.</string>
     <string name="t_6f8cadac33">Deleted from server (%s)</string>
     <string name="t_27243fb658">Deleted on the phone since the last sync.</string>
-    <string name="t_0e1328816e">Everything synced %s</string>
-    <string name="t_24ed845e5b">%s deletions wait in Preview</string>
-    <string name="t_d622782b5a">Not read: %s</string>
-    <string name="t_f6ec04b440">Changed on both sides, both kept: %s</string>
-    <string name="t_3aae54487f">Nothing was replaced in the last 30 days.</string>
+    <string name="t_46c4373f57">Fully synced %s</string>
+    <string name="t_99ae2c67a5">%s deletions pending review in Preview</string>
+    <string name="t_abfe50b0b7">Couldn\'t read: %s</string>
+    <string name="t_2e65b0dfbe">Changed on both sides, both versions kept: %s</string>
+    <string name="t_d6e405277c">No files were replaced in the last 30 days.</string>
     <string name="t_03f497317f">On this phone</string>
     <string name="t_052285009e">On the server</string>
     <string name="t_4068767b59">replaced %s</string>
@@ -3867,7 +3861,7 @@
     <string name="t_d54d9cc1f6">Sync deletions from the server</string>
     <string name="t_b301b204d0">Sync deletions to the server</string>
     <string name="t_b0b7d0799a">Sync deletions both ways</string>
-    <string name="t_22709a9277">Keep replaced files for 30 days (the last 3 of each, hidden beside it)</string>
+    <string name="t_add7559f19">Keep replaced files for 30 days (last 3 versions of each, in a hidden folder)</string>
     <string name="t_f4c16b17ee">Exclude</string>
     <string name="t_428819bf9e">Defaults</string>
     <string name="t_778d2f8bfe">One per line: a name or pattern (*.log), a path (app/build), or contains:FILE to skip folders containing FILE.</string>
@@ -3881,14 +3875,14 @@
     <string name="t_18bbc2e1f4">Phone folder to sync</string>
     <string name="t_fbc8e65374">Granted folder</string>
     <!-- feature/remote/src/main/kotlin/tct/manyfile/feature/remote/TcxPairing.kt -->
-    <string name="t_ad033bb4f6">Connect by</string>
+    <string name="t_b980a3e894">Connection method</string>
     <string name="t_d70f93df5e">Address</string>
-    <string name="t_fb8ea279be">Your own computer from any network, with nothing to open on its router. TCX runs on the computer and is paired with this phone once.</string>
+    <string name="t_c4345147bf">Access your computer from any network without router configuration. Requires TCX on the computer and one-time pairing.</string>
     <string name="t_376ac89e51">Pair a computer…</string>
-    <string name="t_13964f0385">Pair again, or another…</string>
+    <string name="t_05e1cfa411">Pair again or pair another computer…</string>
     <string name="t_4c20c4fea7">Pair a computer</string>
-    <string name="t_b1b6a3b477">On the computer, run this and type the code it shows:</string>
-    <string name="t_885d4c69db">Good once, for 10 minutes</string>
+    <string name="t_7ad8d7711a">Run this command on the computer and enter the code shown:</string>
+    <string name="t_4add720b6a">Single use, valid for 10 minutes</string>
     <string name="t_2537f88ac2">Pair</string>
     <!-- feature/remote/src/main/kotlin/tct/manyfile/feature/remote/terminal/PipeShellSession.kt -->
     <string name="t_191ff95c4a">Shell closed</string>
@@ -3919,8 +3913,8 @@
     <string name="t_3e18ce347f">ManyFile commands terminal</string>
     <string name="t_82fb3040ef">adb shell (Shizuku)</string>
     <string name="t_3a40676433">Root shell (su)</string>
-    <string name="t_aee43dd710">Open the last session again</string>
-    <string name="t_8ba98f8a2c">Open the last %s sessions again</string>
+    <string name="t_f73ec23aee">Reopen last session</string>
+    <string name="t_30cc214dea">Reopen last %s sessions</string>
     <string name="t_752f845206">Name this session…</string>
     <string name="t_de178d4b95">Search the output…</string>
     <string name="t_89c4e0cb0f">Save the output…</string>
@@ -4030,14 +4024,14 @@
     <string name="t_893ace678d">adb shell via Shizuku. Full-screen programs (vi, top, less) are not supported.</string>
     <!-- feature/remote/src/main/kotlin/tct/manyfile/feature/remote/terminal/TerminalTools.kt -->
     <string name="t_a34c1614df">Search the output</string>
-    <string name="t_e785ef856a">Words to find</string>
-    <string name="t_fed1f5cd94">Nothing found</string>
+    <string name="t_36ff8eb3be">Search text</string>
+    <string name="t_658e79f9dc">No results found</string>
     <string name="t_c722ff99ff">Terminal output saved</string>
     <string name="t_d688ed140a">Couldn\'t save the terminal output</string>
     <string name="t_357a4d9ccf">Name this session</string>
-    <string name="t_a992971844">Empty: named after its folder or command</string>
+    <string name="t_e2772a840b">Leave empty to use the folder or command name</string>
     <string name="t_1dde00ddc9">Close session?</string>
-    <string name="t_a05e583595">A program is still running in this session. Closing the session ends it.</string>
+    <string name="t_1bb0e63f48">A program is still running in this session. Closing the session will terminate the program.</string>
     <!-- feature/settings/src/main/kotlin/tct/manyfile/feature/settings/AboutSection.kt -->
     <string name="t_f4d1a7b927">A fast file manager for Android</string>
     <string name="t_519cef6ab7">Version %s</string>
@@ -4109,7 +4103,7 @@
     <string name="t_b6e7a55902">ManyFile %s</string>
     <string name="t_3e5f51b7d2">Open Google Play</string>
     <string name="t_62d15b8317">Rate ManyFile</string>
-    <string name="t_3d66f28bb8">Give it stars on Google Play. Your rating helps other people find ManyFile.</string>
+    <string name="t_610e6a4b23">Rate ManyFile on Google Play. Your rating helps others discover the app.</string>
     <string name="t_1b86d3748e">Rate on Google Play</string>
     <string name="t_9becc508c5">Star on GitHub</string>
     <string name="t_d6b1dc11a8">No app can open %s</string>
@@ -4123,7 +4117,7 @@
     <string name="t_de0ba390f6">Media Engine %s is available</string>
     <string name="t_9d04d4e19d">Installed: %s.</string>
     <string name="t_551f479036">Download: %s.</string>
-    <string name="t_5c57aebcad">This version of ManyFile recommends it.</string>
+    <string name="t_c768f09f88">Recommended for this version of ManyFile.</string>
     <string name="t_c177e4b0aa">Downloading…</string>
     <string name="t_c621da3e65">Check on startup</string>
     <string name="t_f67e8d0295">At most twice a day</string>
@@ -4168,7 +4162,7 @@
     <string name="t_3737a4c3d5">Set PIN or password</string>
     <string name="t_6890406fa0">PIN (4 digits or more)</string>
     <string name="t_a3abe37c07">Password (6 characters or more)</string>
-    <string name="t_281bdf5a43">It can\'t be recovered if forgotten.</string>
+    <string name="t_2fed8d2486">A forgotten password can\'t be recovered.</string>
     <!-- feature/settings/src/main/kotlin/tct/manyfile/feature/settings/BackupPage.kt -->
     <string name="t_18db48d505">Settings saved: %s</string>
     <string name="t_6562d01278">Restore settings</string>
@@ -4189,7 +4183,7 @@
     <string name="t_19de95033d">Saved automatically to a ManyFile folder</string>
     <string name="t_f6005584e2">Backing up…</string>
     <string name="t_bc3ec50969">Last backup %s</string>
-    <string name="t_7e9837d016">made when something changes</string>
+    <string name="t_883beb209f">created after each change</string>
     <string name="t_c60bd5d348">Not backed up yet</string>
     <string name="t_f012e3b37e">Back up to the cloud</string>
     <string name="t_3310b07eb6">No cloud account. Add Google Drive here, or OneDrive, Dropbox, pCloud or MEGA from the menu\'s Cloud.</string>
@@ -4318,7 +4312,7 @@
     <string name="t_4e947596f8">Storage map on Home</string>
     <string name="t_5fa41619d6">Storage usage by file type</string>
     <string name="t_243377098e">Account count on cloud drives</string>
-    <string name="t_82fde59f48">The number on a cloud drive\'s icon when it has several accounts</string>
+    <string name="t_5ab1850abe">Show a number on the icon of cloud drives with several accounts</string>
     <string name="t_6ec3928f93">Server addresses</string>
     <string name="t_e2eb2b003a">The address under each server\'s name. Off: only the names</string>
     <string name="t_bfdf8ea232">Servers in a grid</string>
@@ -4343,9 +4337,9 @@
     <string name="t_26c40a27e5">Other screens</string>
     <string name="t_2f2e7b95fc">Home, Git, Settings and the rest. Each screen\'s name stays at the top</string>
     <string name="t_ba29b31502">Hide while scrolling</string>
-    <string name="t_37aa85e2bf">In folders, the bar at the bottom steps aside as files scroll and comes back when they stop. Off: it always stays</string>
+    <string name="t_965baa14f5">In folders, hides the bottom bar while scrolling. Off: the bar is always visible</string>
     <string name="t_bbe2eb414e">Attached to the bottom edge</string>
-    <string name="t_25744d703a">The bar sits on the edge of the screen, across its whole width. Off: it floats a little above, with rounded corners</string>
+    <string name="t_9c82ce6d5a">Attaches the bar to the screen edge at full width. Off: floating bar with rounded corners</string>
     <string name="t_0bae1e7361">⋮ menu as a grid</string>
     <string name="t_948ffef4cd">Tiles instead of a list, for selected files</string>
     <string name="t_2ae3a9285a">Default layout</string>
@@ -4373,7 +4367,7 @@
     <string name="t_facb9c7f71">Language logos</string>
     <string name="t_2c089ece33">Logos on code files (JS, Rust, Python…)</string>
     <string name="t_9b2bc031e2">Tap icon for Quick look</string>
-    <string name="t_78e206e839">Preview a file without opening it</string>
+    <string name="t_3c79d44169">Preview files without opening them</string>
     <string name="t_656bcfe284">Extensions</string>
     <string name="t_5d02c49bfe">Per-folder view</string>
     <string name="t_a1b7ba9901">Remember layout per folder</string>
@@ -4438,7 +4432,7 @@
     <string name="t_0300bc8676">Servers in other apps</string>
     <string name="t_6a7f8c4cda">Your servers and cloud drives in other apps\' file pickers (Open, Attach, Save as). Never vaults, and nothing while ManyFile is locked.</string>
     <string name="t_6223b2728c">Block screenshots</string>
-    <string name="t_5567fe8fa0">Everywhere in ManyFile, and hides it in recent apps. Vaults, locked folders and the authenticator always block them.</string>
+    <string name="t_f7bac5f88c">Applies to all of ManyFile and hides the app preview in recent apps. Vaults, locked folders and the authenticator always block screenshots.</string>
     <string name="t_7ce72cd2ec">Mark on locked folders</string>
     <string name="t_3719021217">Tapping an encrypted file</string>
     <string name="t_f2864a3542">Keep originals when encrypting</string>
@@ -4446,14 +4440,14 @@
     <string name="t_556c2ea04c">Keep encrypted files when decrypting</string>
     <string name="t_a51e0faff9">Off: deleted once the file is restored</string>
     <string name="t_ea67080a63">Connection retries</string>
-    <string name="t_c169086dc9">Files at once (servers, cloud)</string>
+    <string name="t_524f5c91c8">Simultaneous files (servers, cloud)</string>
     <string name="t_fa75daf057">Server speed limit (KB/s, 0 = none)</string>
     <string name="t_07cec07455">Server transfers on mobile data</string>
     <string name="t_0305eace06">Small file limit (MB)</string>
     <string name="t_fc70834a90">Browse above home folder</string>
     <string name="t_cc0e42ba94">Off: servers stop at your home folder</string>
-    <string name="t_cd31c9b308">Connect by TCX</string>
-    <string name="t_6c1c7dbd0c">SFTP servers can be your own computers where TCX runs, reached from any network</string>
+    <string name="t_237b8fbeb5">Connect using TCX</string>
+    <string name="t_9b52e02697">Access computers running TCX from any network, as SFTP servers</string>
     <string name="t_9391952973">TCX relay</string>
     <string name="t_958e21ea8d">Server thumbnails</string>
     <string name="t_04324d9bfa">Images up to 4 MB, Wi-Fi only</string>
@@ -4462,22 +4456,24 @@
     <string name="t_63832e8ecd">Open PDFs while downloading</string>
     <string name="t_fea9ac6bc5">Pages from servers, Google Drive and OneDrive show before the whole PDF arrives</string>
     <string name="t_420617a056">Load next pictures ahead</string>
-    <string name="t_45b4561104">The image viewer reads the next online pictures early, so swiping shows them at once</string>
+    <string name="t_8c6691b927">Preloads the next online pictures in the image viewer for faster swiping</string>
     <string name="t_177a8b0297">Viewed online pictures kept</string>
     <string name="t_2175cc5d3b">Connections per download</string>
     <string name="t_450c0de0ca">Simultaneous downloads</string>
     <string name="t_119cbce631">Wi-Fi only</string>
     <string name="t_f59311d269">Pause downloads without Wi-Fi</string>
-    <string name="t_33fae19564">Sort downloads by kind</string>
-    <string name="t_6a724e8d4b">Into Documents, Pictures, Videos, Music, Apps, Archives or Other in the download folder</string>
+    <string name="t_9607c00351">Sort downloads by type</string>
+    <string name="t_409b3b3430">Saves files to Documents, Pictures, Videos, Music, Apps, Archives or Other in the download folder</string>
     <string name="t_fa867c08e4">Use metered networks</string>
     <string name="t_38e542fa30">Off: wait for an unmetered network</string>
     <string name="t_fe576212f0">Speed limit per download (KB/s, 0 = none)</string>
     <string name="t_9b9e7d0441">Reset all file types to automatic</string>
     <string name="t_71cc41e692">Delete button in the image viewer</string>
-    <string name="t_73dc33be9c">Show Delete on screen when a picture is open, instead of in the More menu</string>
+    <string name="t_7a9c3cc965">Show the Delete button on screen instead of in the More menu</string>
+    <string name="t_f17465f412">Cast photos to a TV</string>
+    <string name="t_cdddb62154">Adds Cast to TV to the image viewer menu. Swipe on the phone to change the photo on the TV</string>
     <string name="t_f6a91d2e99">Picture opening animation</string>
-    <string name="t_4e214abf93">From a grid, a picture grows out of its tile and shrinks back into it. Off: pictures open and close at once</string>
+    <string name="t_89b2662989">Animates pictures from and to their grid thumbnail. Off: pictures open and close without animation</string>
     <string name="t_f0ca7dfbe8">Built-in document scanner</string>
     <string name="t_6e3c01d092">Off: use Google\'s scanner when available</string>
     <string name="t_df2198607a">Auto-capture</string>
@@ -4506,7 +4502,7 @@
     <string name="t_3d4da20a52">Skip silence</string>
     <string name="t_7489d3e127">Skip quiet parts</string>
     <string name="t_38f12fcf91">Auto-delete music after playback</string>
-    <string name="t_f4573f451c">Move completed songs to the Bin automatically. Skipping a song never deletes it. Off by default.</string>
+    <string name="t_66aa9aaf1c">Move completed songs to the Bin automatically. Skipped songs are never deleted. Off by default.</string>
     <string name="t_af9c92bd97">Equal loudness</string>
     <string name="t_a031c24283">Loud songs play as loud as the others (ReplayGain tags, or measured once)</string>
     <string name="t_54de176fb8">Resume playback</string>
@@ -4515,7 +4511,7 @@
     <string name="t_1e5a23746d">Resume after other apps</string>
     <string name="t_504c3c526d">Resume when another app stops playing sound</string>
     <string name="t_5458351c91">Gestures</string>
-    <string name="t_b7a32b7768">Swipe to seek or adjust brightness and volume, double-tap to skip, pinch to zoom and double-tap to reset it</string>
+    <string name="t_99aa3cb138">Swipe to seek or adjust brightness and volume, double-tap to skip, pinch to zoom, double-tap to reset the zoom</string>
     <string name="t_6fee1573b4">Double-tap skip (seconds)</string>
     <string name="t_43da85c5b8">Picture-in-picture</string>
     <string name="t_63b4bddb72">Continue in a floating window when leaving the app. Videos in a vault stop.</string>
@@ -4539,9 +4535,9 @@
     <string name="t_6c991a0683">Clear watch history</string>
     <string name="t_dc693abd08">Remove the progress bar and ✓ from all videos</string>
     <string name="t_1501cb96e3">Clear listening history</string>
-    <string name="t_7a2175957b">How far audiobooks and podcasts were heard. Your marks stay.</string>
+    <string name="t_f442a669db">Saved positions in audiobooks and podcasts. Bookmarks are kept.</string>
     <string name="t_5759454f9c">Export playback history</string>
-    <string name="t_7497b521af">What you watched and heard, as a table (CSV)</string>
+    <string name="t_f6914abe4c">Watch and listening history as a CSV file</string>
     <string name="t_987edec4e1">Root (/) in the menu</string>
     <string name="t_8ab65cc3d5">A read-only look at the whole file system. Always shown with root or Shizuku access.</string>
     <string name="t_122c169e4c">Allow root access</string>
@@ -4555,7 +4551,7 @@
     <string name="t_daa087c451">Keep at most</string>
     <string name="t_0c794ca3ec">Forget after</string>
     <string name="t_cfe101a82c">Include servers and cloud drives</string>
-    <string name="t_3441e321be">Their folders and files in Recent</string>
+    <string name="t_160735f343">Show their folders and files in Recent</string>
     <string name="t_35f6587be3">Include files in archives</string>
     <string name="t_11c341de74">Clear recents</string>
     <string name="t_52d764fa58">Undo history for renames, moves and deletes</string>
@@ -4576,7 +4572,7 @@
     <string name="t_2301acff42">Device &amp; build</string>
     <string name="t_6632a3ed87">Android version, device, native core</string>
     <string name="t_4863fa37e1">Restart ManyFile</string>
-    <string name="t_363a7e8db3">Close it and open it again</string>
+    <string name="t_7996a370ad">Close and reopen</string>
     <string name="t_7262c7b776">Reset all settings</string>
     <string name="t_7dc68a0044">Restore default settings</string>
     <!-- feature/settings/src/main/kotlin/tct/manyfile/feature/settings/SettingsScreen.kt -->
@@ -4724,20 +4720,20 @@
     <string name="t_f862af8bb8">autosave off</string>
     <string name="t_0c8de2ed48">Otherwise %s spaces</string>
     <string name="t_f22f7e32c7">Auto-delete played music?</string>
-    <string name="t_296c0a7a4e">After a song finishes playing, its file will automatically move to the Bin without another warning. Skipping, stopping early or a playback error will not delete it. You can turn this off at any time.</string>
+    <string name="t_709a62aff4">After a song finishes playing, the file is moved to the Bin automatically without further confirmation. Skipped, stopped or failed songs are not deleted. You can turn this off at any time.</string>
     <string name="t_8205a1a045">Enable auto-delete</string>
     <string name="t_ca358a8ebd">External files load automatically</string>
     <string name="t_adf3eff057">Embedded only</string>
     <string name="t_f9f2cf2c3d">Subtitle size (%)</string>
     <string name="t_2dc4118930">Height above the bottom (%)</string>
-    <string name="t_738c0fa0da">Every video and song starts from the beginning again. This can\'t be undone.</string>
+    <string name="t_7ec0e5f461">All saved playback positions will be cleared. This can\'t be undone.</string>
     <string name="t_e7a5b6c2ac">No saved positions</string>
     <string name="t_44918af203">1 position cleared</string>
     <string name="t_b45f7550c6">%s positions cleared</string>
-    <string name="t_1827dc2c90">What you have watched is forgotten, for all videos and series. This can\'t be undone.</string>
+    <string name="t_4f8a6dcfda">The watched status of all videos and series will be cleared. This can\'t be undone.</string>
     <string name="t_f0c8a58e0f">No watch history</string>
     <string name="t_45b31d37cb">Watch history cleared</string>
-    <string name="t_a8cb76bcf8">Every audiobook and podcast starts from the beginning again. Your marks stay. This can\'t be undone.</string>
+    <string name="t_1bcd08427a">Saved positions of all audiobooks and podcasts will be cleared. Bookmarks are kept. This can\'t be undone.</string>
     <string name="t_cdcb25b81d">No listening history</string>
     <string name="t_a0ab0d2fda">Listening history cleared</string>
     <string name="t_c5b0f55380">Access the whole file system, including /data and /system, on rooted devices.</string>
@@ -4754,10 +4750,10 @@
     <string name="t_3ec8a510f6">Folders under Root (/) are marked “Root” in the path bar.</string>
     <string name="t_8ecb7f0457">Shizuku</string>
     <string name="t_5a61b2ecae">Access Android/data, Android/obb and Root (/) with adb permissions, without root.</string>
-    <string name="t_8c45a14da4">Shizuku must be started again after each reboot.</string>
+    <string name="t_ab11d36859">Shizuku must be restarted after each reboot.</string>
     <string name="t_a7a487cf0d">Shizuku isn\'t installed.</string>
     <string name="t_f8d331b146">Shizuku isn\'t running.</string>
-    <string name="t_cb080815b3">Shizuku is outdated. Update it.</string>
+    <string name="t_87a24ab08b">Shizuku is outdated. Update Shizuku.</string>
     <string name="t_4ea72502bb">Shizuku is running. Permission denied.</string>
     <string name="t_7ccfe74448">Shizuku is running.</string>
     <string name="t_99d6210575">Shizuku connected (root).</string>
@@ -4765,7 +4761,7 @@
     <string name="t_1ec2f71f33">Waiting for Shizuku permission…</string>
     <string name="t_5009bb9818">On. Root access is used instead.</string>
     <string name="t_e299688a4c">Shizuku off</string>
-    <string name="t_65ead032c0">Install Shizuku first, then start it.</string>
+    <string name="t_54189a2a00">Install and start Shizuku first.</string>
     <string name="t_4ee13bf85b">Start Shizuku first, then try again.</string>
     <string name="t_d5eefd4996">Access granted. Open Root (/) from the ☰ menu.</string>
     <string name="t_4ceb9ae400">Permission denied. Allow ManyFile in Shizuku and try again.</string>
@@ -4774,24 +4770,24 @@
     <string name="t_a42211d26e">After rooting or updating the root app, restart the device before using root.</string>
     <string name="t_195b9c2a48">Restart recommended</string>
     <string name="t_10850b9371">No limit</string>
-    <string name="t_933ffbc8b8">Over this size the oldest go first. What you delete stays for at least a day, even when it alone is larger.</string>
+    <string name="t_f804770388">When this size is exceeded, the oldest items are removed first. Deleted items are always kept for at least one day.</string>
     <string name="t_391b25ceff">On · everything is kept</string>
     <string name="t_49a0ac6998">On · %s</string>
-    <string name="t_115fd05176">Renames, moves and deletes done so far can\'t be undone any more.</string>
+    <string name="t_95042f5378">Previous renames, moves and deletions can no longer be undone.</string>
     <string name="t_9825d6ce8f">Undo history cleared</string>
     <string name="t_248a513824">All recent locations will be removed.</string>
     <string name="t_23739e93c8">Never (delete manually)</string>
     <string name="t_27ec24775a">%d years</string>
     <string name="t_2d8a6f7c34">1 day</string>
     <string name="t_0e3dee7646">%d days</string>
-    <string name="t_d84feaef33">No file is deleted. Folders with many pictures show them more slowly the first time.</string>
+    <string name="t_2b41d571a5">No files are deleted. Folders with many pictures may load more slowly the first time.</string>
     <string name="t_9cfb511684">Thumbnail cache cleared: %s freed</string>
-    <string name="t_33079285a8">Nothing on your servers is deleted. Without a network their folders can\'t be shown until they are loaded again.</string>
+    <string name="t_d617877c91">Files on your servers are not affected. Their folders are unavailable offline until loaded again.</string>
     <string name="t_b468c457e4">Saved server listings cleared</string>
-    <string name="t_aaf9956220">PDFs and e-books open at the first page, videos and music start from the beginning. This can\'t be undone.</string>
-    <string name="t_81a5982b64">Nothing on your servers is deleted, and your changes that are not sent yet stay. Files are downloaded again when you open them.</string>
+    <string name="t_bcbfd5f57f">Saved positions in PDFs, e-books, videos and music will be cleared. This can\'t be undone.</string>
+    <string name="t_04066b43d8">Files on your servers and your unsent changes are not affected. Files are downloaded again when opened.</string>
     <string name="t_546cd4bf3c">Downloaded server files cleared: %s freed</string>
-    <string name="t_66343a5905">Nothing on your servers is deleted. Pictures are downloaded again when you open them.</string>
+    <string name="t_01f28515e9">Files on your servers are not affected. Pictures are downloaded again when opened.</string>
     <string name="t_4edf530016">Viewed online pictures cleared: %s freed</string>
     <string name="t_27e7700fda">sent</string>
     <string name="t_e3efaff80b">tap to view · deleted after 30 days</string>
@@ -4879,7 +4875,7 @@
     <string name="t_00d91c9609">Version %s (%s) · %s</string>
     <string name="t_721ac08ce2">%s APKs</string>
     <string name="t_7a8ec1ffe3">Data %1$s · Cache %2$s</string>
-    <string name="t_effed78f59">Its data and cache: not known without Usage access (Cleaner → Deep clean)</string>
+    <string name="t_492b77f04c">Data and cache size require Usage access (Cleaner → Deep clean)</string>
     <string name="t_3720aceec1">Unfreeze</string>
     <string name="t_89c377aae0">%s unfrozen</string>
     <string name="t_b62e95be0c">Force stop</string>
@@ -4894,7 +4890,7 @@
     <string name="t_a735da1d32">Uninstall</string>
     <string name="t_10eae79a15">Freeze %s?</string>
     <string name="t_0ccf6c5209">The app is disabled until unfrozen. Its data is kept.</string>
-    <string name="t_ec53a0a8b4">This is a system app. Freezing it may break device features.</string>
+    <string name="t_2d3a715624">This is a system app. Freezing system apps may break device features.</string>
     <string name="t_e63ee63cb1">%s frozen</string>
     <string name="t_f4cbb2b9a1">Apps you install or uninstall with ManyFile are listed here.</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/AuthenticatorExtras.kt -->
@@ -4911,9 +4907,9 @@
     <string name="t_1a93efe685">1 unsupported account skipped</string>
     <string name="t_a26febcec0">%d unsupported accounts skipped</string>
     <string name="t_57007a3978">QR code for %s</string>
-    <string name="t_b1511a2bb2">Anyone with this code can generate your codes. Don\'t share it.</string>
+    <string name="t_0e4826d0da">Anyone with this code can generate your codes. Do not share this code.</string>
     <string name="t_d0cfe98998">Show key</string>
-    <string name="t_7922a5a0f5">last good backup %s</string>
+    <string name="t_fc5bded481">last successful backup %s</string>
     <string name="t_9fbecd169a">Authenticator settings</string>
     <string name="t_530cc25bdc">Backups</string>
     <string name="t_e7715b7ee0">Backup location</string>
@@ -4961,10 +4957,10 @@
     <string name="t_ccd93db50e">Unlock Authenticator</string>
     <string name="t_4df9efb0af">Fingerprint unlock failed. Enter your password.</string>
     <string name="t_198b73ffd1">Confirm your password</string>
-    <string name="t_4208b5c830">Enter your password to make sure you remember it.</string>
+    <string name="t_d55687e55d">Enter your password to confirm that you remember the password.</string>
     <string name="t_f5c8f412ce">Set a password</string>
     <string name="t_25bec04cd3">Your accounts and backups are encrypted with this password.</string>
-    <string name="t_ea98b0395b">If you forget it, your codes can\'t be recovered.</string>
+    <string name="t_71140cd73b">If you forget the password, your codes can\'t be recovered.</string>
     <string name="t_4a7c565d4c">Confirm password</string>
     <string name="t_5f087918ec">Passwords don\'t match</string>
     <string name="t_35ba4a3372">Scanned %d of %d. Show the next code.</string>
@@ -4985,7 +4981,7 @@
     <string name="t_3c93ae0261">%d accounts added</string>
     <string name="t_00cff55725">ManyFile codes %s.json</string>
     <string name="t_b67ce40b90">Export unencrypted?</string>
-    <string name="t_9742efc8a8">Anyone with this file can generate your codes. Delete it after use.</string>
+    <string name="t_ebc7bcb717">Anyone with this file can generate your codes. Delete the file after use.</string>
     <string name="t_b55c3a4885">ManyFile codes %s.txt</string>
     <string name="t_a65eaa8807">Restore backup</string>
     <string name="t_85bcc07393">Turn off two-step verification for %s first, or you may lose access.</string>
@@ -5005,7 +5001,7 @@
     <string name="t_00040bab8a">Work</string>
     <string name="t_f85039fd8e">Confirm new password</string>
     <string name="t_61815cd636">Existing backups keep the old password.</string>
-    <string name="t_ccf10583e1">Drag an account to move it; favourites stay first</string>
+    <string name="t_5dc6b27b32">Drag to reorder accounts; favourites stay first</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/BootUsbScreen.kt -->
     <string name="t_04e494344e">USB drive disconnected</string>
     <string name="t_155dc6ef04">USB access denied</string>
@@ -5026,16 +5022,16 @@
     <string name="t_1fc6d348c8">Erase %s?</string>
     <string name="t_71c9b467b4">Updates Ventoy to %s. Your files are kept.</string>
     <string name="t_15852214a0">Erases all data on %s (%s) and installs Ventoy %s (%s).</string>
-    <string name="t_5906dbbbea">Erases all data on %s (%s) and writes %s to it.</string>
+    <string name="t_f87dd79dd8">Erases all data on %s (%s) and writes %s to the drive.</string>
     <string name="t_deed99c272">Erase and install</string>
     <string name="t_b850631e38">Erase and write</string>
-    <string name="t_5ebe6a42aa">Deletes it from %s. This can\'t be undone.</string>
+    <string name="t_b684ebd5fc">The file will be deleted from %s. This can\'t be undone.</string>
     <string name="t_84a5e501ad">Choose a file to add</string>
     <string name="t_6c406be551">Choose image</string>
     <string name="t_58b383b619">Ventoy (many ISOs)</string>
     <string name="t_ead46c9d67">One image</string>
     <string name="t_6c5b710746">Boot computers from ISO files copied to the drive. Ventoy (GPLv3, ventoy.net) is downloaded once, 20 MB. No root required.</string>
-    <string name="t_625d5906b5">Writes an ISO or IMG file to the whole drive (DD mode) and verifies it. Supports .xz, .gz, .bz2 and .zip images. No root required.</string>
+    <string name="t_d0a9f11fb5">Writes an ISO or IMG file to the whole drive (DD mode) with verification. Supports .xz, .gz, .bz2 and .zip images. No root required.</string>
     <string name="t_783edc03b2">No image selected</string>
     <string name="t_8819e22c13">Reading %s…</string>
     <string name="t_c71ecb487d">%s, %s uncompressed</string>
@@ -5105,7 +5101,7 @@
     <string name="t_08e4393ec8">Junk files are deleted permanently.</string>
     <string name="t_412f0c05d1">Moving to Bin frees space only once the Bin is emptied.</string>
     <string name="t_18764db058">Moving to Bin frees space only after %s days.</string>
-    <string name="t_7ecfdad580">Looking at the files…</string>
+    <string name="t_3c2d267051">Analyzing files…</string>
     <string name="t_dbcd52f8a5">%s will be freed</string>
     <string name="t_47b6b05e8c">of junk selected</string>
     <string name="t_d448bc03ba">No junk selected</string>
@@ -5115,21 +5111,21 @@
     <string name="t_21cc0b59ad">%s of %s · %s</string>
     <string name="t_120c8013ac">Sent and received</string>
     <string name="t_27548c4fc9">Received</string>
-    <string name="t_b598f5d866">Leave out: %s</string>
-    <string name="t_8630cf35e7">1 photo or video that is not backed up</string>
-    <string name="t_b10fa2dd23">%s photos and videos that are not backed up</string>
+    <string name="t_1f0c7792e4">Exclude: %s</string>
+    <string name="t_61cf624324">1 photo or video not backed up</string>
+    <string name="t_42ae20e28b">%s photos and videos not backed up</string>
     <string name="t_fd387d4d6b">1 file changed in the last %s days</string>
     <string name="t_71ba446fd6">%1$s files changed in the last %2$s days</string>
-    <string name="t_27d24e0c52">1 file a running job uses</string>
-    <string name="t_f3a9a554c5">%s files a running job uses</string>
-    <string name="t_90f1c975ed">1 file is already gone</string>
-    <string name="t_b1ac4a094a">%s files are already gone</string>
-    <string name="t_95ac425b1d">How long the storage lasts</string>
-    <string name="t_8cf748fce0">ManyFile looks once a day how much is used. After a week it can say how long the storage will last.</string>
-    <string name="t_e88464282f">It hasn\'t grown in the last %s days.</string>
-    <string name="t_8818b33155">It grows by %s a day. There is room for years.</string>
-    <string name="t_2d1e215150">It grows by %1$s a day. At this rate it is full in about %2$s days.</string>
-    <string name="t_5e88f96cfb">%1$s: %2$s a day</string>
+    <string name="t_1d1bdc190b">1 file in use by a running job</string>
+    <string name="t_57573d70fc">%s files in use by a running job</string>
+    <string name="t_0688f970eb">1 file no longer exists</string>
+    <string name="t_05a384e977">%s files no longer exist</string>
+    <string name="t_51d23e9a7c">Storage forecast</string>
+    <string name="t_6fbaf0ced4">ManyFile records storage use once a day. The forecast is available after one week.</string>
+    <string name="t_a62f78ac05">No growth in the last %s days.</string>
+    <string name="t_78beaf6bd5">Growing by %s per day. Storage will last for years.</string>
+    <string name="t_a5f7a594ed">Growing by %1$s per day. Storage will be full in about %2$s days.</string>
+    <string name="t_9459c2f00a">%1$s: %2$s per day</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/CloudAnalysisScreen.kt -->
     <string name="t_82b948aee7">Cloud analysis</string>
     <string name="t_9e8485f950">%s selected · %s</string>
@@ -5140,7 +5136,7 @@
     <string name="t_056d43774d">%s years</string>
     <string name="t_7f400c5e31">Delete 1 item?</string>
     <string name="t_a344dd8db7">Delete %s items?</string>
-    <string name="t_f50296ec5e">Google Drive, OneDrive, Dropbox, pCloud and MEGA keep deleted files in their own trash for a while. Elsewhere they\'re deleted for good.</string>
+    <string name="t_c7ffe64d75">Google Drive, OneDrive, Dropbox, pCloud and MEGA keep deleted files in their own trash for a limited time. On other services they are deleted permanently.</string>
     <string name="t_53e25f22e3">Deleting in the background</string>
     <string name="t_2091afac4b">Could be freed</string>
     <string name="t_1c9b58ad3d">%s in 1 group</string>
@@ -5152,7 +5148,7 @@
     <string name="t_07c8047714">By kind</string>
     <string name="t_76216f7884">Nothing here</string>
     <string name="t_79a352914b">No copies found</string>
-    <string name="t_b8d14d4887">Same contents where the service says so, else the same name and size.</string>
+    <string name="t_aaa52611ae">Matched by content where supported, otherwise by name and size.</string>
     <string name="t_f75030b4c1">Keep the newest</string>
     <string name="t_f5308ac26b">%s copies · %s each</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/CompareScreens.kt -->
@@ -5182,8 +5178,8 @@
     <string name="t_13930db140">%1$s in the caches of %2$d apps</string>
     <string name="t_047d7f1f4c">Clean all app caches</string>
     <string name="t_9115213c0c">Clean one by one</string>
-    <string name="t_5a0cee8e4e">Every app\'s cache is emptied at once (Shizuku or root). Apps make their caches again as needed; nothing you saved goes.</string>
-    <string name="t_1d3f0f5888">Android lets no app empty another\'s cache. Each app\'s page opens in turn: tap Storage, then Clear cache, and come back. With Shizuku or root, ManyFile can clean them all at once.</string>
+    <string name="t_75bdc834c9">Clears the cache of all apps (Shizuku or root). Apps recreate their cache as needed; your saved data is not affected.</string>
+    <string name="t_9769d75a24">Android does not allow apps to clear the cache of other apps. Each app\'s page opens in turn: tap Storage, then Clear cache, and return. With Shizuku or root, ManyFile can clear all caches automatically.</string>
     <string name="t_964c372600">Next: %1$s (%2$s)</string>
     <string name="t_7ee1ae390f">ManyFile\'s own caches</string>
     <string name="t_bd6279ca01">%s: thumbnails, copies of server files, song waveforms, shared ZIPs</string>
@@ -5191,7 +5187,7 @@
     <string name="t_e9c64d1f56">Left by removed apps</string>
     <string name="t_a623561453">No folders of removed apps.</string>
     <string name="t_8244be8859">Move %d to the Bin</string>
-    <string name="t_0ccf800870">Folders left by removed apps: Android 11 and later hide some installed apps from ManyFile, so it can only tell which are removed with Shizuku or root.</string>
+    <string name="t_29669cb0d3">Folders left by removed apps. Android 11 and later hide some installed apps, so detecting removed apps requires Shizuku or root.</string>
     <string name="t_fef2822fa4">Cache %1$s · Data %2$s · App %3$s</string>
     <string name="t_1ef5773551">%1$s: cache cleaned (%2$s)</string>
     <string name="t_cb0f2a6075">Cache: %s</string>
@@ -5200,14 +5196,12 @@
     <string name="t_805110b3b2">Android\'s page for this app has Storage → Clear cache.</string>
     <string name="t_4e50c2b76d">Clean cache</string>
     <string name="t_f31d2fd232">Open app page</string>
-    <string name="t_913d8e79e2">What apps take</string>
+    <string name="t_fd986aa2c9">Storage used by apps</string>
     <string name="t_0fa228096f">%d apps</string>
-    <string name="t_02f7e896fb">Their data</string>
-    <string name="t_3edca9fdc3">Their caches</string>
+    <string name="t_26b0344f5a">App data</string>
     <string name="t_5a28c10cb6">Folders of removed apps</string>
-    <string name="t_36ad1f9cec">not known</string>
     <string name="t_c956ffd819">APK files</string>
-    <string name="t_ffd7963aa4">Android hides some apps and their folders from ManyFile, so there may be more.</string>
+    <string name="t_001d9cf5ea">Android hides some apps and their folders, so the actual total may be higher.</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/DocumentCamera.kt -->
     <string name="t_0d2d1a8d4f">Couldn\'t take photo</string>
     <string name="t_29d8999c52">Camera permission required</string>
@@ -5258,7 +5252,7 @@
     <string name="t_3d860cbe35">Scanning… %s files</string>
     <string name="t_288f06b03f">Full hash %s / %s · %s</string>
     <string name="t_d6f823d880">The scan continues in the background.</string>
-    <string name="t_6249d857d0">%s files or folders couldn\'t be read. Copies in them are not listed.</string>
+    <string name="t_831ba9f55c">%s files or folders couldn\'t be read. Duplicates in them are not listed.</string>
     <string name="t_ae74c50e67">No duplicates</string>
     <string name="t_41c13c2c79">%s files scanned.</string>
     <string name="t_5c0865eaee">1 group · %s wasted</string>
@@ -5314,7 +5308,7 @@
     <string name="t_c1fa1780cc">Tags the current commit.</string>
     <string name="t_0ff64c211f">Tags commit %s.</string>
     <string name="t_e0def023c1">Message (optional)</string>
-    <string name="t_0b8e992d0a">With a message, the tag is annotated: it keeps who made it and when.</string>
+    <string name="t_863de04a53">Adding a message creates an annotated tag with author and date.</string>
     <string name="t_45c4fd3292">Stashed changes (%d)</string>
     <string name="t_41c7d0303c">Apply and keep</string>
     <string name="t_adaf1e2707">Delete stashed changes?</string>
@@ -5330,7 +5324,7 @@
     <string name="t_7869061b72">Keep current</string>
     <string name="t_ca4cb451f7">Keep incoming</string>
     <string name="t_e182c330e2">Merge into %s</string>
-    <string name="t_83162cc244">SSH key created. Add it to your account.</string>
+    <string name="t_07d1fcdea0">SSH key created. Add the key to your account.</string>
     <string name="t_99af2989d2">Couldn\'t create SSH key</string>
     <string name="t_a7e76fb964">Couldn\'t connect</string>
     <string name="t_bb35150e4b">Checking with GitHub…</string>
@@ -5343,17 +5337,17 @@
     <string name="t_679e294a4e">Replace key…</string>
     <string name="t_8c08acf301">Lets ManyFile pull and push GitHub repositories with git@ addresses, without signing in.</string>
     <string name="t_0fbcc70144">Create SSH key</string>
-    <string name="t_f47804fe58">Key copied. Paste it on GitHub and save.</string>
+    <string name="t_5b69e101e6">Key copied. Paste the key on GitHub and save.</string>
     <string name="t_58b77a0edf">Add on GitHub</string>
     <string name="t_91128fd525">Trusted servers: %s</string>
     <string name="t_33844d156c">Replace SSH key?</string>
-    <string name="t_9a5017be02">A new key is created. The current one stops working in ManyFile; remove it from your accounts.</string>
+    <string name="t_f8f6c8996f">A new key will be created. The current key stops working in ManyFile; remove the old key from your accounts.</string>
     <string name="t_2ca39da79a">History of %s</string>
     <string name="t_38719d1738">No commits changed this file yet</string>
     <string name="t_1cf8ecf65b">Blame: %s</string>
     <string name="t_197fb90c65">Couldn\'t read the file</string>
     <string name="t_dd555662a4">Resolve %s</string>
-    <string name="t_8f7f8cede5">The conflict markers don\'t pair up. Open the file to edit it.</string>
+    <string name="t_d3caf281bd">Mismatched conflict markers. Open the file to edit.</string>
     <string name="t_1169c9c07f">No conflict markers left in this file.</string>
     <string name="t_b415478d33">… %d more lines …</string>
     <string name="t_a4c8eed17c">%1$d of %2$d resolved</string>
@@ -5380,18 +5374,18 @@
     <string name="t_582889b7bd">Your repositories on GitHub</string>
     <string name="t_c91e6e6a53">Repositories</string>
     <string name="t_eb54a55307">No repositories. Clone one or open a folder.</string>
-    <string name="t_4dc0b262d5">Hold a repository to select it.</string>
+    <string name="t_561ad1041a">Press and hold a repository to select.</string>
     <string name="t_6a1d203c23">Signed in to GitHub as %s</string>
     <string name="t_7399ca8006">Sign out of GitHub?</string>
-    <string name="t_6bd39022b6">Removes the sign-in from this device. To revoke it on GitHub, go to Settings → Applications or Developer settings → Personal access tokens.</string>
+    <string name="t_0b81b5f31b">Removes the sign-in from this device. To revoke access on GitHub, go to Settings → Applications or Developer settings → Personal access tokens.</string>
     <string name="t_48967c521d">Remove 1 repository from the list?</string>
     <string name="t_2595394c0b">Remove %d repositories from the list?</string>
-    <string name="t_cf0dea84c2">Their folders and files stay on the phone; open a folder to list it again.</string>
+    <string name="t_d0ed73eb38">The folders and files stay on the phone. Open a folder to restore the repository to the list.</string>
     <string name="t_47d70bc3da">Open repository</string>
     <string name="t_fe74cf4d5f">Not a Git repository</string>
     <string name="t_8062564421">Create a Git repository in %s?</string>
     <string name="t_bd64b48d4f">Clone failed</string>
-    <string name="t_8ce7d6cbef">GitHub requires a personal access token. Create one and paste it below.</string>
+    <string name="t_837e51ba2d">GitHub requires a personal access token. Create a token and paste below.</string>
     <string name="t_1fb19ee723">GitHub user name</string>
     <string name="t_a1141eb968">Token</string>
     <string name="t_3dd3aefec1">Shown as the author of your commits.</string>
@@ -5412,8 +5406,8 @@
     <string name="t_32050d34e1">Show folder</string>
     <string name="t_3925ae71ef">Server address…</string>
     <string name="t_f5a3146b24">Commit author…</string>
-    <string name="t_5297d927b8">A rebase or cherry-pick is in progress. Finish it in another Git client.</string>
-    <string name="t_70084d408a">Looking through the files…</string>
+    <string name="t_17d886ac62">A rebase or cherry-pick is in progress. Complete the operation in another Git client.</string>
+    <string name="t_8aca42c1fd">Scanning files…</string>
     <string name="t_8aa57de6dc">Changes</string>
     <string name="t_6100ef6990">Changes (%d)</string>
     <string name="t_90ccd64974">History</string>
@@ -5476,7 +5470,7 @@
     <string name="t_ae214513a0">conflict</string>
     <string name="t_f468e5c3f0">nested repository</string>
     <string name="t_eb56463c7d">Reset to server?</string>
-    <string name="t_0f15b19cdd">Fetches %s and resets this branch to match it. Permanently lost:</string>
+    <string name="t_bcc89872c3">Fetches %s and resets this branch to match. Permanently lost:</string>
     <string name="t_064827122d">the remote branch</string>
     <string name="t_014a570a3f">1 unpushed commit</string>
     <string name="t_9016c666b3">%d unpushed commits</string>
@@ -5500,7 +5494,7 @@
     <string name="t_3e4d8b69bb">Tag…</string>
     <string name="t_39b186abac">Revert…</string>
     <string name="t_6b7c96a7ea">Revert this commit?</string>
-    <string name="t_2300cab1a2">A new commit undoes the changes of “%s”. The commit itself stays in the history.</string>
+    <string name="t_5ebf64a0e5">A new commit reverts the changes of “%s”. The original commit remains in the history.</string>
     <string name="t_272607a7bd">Revert</string>
     <string name="t_6f0ba6b9d5">New branch…</string>
     <string name="t_dc99d54d99">Local</string>
@@ -5702,9 +5696,9 @@
     <string name="t_7a3316f4b5">New keystore</string>
     <string name="t_4770cc3930">PKCS#12 keystore. Set a password.</string>
     <string name="t_e6c679bdfa">Applies to the keystore and its keys when saved.</string>
-    <string name="t_d28d957bf2">Generated “%s”. Tap Save to keep it.</string>
+    <string name="t_fab3d8e16f">Generated “%s”. Tap Save to confirm.</string>
     <string name="t_181a66ee4a">Couldn\'t generate key</string>
-    <string name="t_b9392a126d">Apps signed with this key can\'t be updated without a backup of it.</string>
+    <string name="t_cbf71b4c7a">Apps signed with this key can\'t be updated without a backup of the key.</string>
     <string name="t_6d259a49c1">This removes the certificate from the keystore.</string>
     <string name="t_e01b26a785">%s has unsaved changes.</string>
     <string name="t_31ff8c3590">%s keystore</string>
@@ -5737,7 +5731,7 @@
     <string name="t_8cbea0dd03">Clear screen</string>
     <string name="t_c47ae15370">Help</string>
     <string name="t_83cf0697bd">Clear history?</string>
-    <string name="t_a45d20b924">The commands you typed are forgotten. This can\'t be undone.</string>
+    <string name="t_53833ca0e4">The command history will be cleared. This can\'t be undone.</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/MediaCookies.kt -->
     <string name="t_0b36fa288c">In Firefox or Edge, install the “Cookie-Editor” extension.</string>
     <string name="t_4b288db3e0">In that browser, open the site and sign in.</string>
@@ -5784,7 +5778,7 @@
     <string name="t_110e8619f3">Paste cookies</string>
     <string name="t_4100ef4df5">Remove all</string>
     <string name="t_bb861145d7">Remove all cookies?</string>
-    <string name="t_ad887bb776">Videos that need sign-in stop working until you add cookies again.</string>
+    <string name="t_0e4195b758">Videos that require sign-in will be unavailable until you add cookies again.</string>
     <string name="t_9c26bc3e8d">All cookies removed.</string>
     <string name="t_d69cb0445c">How to get them</string>
     <string name="t_cce614369b">A cookies.txt file from another extension also works.</string>
@@ -5855,7 +5849,7 @@
     <string name="t_0d77895938">Media Engine not installed</string>
     <string name="t_2c06359494">Install the Media Engine add-on (about 20 MB) to download from YouTube, TikTok, Instagram, X, Vimeo and many other sites.</string>
     <string name="t_e6615ea2a8">Media Engine not trusted</string>
-    <string name="t_f8666bd26a">Media Engine %s has an unknown signature. Uninstall it and install the official version.</string>
+    <string name="t_800f383af0">Media Engine %s has an unknown signature. Uninstall this version and install the official one.</string>
     <string name="t_f5d28d4b24">This Media Engine (%s) needs a newer ManyFile.</string>
     <string name="t_69e23bedc1">Update Media Engine</string>
     <string name="t_c322973baf">Media Engine %s is outdated.</string>
@@ -5922,10 +5916,10 @@
     <string name="t_be79ddc7e2">Exported symbols (%d)</string>
     <string name="t_2eb357c0ff">Filter symbols</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/PhotoBackupScreen.kt -->
-    <string name="t_4859d7a0ef">They stay in your backup.</string>
+    <string name="t_c7fa79f168">They are kept in your backup.</string>
     <string name="t_9aad8cd3d5">Back up to “%s”?</string>
-    <string name="t_391aa0899c">Photos backed up so far stay in “%s”. The new folder has none of them yet.</string>
-    <string name="t_3ecb97a721">Back up everything there</string>
+    <string name="t_f2f091835a">Photos already backed up remain in “%s”. The new folder does not contain them.</string>
+    <string name="t_be8b5e9ada">Back up all photos</string>
     <string name="t_9b128e8f45">Only new photos</string>
     <string name="t_28b09bb50d">Back up photos</string>
     <string name="t_5cc56d2c3f">New photos and videos in the selected folders are uploaded to every place chosen below.</string>
@@ -5933,19 +5927,19 @@
     <string name="t_257fa99e08">No account</string>
     <string name="t_98ff4ccdcf">Into My Drive</string>
     <string name="t_3a38237fed">Add a place…</string>
-    <string name="t_0557e521c8">The account used for this backup is signed out. Sign in to it again, or choose another account: its backup starts from the beginning.</string>
+    <string name="t_150dc83beb">The account used for this backup is signed out. Sign in again, or choose another account to start a new backup.</string>
     <string name="t_a73842af4c">%s waiting</string>
-    <string name="t_1836335030">Nothing new %s</string>
+    <string name="t_a1490fe91d">No new photos %s</string>
     <string name="t_2c3b51469b">Checked %s</string>
-    <string name="t_05b44f9be2">Check the backup</string>
-    <string name="t_235d907686">Free up space: check the backup first</string>
+    <string name="t_07d3911bd1">Verify backup</string>
+    <string name="t_7ffdae8a48">Free up space: verify the backup first</string>
     <string name="t_aafe0a93a5">Free up space: 1 photo, %s</string>
     <string name="t_87e153fa4d">Free up space: %s photos, %s</string>
-    <string name="t_38145fe79f">Only photos that are in every place, as the last check saw.</string>
-    <string name="t_9eeb34c4fb">Includes subfolders except hidden ones and Screenshots (add it separately).</string>
+    <string name="t_4a9bf0f8ba">Only photos confirmed in every backup location by the last verification.</string>
+    <string name="t_7000de3c13">Includes subfolders except hidden ones and Screenshots (add separately).</string>
     <string name="t_2a33df93a2">Backup folder</string>
     <string name="t_46d81e2cf7">In each place. Each folder gets its own subfolder.</string>
-    <string name="t_79be607e92">Only photos since %s go to this folder.</string>
+    <string name="t_680c726f22">Only photos taken since %s are backed up to this folder.</string>
     <string name="t_aacd4cdcb0">Include all</string>
     <string name="t_b111f05350">Mobile data is never used for photos</string>
     <string name="t_66af28c6d1">Only while charging</string>
@@ -5958,7 +5952,7 @@
     <string name="t_86864a9db6">Point the camera at a QR code</string>
     <string name="t_983dafb9b0">From a picture</string>
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/ScannerScreen.kt -->
-    <string name="t_6259f18239">Check the photo or retake it</string>
+    <string name="t_b667dffc54">Check or retake the photo</string>
     <string name="t_4d66f0d141">Finding the page… %d of %d</string>
     <string name="t_7814f1a66f">Photos of pages</string>
     <string name="t_d61a63f567">Creating PDF… page %d of %d</string>
@@ -6000,7 +5994,7 @@
     <string name="t_5f65cb44b2">Side by side</string>
     <string name="t_ae3e32ae1a">Delete %d photos permanently?</string>
     <string name="t_6085be85b3">One photo from each group is kept.</string>
-    <string name="t_ad56e14c4c">Which one to keep? (%s of %s)</string>
+    <string name="t_bfe350218f">Choose which to keep (%s of %s)</string>
     <string name="t_ab86fc0272">Backed up</string>
     <string name="t_3ccc23a9f6">Not backed up</string>
     <string name="t_d0b24c88f0">Keep left</string>
@@ -6022,7 +6016,7 @@
     <string name="t_8bdf057f91">Upload</string>
     <string name="t_61e604ee45">%.1f Mbit/s</string>
     <string name="t_3028a53865">%.0f ms</string>
-    <string name="t_7027e1d28f">All earlier results are deleted. This can\'t be undone.</string>
+    <string name="t_e2bd4bcabe">All earlier results will be deleted. This can\'t be undone.</string>
     <string name="t_1de3821092">Test failed: %s</string>
     <string name="t_8aa40d6d52">↓ download over time</string>
     <string name="t_c7e1862ff5">↑ upload over time</string>
@@ -6091,7 +6085,7 @@
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/StatusesScreen.kt -->
     <string name="t_f79ce49221">Saved %s to Pictures/Statuses</string>
     <string name="t_6a0bd0236f">Saved statuses</string>
-    <string name="t_60c3cc50ec">All files access required. Allow it in Settings → Apps → ManyFile → Permissions.</string>
+    <string name="t_5d17b99b1c">All files access required. Allow access in Settings → Apps → ManyFile → Permissions.</string>
     <string name="t_0c98566b6f">No statuses found</string>
     <string name="t_a4408274d0">No statuses. Statuses you view in WhatsApp appear here.</string>
     <string name="t_79a8d4ea74">Open saved statuses</string>
@@ -6106,7 +6100,7 @@
     <!-- feature/tools/src/main/kotlin/tct/manyfile/feature/tools/WifiShareScreen.kt -->
     <string name="t_c8eaa2e156">Open this Wi-Fi share?</string>
     <string name="t_101b7eec2e">The link doesn\'t lead to a Wi-Fi share on this network.</string>
-    <string name="t_500a3d83dc">A link asks to open the Wi-Fi share at %s. Open it only if you started sharing on that device.</string>
+    <string name="t_d33db6fad7">A link wants to open the Wi-Fi share at %s. Continue only if you started sharing on that device.</string>
     <string name="t_6368c54109">Receive on Wi-Fi</string>
     <string name="t_8194d421a8">Transfer files with any device on the same Wi-Fi.</string>
     <string name="t_eceef89b99">Share a folder…</string>
@@ -6134,9 +6128,9 @@
     <string name="t_978a0465ee">Anyone on this Wi-Fi with the address can add, view and download files in this folder. Stops after 30 minutes of inactivity.</string>
     <string name="t_3e1a4c60eb">Open another phone\'s share</string>
     <string name="t_bebb42ebd1">On the other phone, open Share on Wi-Fi, then scan its QR code or enter its address.</string>
-    <string name="t_336293fb04">%s free for what comes</string>
-    <string name="t_80c6e0c065">No device has opened it yet</string>
-    <string name="t_b642f5b8bb">What went and came</string>
+    <string name="t_aa64c7cd73">%s available</string>
+    <string name="t_da5183638a">No devices connected yet</string>
+    <string name="t_728ed70dac">Transfer history</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/CardViewers.kt -->
     <string name="t_3c406e0eaa">1 contact</string>
     <string name="t_bc5d13e3a1">%s contacts</string>
@@ -6171,7 +6165,7 @@
     <string name="t_498964473e">No more matches</string>
     <string name="t_9ee397b3ca">Match at 0x%s</string>
     <string name="t_f9073e8ff7">Saved. The original is kept as %s</string>
-    <string name="t_b4338672bb">Not saved: %s. The file is as it was.</string>
+    <string name="t_a819036683">Couldn\'t save: %s. The file was not changed.</string>
     <string name="t_8cd9cad667">%s (edited)</string>
     <string name="t_03393761e5">%s · hex</string>
     <string name="t_f34946beab">editing</string>
@@ -6196,11 +6190,11 @@
     <string name="t_d64229bb65">Your changes replace the file. If saving fails, the original is kept.</string>
     <string name="t_dc47531637">Keep the original as %s</string>
     <string name="t_073af33de9">%s changed meanwhile</string>
-    <string name="t_24ac7f3fea">Another app changed or removed it since you opened it. Saving over it would lose what it did.</string>
+    <string name="t_fc1e359df7">The file was changed or removed by another app after you opened it. Saving will overwrite those changes.</string>
     <string name="t_3df5e748c9">Replace anyway</string>
     <string name="t_f35dc21c60">Your changes are lost if you don\'t save them.</string>
-    <string name="t_db88bdc827">This is a copy of a file elsewhere (a server, an archive or a vault): save a copy on the phone to change it</string>
-    <string name="t_ac734f8b93">The file is gone</string>
+    <string name="t_0f865cad28">Read-only copy from a server, archive or vault. To edit, save a copy on the phone</string>
+    <string name="t_a5ad498f9e">The file no longer exists</string>
     <string name="t_42c1814420">ManyFile can\'t change files here</string>
     <string name="t_90f9cbf1cb">end of file</string>
     <string name="t_8ae1c34bd3">Left</string>
@@ -6223,7 +6217,7 @@
     <string name="t_4c8cc92d44">Revert to the original?</string>
     <string name="t_c4298f19c8">Every edit goes. Undo brings them back.</string>
     <string name="t_0b2d83c3a6">not enough memory</string>
-    <string name="t_fb5adef2e2">Saving a copy of %s with the drawing; it is in Jobs.</string>
+    <string name="t_b35d849d83">Saving a copy of %s with the drawing. See Jobs for progress.</string>
     <string name="t_5e49715d36">Revert to original</string>
     <string name="t_251adac1ac">Save copy</string>
     <string name="t_7a3d433b6c">This phone can\'t read a picture of this video.</string>
@@ -6270,6 +6264,7 @@
     <string name="t_ea96760037">Line</string>
     <string name="t_3a4758c3cc">Arrow</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/ImageViewerScreen.kt -->
+    <string name="t_b26de77396">Photos are sent from this phone over Wi-Fi. Swipe to change the photo on the TV. Casting stops when you close the viewer.</string>
     <string name="t_4dd57e9137">Rotate view</string>
     <string name="t_ba50038d98">Copy picture</string>
     <string name="t_710de69baf">All images</string>
@@ -6283,7 +6278,7 @@
     <string name="t_581cd5a98a">Couldn\'t copy the picture</string>
     <string name="t_e8f63a0202">Set as</string>
     <string name="t_f20e5a7689">Couldn\'t load this picture. Check the connection.</string>
-    <string name="t_5af0e0504a">This picture can\'t be shown: it is damaged, or in a form Android can\'t read.</string>
+    <string name="t_50a92c73e7">Couldn\'t display this picture: damaged file or unsupported format.</string>
     <string name="t_82cf6f7679">Camera RAW</string>
     <string name="t_00eee60f92">Showing JPEG preview</string>
     <string name="t_68c2cc7f0c">Model</string>
@@ -6316,14 +6311,14 @@
     <string name="t_05d15a2435">Slide %s</string>
     <string name="t_5d3543e486">Empty workbook</string>
     <string name="t_2c4ba898da">Only XLSX sheets can be edited</string>
-    <string name="t_81992c7018">Tap a cell to edit it. Formulas can\'t be edited.</string>
+    <string name="t_61647f6045">Tap a cell to edit. Formulas can\'t be edited.</string>
     <string name="t_c1fb103ee0">Formula cells can\'t be edited. Value: %s</string>
     <string name="t_8dce170de2">Value</string>
     <string name="t_492630372c">Empty sheet</string>
     <string name="t_19af192636">Showing the first %s rows</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/PdfViewerScreen.kt -->
-    <string name="t_918659b7c8">Your marks are saved again</string>
-    <string name="t_bfb100a5b7">Couldn\'t save your marks: %s. Trying again…</string>
+    <string name="t_c5ca056f32">Bookmarks saved</string>
+    <string name="t_b869e0cc4e">Couldn\'t save bookmarks: %s. Retrying…</string>
     <string name="t_c02ae313ad">Couldn\'t open PDF. The file may be damaged.</string>
     <string name="t_95694ea65e">Couldn\'t read PDF text: %s</string>
     <string name="t_96791d0590">Read-only field</string>
@@ -6370,8 +6365,12 @@
     <string name="t_cf6c07e705">Pen</string>
     <string name="t_8cb3f79b49">Highlighter</string>
     <string name="t_4318f26fa3">Thick</string>
-    <string name="t_c57d1bf804">Tap a mark to erase it · Scroll with two fingers</string>
+    <string name="t_5b7846a988">Tap a mark to erase · Scroll with two fingers</string>
     <string name="t_179f0b9430">Draw with one finger · Scroll with two fingers</string>
+    <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/PhotosOnTv.kt -->
+    <string name="t_533335763a">This photo can\'t be shown on the TV</string>
+    <string name="t_610a79db4c">%s rejected the photo or is off</string>
+    <string name="t_8890c8c858">Showing on %s</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/Printing.kt -->
     <string name="t_0fbdbabf49">Printing is not available</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/Readers.kt -->
@@ -6419,7 +6418,7 @@
     <string name="t_2f32be1dc7">Signature</string>
     <string name="t_aeddfe22a0">Tick</string>
     <string name="t_dbfe7362b2">Cross</string>
-    <string name="t_37f38d8195">Tap a blue field to fill it in</string>
+    <string name="t_86ef4a8ac5">Tap a blue field to enter text</string>
     <string name="t_3021902286">Smaller</string>
     <string name="t_9c52711df5">Bigger</string>
     <string name="t_a9b60cae9a">Tap to add text</string>
@@ -6427,12 +6426,12 @@
     <string name="t_d019126cd0">Tap to add a signature</string>
     <string name="t_c1269780d9">Tap to add a tick</string>
     <string name="t_7cc567d994">Tap to add a cross</string>
-    <string name="t_cb85fb4d26">tap a mark to edit it</string>
+    <string name="t_fd96af7151">tap a mark to edit</string>
     <string name="t_5e89ca24e4">Sign here</string>
     <string name="t_970ff388d7">Saved signatures</string>
     <string name="t_e3266f3cad">Saved on this device only.</string>
     <string name="t_e5c1c2609c">Delete signature</string>
-    <string name="t_37c80611ba">Tap a signature to place it.</string>
+    <string name="t_60268381e9">Tap a signature to place.</string>
     <string name="t_74e35a9786">New signature</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/pdf/PageEditor.kt -->
     <string name="t_6f5b887579">%s of %s selected</string>
