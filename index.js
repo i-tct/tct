@@ -2,6 +2,7 @@ const { spawn } = require("child_process");
 const fs = require("fs");
 const path = require("path");
 const https = require("https");
+const crypto = require("crypto");
 const { pipeline } = require("stream");
 
 const RESTART_DELAY = 2000;
@@ -19,7 +20,11 @@ const platformMap = {
 const binaryName = platformMap[process.platform] || "tct-linux";
 const programPath = path.join(__dirname, binaryName);
 
-const DOWNLOAD_URL = `https://github.com/i-tct/tct/releases/latest/download/${binaryName}`;
+const RELEASES = "https://github.com/i-tct/tct/releases";
+// Every release from 1.4.0 on has the fingerprints of its programs under TCT's signature.
+const SIGNED_LIST = "tct-release.json";
+const FIRST_SIGNED = [1, 4, 0];
+const RELEASE_KEY = "BBqjulm0rnx1ImfV2j6WReK1WTH/vlJsY77LubhcrNT0JiTcdigeKLaWVB52YCFuw3jtkuWUts2iE3Rscgz/pF0=";
 const CONFIG_TEMPLATE_URL = "https://gist.githubusercontent.com/i-tct/1433de6fbe3a14f2178e5429b46c31c0/raw";
 
 function downloadFile(url, destPath) {
@@ -80,16 +85,90 @@ function isComplete(file) {
   return size >= tableStart + tableSize;
 }
 
+function fetchText(url, redirects = 5) {
+  return new Promise((resolve, reject) => {
+    const request = https.get(url, (res) => {
+      if ([301, 302, 307, 308].includes(res.statusCode)) {
+        res.resume();
+        const to = new URL(res.headers.location, url).href;
+        if (redirects === 0) return resolve({ status: res.statusCode, location: to, text: "" });
+        return fetchText(to, redirects - 1).then(resolve, reject);
+      }
+      let text = "";
+      res.setEncoding("utf8");
+      res.on("data", (piece) => { if (text.length < 262144) text += piece; });
+      res.on("end", () => resolve({ status: res.statusCode, text }));
+      res.on("error", reject);
+    });
+    request.setTimeout(DOWNLOAD_TIMEOUT, () => request.destroy(new Error("Download timed out")));
+    request.on("error", reject);
+  });
+}
+
+// GitHub leads "latest" to the newest release's own page.
+async function newestVersion() {
+  const { location } = await fetchText(`${RELEASES}/latest`, 0);
+  const found = /\/tag\/([^/]+)$/.exec(location || "");
+  if (!found) throw new Error("GitHub did not say which release is the newest");
+  return found[1];
+}
+
+function versionParts(version) {
+  const parts = version.replace(/^v/, "").split(".").map(Number);
+  return parts.length === 3 && parts.every(Number.isInteger) ? parts : null;
+}
+
+function isBefore(a, b) {
+  for (let i = 0; i < 3; i++) if (a[i] !== b[i]) return a[i] < b[i];
+  return false;
+}
+
+// Throws unless the file is the one TCT signed for this version. `list` is null when the release has none.
+function checkSignature(list, version, name, file, publicKey = RELEASE_KEY) {
+  const wanted = versionParts(version);
+  if (list === null) {
+    if (wanted && isBefore(wanted, FIRST_SIGNED)) return;
+    throw new Error("The release is not signed by TCT");
+  }
+  // The key as it stands in TCT, with the header that says what kind it is.
+  const header = Buffer.from("3059301306072a8648ce3d020106082a8648ce3d030107034200", "hex");
+  const key = crypto.createPublicKey({ key: Buffer.concat([header, Buffer.from(publicKey, "base64")]), format: "der", type: "spki" });
+  const { data, sig } = JSON.parse(list);
+  if (!crypto.verify("sha256", Buffer.from(`tct-bot-release\n${data}`), key, Buffer.from(sig, "base64"))) {
+    throw new Error("The release's signature is not TCT's");
+  }
+  const listing = JSON.parse(data);
+  if (String(versionParts(listing.version)) !== String(wanted)) throw new Error("The signature is another version's");
+  const hash = crypto.createHash("sha256").update(fs.readFileSync(file)).digest("hex");
+  if (!listing.files[name] || listing.files[name].sha256 !== hash) throw new Error("The program is not the one TCT signed");
+}
+
+async function fetchProgram() {
+  const version = await newestVersion();
+  const folder = `${RELEASES}/download/${version}`;
+  console.log(`Downloading TCT ${version}...`);
+  const list = await fetchText(`${folder}/${SIGNED_LIST}`);
+  if (list.status !== 200 && list.status !== 404) throw new Error(`Download failed: HTTP ${list.status}`);
+  const waiting = `${programPath}.new`;
+  await downloadFile(`${folder}/${binaryName}`, waiting);
+  try {
+    checkSignature(list.status === 200 ? list.text : null, version, binaryName, waiting);
+    fs.renameSync(waiting, programPath);
+  } catch (err) {
+    fs.unlinkSync(waiting);
+    throw err;
+  }
+}
+
 async function downloadBinary() {
   if (fs.existsSync(programPath)) {
     if (isComplete(programPath)) return;
     console.log("Binary is incomplete. Downloading it again...");
   }
 
-  console.log(`Downloading fresh binary from: ${DOWNLOAD_URL}`);
   for (let attempt = 1; ; attempt++) {
     try {
-      await downloadFile(DOWNLOAD_URL, programPath);
+      await fetchProgram();
       console.log("Binary downloaded successfully.");
       return;
     } catch (err) {
@@ -256,7 +335,10 @@ function shutdown() {
   }, STOP_TIMEOUT);
 }
 
-process.on("SIGINT", shutdown);
-process.on("SIGTERM", shutdown);
-
-main();
+if (require.main === module) {
+  process.on("SIGINT", shutdown);
+  process.on("SIGTERM", shutdown);
+  main();
+} else {
+  module.exports = { checkSignature, newestVersion, fetchText };
+}
