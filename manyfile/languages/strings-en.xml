@@ -6452,4 +6452,5 @@
     <string name="t_0ee2b868f8">Text saved to %s</string>
     <!-- feature/viewer/src/main/kotlin/tct/manyfile/feature/viewer/pdf/PdfPasswordPrompt.kt -->
     <string name="t_cc5469b448">Couldn\'t open PDF</string>
+    <string name="t_26e64b9217">Opens the donation page on our website</string>
 </resources>
