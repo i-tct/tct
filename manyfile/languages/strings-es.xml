@@ -6475,4 +6475,26 @@
     <string name="t_53833ca0e4">Se borrará el historial de comandos. No se puede deshacer.</string>
     <string name="t_0e4195b758">Los vídeos que requieren iniciar sesión no estarán disponibles hasta que añadas cookies de nuevo.</string>
     <string name="t_26e64b9217">Abre la página de donaciones de nuestro sitio web</string>
+    <string name="t_4456c0266f">Las fotos y los vídeos se reproducen uno tras otro. La transmisión continúa al salir de ManyFile o apagar la pantalla.</string>
+    <string name="t_07a3c7ae19">%s no responde. Comprueba que esté encendido y en el mismo Wi-Fi.</string>
+    <string name="t_895b41291e">La TV no puede mostrar %s</string>
+    <string name="t_258aa89e22">Selecciona una TV</string>
+    <string name="t_f4892a297f">El vídeo se transmite desde este teléfono por Wi-Fi. La transmisión continúa al salir del reproductor o apagar la pantalla.</string>
+    <string name="t_2893a6a783">Reproducir sin esperar</string>
+    <string name="t_e6034f35d7">¿Se ve la imagen derecha en la TV?</string>
+    <string name="t_5397e0583f">Sí</string>
+    <string name="t_ba8090f9df">No, corregirla</string>
+    <string name="t_0b53f4d521">Desde este punto (%s)</string>
+    <string name="t_84a089eabd">Todo el vídeo</string>
+    <string name="t_704107d988">Para una grabación que cambia entre vertical y horizontal, elige «Desde este punto» en los 10 segundos siguientes al cambio. El giro empieza en el cambio y se guarda para este vídeo.</string>
+    <string name="t_40b2ed3972">Corregir la orientación de los vídeos en esta TV</string>
+    <string name="t_568994653a">Preparando el vídeo para la TV: %s%%</string>
+    <string name="t_76cdb2dfc9">La TV no responde. Reconectando…</string>
+    <string name="t_5ea56ccb5a">Detenido en la TV</string>
+    <string name="t_8646e51f37">No se pudo preparar este vídeo para la TV</string>
+    <string name="t_de18461edd">Fotos: %d segundos</string>
+    <string name="t_659eba1219">Repetir</string>
+    <string name="t_7725fc0eb4">En espera</string>
+    <string name="t_553de449db">Mantén pulsada la imagen para dejarla en la TV</string>
+    <string name="t_aab0103bcf">Añade Enviar a la TV al visor de imágenes y al menú de las fotos seleccionadas. Las fotos y los vídeos se pueden ver como presentación</string>
 </resources>

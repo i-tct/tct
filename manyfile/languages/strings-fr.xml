@@ -6768,4 +6768,26 @@
     <string name="t_610a79db4c">%s a refusé la photo ou est éteint</string>
     <string name="t_8890c8c858">Affichage sur %s</string>
     <string name="t_26e64b9217">Ouvre la page de dons de notre site web</string>
+    <string name="t_4456c0266f">Les photos et vidéos sont lues l’une après l’autre. La diffusion continue quand vous quittez ManyFile ou éteignez l’écran.</string>
+    <string name="t_07a3c7ae19">%s ne répond pas. Vérifiez que l’appareil est allumé et sur le même Wi-Fi.</string>
+    <string name="t_895b41291e">Le téléviseur ne peut pas afficher %s</string>
+    <string name="t_258aa89e22">Sélectionner un téléviseur</string>
+    <string name="t_f4892a297f">La vidéo est diffusée depuis ce téléphone par Wi-Fi. La diffusion continue quand vous quittez le lecteur ou éteignez l’écran.</string>
+    <string name="t_2893a6a783">Lire sans attendre</string>
+    <string name="t_e6034f35d7">L’image est-elle droite sur le téléviseur ?</string>
+    <string name="t_5397e0583f">Oui</string>
+    <string name="t_ba8090f9df">Non, la corriger</string>
+    <string name="t_0b53f4d521">À partir d’ici (%s)</string>
+    <string name="t_84a089eabd">Toute la vidéo</string>
+    <string name="t_704107d988">Pour un enregistrement qui passe du portrait au paysage ou inversement, choisissez « À partir d’ici » dans les 10 secondes qui suivent le changement. La rotation commence au changement et est enregistrée pour cette vidéo.</string>
+    <string name="t_40b2ed3972">Corriger l’orientation des vidéos sur ce téléviseur</string>
+    <string name="t_568994653a">Préparation de la vidéo pour le téléviseur : %s%%</string>
+    <string name="t_76cdb2dfc9">Le téléviseur ne répond pas. Reconnexion…</string>
+    <string name="t_5ea56ccb5a">Arrêté sur le téléviseur</string>
+    <string name="t_8646e51f37">Impossible de préparer cette vidéo pour le téléviseur</string>
+    <string name="t_de18461edd">Photos : %d secondes</string>
+    <string name="t_659eba1219">Répéter</string>
+    <string name="t_7725fc0eb4">En pause</string>
+    <string name="t_553de449db">Maintenez l’image pour la garder sur le téléviseur</string>
+    <string name="t_aab0103bcf">Ajoute Caster sur la TV à la visionneuse d’images et au menu des photos sélectionnées. Les photos et vidéos peuvent défiler en diaporama</string>
 </resources>

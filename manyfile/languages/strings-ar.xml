@@ -6474,4 +6474,26 @@
     <string name="t_610a79db4c">رفض %s الصورة أو أنه مطفأ</string>
     <string name="t_8890c8c858">يُعرض على %s</string>
     <string name="t_26e64b9217">يفتح صفحة التبرع على موقعنا</string>
+    <string name="t_4456c0266f">تُعرض الصور ومقاطع الفيديو واحدًا تلو الآخر. يستمر الإرسال عند مغادرة ManyFile أو إطفاء الشاشة.</string>
+    <string name="t_07a3c7ae19">لا يستجيب %s. تحقق من أنه قيد التشغيل وعلى شبكة Wi-Fi نفسها.</string>
+    <string name="t_895b41291e">لا يمكن للتلفاز عرض %s</string>
+    <string name="t_258aa89e22">اختر تلفازًا</string>
+    <string name="t_f4892a297f">يُبث الفيديو من هذا الهاتف عبر Wi-Fi. يستمر الإرسال عند مغادرة المشغّل أو إطفاء الشاشة.</string>
+    <string name="t_2893a6a783">التشغيل دون انتظار</string>
+    <string name="t_e6034f35d7">هل تظهر الصورة على التلفاز بوضعها الصحيح؟</string>
+    <string name="t_5397e0583f">نعم</string>
+    <string name="t_ba8090f9df">لا، صحّحها</string>
+    <string name="t_0b53f4d521">من هذه النقطة (%s)</string>
+    <string name="t_84a089eabd">الفيديو بالكامل</string>
+    <string name="t_704107d988">للتسجيل الذي يتغير بين الوضع العمودي والأفقي، اختر «من هذه النقطة» خلال 10 ثوانٍ من التغيير. يبدأ التدوير عند التغيير ويُحفظ لهذا الفيديو.</string>
+    <string name="t_40b2ed3972">تصحيح اتجاه الفيديو على هذا التلفاز</string>
+    <string name="t_568994653a">جارٍ تجهيز الفيديو للتلفاز: %s%%</string>
+    <string name="t_76cdb2dfc9">لا يستجيب التلفاز. جارٍ إعادة الاتصال…</string>
+    <string name="t_5ea56ccb5a">توقف العرض على التلفاز</string>
+    <string name="t_8646e51f37">تعذّر تجهيز هذا الفيديو للتلفاز</string>
+    <string name="t_de18461edd">الصور: %d ث</string>
+    <string name="t_659eba1219">تكرار</string>
+    <string name="t_7725fc0eb4">مثبّتة</string>
+    <string name="t_553de449db">اضغط مطولًا على الصورة لإبقائها على التلفاز</string>
+    <string name="t_aab0103bcf">يضيف «الإرسال إلى التلفاز» إلى عارض الصور وإلى قائمة الصور المحددة. يمكن عرض الصور ومقاطع الفيديو كعرض شرائح</string>
 </resources>

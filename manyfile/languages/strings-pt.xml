@@ -6473,4 +6473,26 @@
     <string name="t_610a79db4c">%s rejeitou a foto ou está desligada</string>
     <string name="t_8890c8c858">A mostrar em %s</string>
     <string name="t_26e64b9217">Abre a página de doações do nosso site</string>
+    <string name="t_4456c0266f">As fotos e os vídeos são reproduzidos um após o outro. A transmissão continua ao sair do ManyFile ou desligar o ecrã.</string>
+    <string name="t_07a3c7ae19">%s não responde. Verifique se está ligado e na mesma rede Wi-Fi.</string>
+    <string name="t_895b41291e">A TV não consegue mostrar %s</string>
+    <string name="t_258aa89e22">Selecionar uma TV</string>
+    <string name="t_f4892a297f">O vídeo é transmitido deste telefone por Wi-Fi. A transmissão continua ao sair do leitor ou desligar o ecrã.</string>
+    <string name="t_2893a6a783">Reproduzir sem esperar</string>
+    <string name="t_e6034f35d7">A imagem está direita na TV?</string>
+    <string name="t_5397e0583f">Sim</string>
+    <string name="t_ba8090f9df">Não, corrigir</string>
+    <string name="t_0b53f4d521">A partir deste ponto (%s)</string>
+    <string name="t_84a089eabd">Todo o vídeo</string>
+    <string name="t_704107d988">Para uma gravação que muda entre vertical e horizontal, escolha «A partir deste ponto» nos 10 segundos após a mudança. A rotação começa na mudança e fica guardada para este vídeo.</string>
+    <string name="t_40b2ed3972">Corrigir a orientação dos vídeos nesta TV</string>
+    <string name="t_568994653a">A preparar o vídeo para a TV: %s%%</string>
+    <string name="t_76cdb2dfc9">A TV não responde. A restabelecer a ligação…</string>
+    <string name="t_5ea56ccb5a">Parado na TV</string>
+    <string name="t_8646e51f37">Não foi possível preparar este vídeo para a TV</string>
+    <string name="t_de18461edd">Fotos: %d segundos</string>
+    <string name="t_659eba1219">Repetir</string>
+    <string name="t_7725fc0eb4">Em espera</string>
+    <string name="t_553de449db">Mantenha a imagem premida para a manter na TV</string>
+    <string name="t_aab0103bcf">Adiciona Transmitir para a TV ao visualizador de imagens e ao menu das fotos selecionadas. As fotos e os vídeos podem ser vistos como apresentação de slides</string>
 </resources>
