@@ -21,6 +21,8 @@ const binaryName = platformMap[process.platform] || "tct-linux";
 const programPath = path.join(__dirname, binaryName);
 
 const RELEASES = "https://github.com/i-tct/tct/releases";
+// TCT's own copy of the releases, asked when GitHub fails. What comes from there needs TCT's signature too.
+const COPY = "https://t-ct.org/api/apps/tct/releases";
 // Every release from 1.4.0 on has the fingerprints of its programs under TCT's signature.
 const SIGNED_LIST = "tct-release.json";
 const FIRST_SIGNED = [1, 4, 0];
@@ -143,9 +145,22 @@ function checkSignature(list, version, name, file, publicKey = RELEASE_KEY) {
   if (!listing.files[name] || listing.files[name].sha256 !== hash) throw new Error("The program is not the one TCT signed");
 }
 
-async function fetchProgram() {
+// Where the newest release is: at GitHub, or in the copy, which has its signed list.
+async function atGitHub() {
   const version = await newestVersion();
-  const folder = `${RELEASES}/download/${version}`;
+  return { version, folder: `${RELEASES}/download/${version}` };
+}
+
+async function inCopy() {
+  const { status, text } = await fetchText(`${COPY}/latest/${SIGNED_LIST}`);
+  if (status !== 200) throw new Error(`HTTP ${status}`);
+  const { version } = JSON.parse(JSON.parse(text).data);
+  if (!/^\d+\.\d+\.\d+$/.test(version)) throw new Error("No version there");
+  return { version, folder: `${COPY}/${version}` };
+}
+
+async function fetchProgram(place = atGitHub) {
+  const { version, folder } = await place();
   console.log(`Downloading TCT ${version}...`);
   const list = await fetchText(`${folder}/${SIGNED_LIST}`);
   if (list.status !== 200 && list.status !== 404) throw new Error(`Download failed: HTTP ${list.status}`);
@@ -168,7 +183,7 @@ async function downloadBinary() {
 
   for (let attempt = 1; ; attempt++) {
     try {
-      await fetchProgram();
+      await fetchProgram().catch((err) => fetchProgram(inCopy).catch(() => { throw err; }));
       console.log("Binary downloaded successfully.");
       return;
     } catch (err) {
